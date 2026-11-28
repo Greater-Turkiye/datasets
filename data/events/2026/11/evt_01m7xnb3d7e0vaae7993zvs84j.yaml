@@ -18,6 +18,10 @@ sources:
     title: Daily Press Briefing by the Office of the Spokesperson for the Secretary-General
     published_at: 2026-11-20T20:25Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261128232852/https://press.un.org/en/2026/db261120.doc.htm
+        captured_at: 2026-11-28T23:28:52Z
 assessment:
   status: unverified
   credibility: 6

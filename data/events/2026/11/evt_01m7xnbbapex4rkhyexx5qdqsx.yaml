@@ -18,6 +18,10 @@ sources:
     title: Two killed, including child, in Russian strike on Kryvyi Rih, injury toll rises to 42
     published_at: 2026-11-20T21:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261128232927/https://www.ukrinform.net/rubric-ato/4187003-two-killed-including-child-in-russian-strike-on-kryvyi-rih-injury-toll-rises-to-42.html
+        captured_at: 2026-11-28T23:29:27Z
 assessment:
   status: unverified
   credibility: 6

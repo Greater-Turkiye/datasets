@@ -24,6 +24,10 @@ sources:
     title: Russia lacks technical capacity to repair Crimean Bridge – Pletenchuk
     published_at: 2026-11-21T02:27Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261128233210/https://www.ukrinform.net/rubric-ato/4186858-russia-lacks-technical-capacity-to-repair-crimean-bridge-pletenchuk.html
+        captured_at: 2026-11-28T23:32:10Z
 assessment:
   status: unverified
   credibility: 6

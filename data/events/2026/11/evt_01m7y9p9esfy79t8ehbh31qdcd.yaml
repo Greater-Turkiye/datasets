@@ -18,6 +18,10 @@ sources:
     title: "Bringing equipment repairs closer to front line: NATO and Ukraine developing enhanced repair centers"
     published_at: 2026-11-21T01:35Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261128232531/https://www.ukrinform.net/rubric-ato/4186746-bringing-equipment-repairs-closer-to-front-line-nato-and-ukraine-developing-enhanced-repair-centers.html
+        captured_at: 2026-11-28T23:25:31Z
 assessment:
   status: unverified
   credibility: 6

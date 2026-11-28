@@ -18,6 +18,10 @@ sources:
     title: Poland investigating crash of unidentified object near border during Russian attack on Ukraine
     published_at: 2026-11-20T10:20Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261128151754/https://www.ukrinform.net/rubric-ato/4186756-poland-investigating-crash-of-unidentified-object-near-border-during-russian-attack-on-ukraine.html
+        captured_at: 2026-11-28T15:17:54Z
 assessment:
   status: unverified
   credibility: 6

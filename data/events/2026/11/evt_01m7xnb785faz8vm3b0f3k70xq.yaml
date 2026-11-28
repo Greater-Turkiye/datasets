@@ -24,6 +24,10 @@ sources:
     title: Nine people injured in Russian strikes in Kharkiv region on Friday
     published_at: 2026-11-20T21:12Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261128232352/https://www.ukrinform.net/rubric-ato/4186994-nine-people-injured-in-russian-strikes-in-kharkiv-region-on-friday.html
+        captured_at: 2026-11-28T23:23:52Z
 assessment:
   status: unverified
   credibility: 6

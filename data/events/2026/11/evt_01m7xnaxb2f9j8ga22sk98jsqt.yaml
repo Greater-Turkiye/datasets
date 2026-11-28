@@ -18,6 +18,10 @@ sources:
     title: Republika Srpska Ban on 1990s Bosnian Army Symbols Ruled Unconstitutional
     published_at: 2026-11-20T17:26Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261128232600/https://balkaninsight.com/2026/11/20/republika-srpska-ban-on-1990s-bosnian-army-symbols-ruled-unconstitutional/btj/
+        captured_at: 2026-11-28T23:26:00Z
 assessment:
   status: unverified
   credibility: 6

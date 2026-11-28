@@ -24,6 +24,10 @@ sources:
     title: Iraq lifts highest security alert, source says
     published_at: 2026-11-20T17:27Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261128232630/https://shafaq.com/ar/Security/Iraq-lifts-highest-security-alert-source-says
+        captured_at: 2026-11-28T23:26:30Z
 assessment:
   status: unverified
   credibility: 6
