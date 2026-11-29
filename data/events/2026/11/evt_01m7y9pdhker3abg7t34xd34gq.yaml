@@ -18,6 +18,10 @@ sources:
     title: Russia launches up to 200 attack drones nightly and more than 100 during the day – Ihnat
     published_at: 2026-11-21T03:22Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261128232927/https://www.ukrinform.net/rubric-ato/4186874-russia-launches-up-to-200-attack-drones-nightly-and-more-than-100-during-the-day-ihnat.html
+        captured_at: 2026-11-28T23:29:27Z
 assessment:
   status: unverified
   credibility: 6

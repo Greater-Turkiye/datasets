@@ -24,6 +24,10 @@ sources:
     title: Injury toll after Russian attacks in Kharkiv region rises to 11, including two children
     published_at: 2026-11-21T06:38Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129053909/https://www.ukrinform.net/rubric-ato/4187050-injury-toll-after-russian-attacks-in-kharkiv-region-rises-to-11-including-two-children.html
+        captured_at: 2026-11-29T05:39:09Z
   - url: https://www.ukrinform.net/rubric-ato/4187086-injury-toll-in-russian-attacks-on-kryvyi-rih-rises-to-60.html
     title: Injury toll in Russian attacks on Kryvyi Rih rises to 60
     published_at: 2026-11-21T09:35Z

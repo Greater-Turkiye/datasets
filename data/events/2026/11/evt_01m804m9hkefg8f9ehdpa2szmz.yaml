@@ -24,6 +24,10 @@ sources:
     title: Russian forces strike railway station in Zhytomyr region, one injured
     published_at: 2026-11-21T16:26Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261122070322/https://www.ukrinform.net/rubric-ato/4187216-russian-forces-strike-railway-station-in-zhytomyr-region-one-injured.html
+        captured_at: 2026-11-22T07:03:22Z
 assessment:
   status: unverified
   credibility: 6

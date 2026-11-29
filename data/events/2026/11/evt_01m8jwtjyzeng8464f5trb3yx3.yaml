@@ -1,0 +1,41 @@
+id: evt_01m8jwtjyzeng8464f5trb3yx3
+schema: event/1
+event_type: kinetic.attack
+title:
+  tr: Rusya'nın Donetsk bölgesine dün yaptığı saldırılarda dört sivil öldü, sekiz kişi yaralandı
+  en: Four civilians killed, eight injured in Russian attacks on Donetsk region over past day
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-11-28T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-11-28T08:37Z
+location:
+  geometry: {type: Point, coordinates: [37.828, 48.002]}
+  precision: admin1
+  uncertainty_m: 100000
+  method: inferred
+  place_name: {tr: Donetsk bölgesi, en: Donetsk region}
+regions: [black-sea]
+sources:
+  - url: https://www.ukrinform.net/rubric-ato/4189502-four-civilians-killed-eight-injured-in-russian-attacks-on-donetsk-region-over-past-day.html
+    title: Four civilians killed, eight injured in Russian attacks on Donetsk region over past day
+    published_at: 2026-11-28T08:37Z
+    lang: en
+  - url: https://www.ukrinform.net/rubric-ato/4189505-two-women-injured-in-russian-attacks-on-sumy-region-over-past-day.html
+    title: Two women injured in Russian attacks on Sumy region over past day
+    published_at: 2026-11-28T08:58Z
+    lang: en
+  - url: https://www.ukrinform.net/rubric-ato/4189536-russian-attacks-injure-23-civilians-in-kharkiv-region-over-past-day.html
+    title: Russian attacks injure 23 civilians in Kharkiv region over past day
+    published_at: 2026-11-28T10:28Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-ukr-ukrinform-war-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Konum, başlıktaki yer adından çıkarıldı (Natural Earth; ±100 km). Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-ukr-ukrinform-war-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. The location was inferred from the place named in the headline (Natural Earth; ±100 km). Not verified."
+tags: [otomatik]

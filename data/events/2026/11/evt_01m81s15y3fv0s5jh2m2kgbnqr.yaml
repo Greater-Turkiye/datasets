@@ -24,6 +24,10 @@ sources:
     title: Body of person killed in Russian drone attack recovered from rubble of apartment building in Dymer
     published_at: 2026-11-22T11:16Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129060515/https://www.ukrinform.net/rubric-ato/4187354-body-of-person-killed-in-russian-drone-attack-recovered-from-rubble-of-apartment-building-in-dymer.html
+        captured_at: 2026-11-29T06:05:15Z
 assessment:
   status: unverified
   credibility: 6

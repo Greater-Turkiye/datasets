@@ -24,6 +24,10 @@ sources:
     title: Ukrainian border guards down new Russian Filin missile for first time in Chernihiv region
     published_at: 2026-11-22T04:45Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129060233/https://www.ukrinform.net/rubric-ato/4187275-ukrainian-border-guards-down-new-russian-filin-missile-for-first-time-in-chernihiv-region.html
+        captured_at: 2026-11-29T06:02:33Z
 assessment:
   status: unverified
   credibility: 6

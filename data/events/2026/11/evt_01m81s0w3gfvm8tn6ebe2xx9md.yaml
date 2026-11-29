@@ -24,6 +24,10 @@ sources:
     title: Russians attack energy infrastructure in Zhytomyr region four times in one day
     published_at: 2026-11-22T08:51Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129060754/https://www.ukrinform.net/rubric-ato/4187322-russians-attack-energy-infrastructure-in-zhytomyr-region-four-times-in-one-day.html
+        captured_at: 2026-11-29T06:07:54Z
 assessment:
   status: unverified
   credibility: 6

@@ -18,6 +18,10 @@ sources:
     title: "War update: 157 clashes on front line, Pokrovsk sector remains hottest"
     published_at: 2026-11-20T21:35Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261128232956/https://www.ukrinform.net/rubric-ato/4186998-war-update-157-clashes-on-front-line-pokrovsk-sector-remains-hottest.html
+        captured_at: 2026-11-28T23:29:56Z
 assessment:
   status: unverified
   credibility: 6

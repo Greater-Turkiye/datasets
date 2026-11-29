@@ -18,6 +18,10 @@ sources:
     title: Iran To Ration Electricity As World Awaits Trump's Next Move
     published_at: 2026-11-21T23:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261128113737/https://www.rferl.org/a/iran-electricity-ration-bread-trump-/33903259.html
+        captured_at: 2026-11-28T11:37:37Z
 assessment:
   status: unverified
   credibility: 6
