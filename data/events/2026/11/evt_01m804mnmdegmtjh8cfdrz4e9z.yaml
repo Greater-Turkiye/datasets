@@ -24,6 +24,10 @@ sources:
     title: Three people injured in Russian attack on Zaporizhzhia, including two children
     published_at: 2026-11-21T21:12Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129055811/https://www.ukrinform.net/rubric-ato/4187254-three-people-injured-in-russian-attack-on-zaporizhzhia-including-two-children.html
+        captured_at: 2026-11-29T05:58:11Z
 assessment:
   status: unverified
   credibility: 6

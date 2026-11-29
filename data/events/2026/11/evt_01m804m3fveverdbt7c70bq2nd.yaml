@@ -18,6 +18,10 @@ sources:
     title: Russian cargo ship catches fire in Gulf of Finland following drone attack
     published_at: 2026-11-21T14:57Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129055505/https://www.ukrinform.net/rubric-ato/4187178-russian-cargo-ship-catches-fire-in-gulf-of-finland-following-drone-attack.html
+        captured_at: 2026-11-29T05:55:05Z
 assessment:
   status: unverified
   credibility: 6

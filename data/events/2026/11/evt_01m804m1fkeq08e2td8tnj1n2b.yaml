@@ -24,6 +24,10 @@ sources:
     title: Russia drone crashes on grounds of industrial enterprise in Poltava region
     published_at: 2026-11-21T14:32Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261122112123/https://www.ukrinform.net/rubric-ato/4187177-russia-drone-crashes-on-grounds-of-industrial-enterprise-in-poltava-region.html
+        captured_at: 2026-11-22T11:21:23Z
 assessment:
   status: unverified
   credibility: 6

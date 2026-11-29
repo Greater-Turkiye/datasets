@@ -1,0 +1,27 @@
+id: evt_01m8mv1g91efbskcdfsemrghrh
+schema: event/1
+event_type: diplomatic.talks
+title:
+  tr: Andrey Nikitin, Umman Sultanlığı Hükümeti'nin Ekonomi İşlerinden Sorumlu Başbakan Yardımcısı Veliaht Prens Ziyazan bin Heysam el-Said ile görüştü.
+  en: Andrey Nikitin held talks with the Deputy Prime Minister of the Sultanate of Oman for Economic Affairs, Crown Prince Ziyazan bin Haitham Al Said
+i18n:
+  source: en
+  machine: [tr, en]
+time:
+  start: 2026-11-29T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-11-29T18:00Z
+regions: [gulf-red-sea]
+sources:
+  - url: http://government.ru/news/60595/
+    title: Андрей Никитин провёл переговоры с Заместителем Председателя Правительства Султаната Оман по экономическим вопросам, Наследным принцем Зиязаном бен Хейсамом Аль Саидом
+    published_at: 2026-11-29T18:00Z
+    lang: ru
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-rus-government-ru. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-rus-government-ru. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

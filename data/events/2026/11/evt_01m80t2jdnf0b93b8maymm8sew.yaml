@@ -18,6 +18,10 @@ sources:
     title: State Special Transport Service deminers clear over 230,000 hectares of liberated territory
     published_at: 2026-11-21T22:40Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129060518/https://www.ukrinform.net/rubric-ato/4187082-state-special-transport-service-deminers-clear-over-230000-hectares-of-liberated-territory.html
+        captured_at: 2026-11-29T06:05:18Z
 assessment:
   status: unverified
   credibility: 6

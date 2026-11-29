@@ -24,6 +24,10 @@ sources:
     title: Russian forces launch nearly 30 attacks on Dnipropetrovsk region, injuring five
     published_at: 2026-11-21T18:15Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129055742/https://www.ukrinform.net/rubric-ato/4187232-russian-forces-launch-nearly-30-attacks-on-dnipropetrovsk-region-injuring-five.html
+        captured_at: 2026-11-29T05:57:42Z
 assessment:
   status: unverified
   credibility: 6

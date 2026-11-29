@@ -18,6 +18,10 @@ sources:
     title: Jet-powered drone violates Moldovan airspace twice
     published_at: 2026-11-21T21:40Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129060341/https://www.ukrinform.net/rubric-ato/4187255-jetpowered-drone-violates-moldovan-airspace-twice.html
+        captured_at: 2026-11-29T06:03:41Z
 assessment:
   status: unverified
   credibility: 6

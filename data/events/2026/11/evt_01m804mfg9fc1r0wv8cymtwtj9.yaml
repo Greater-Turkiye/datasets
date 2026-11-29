@@ -24,6 +24,10 @@ sources:
     title: Airport in Russia’s Kaliningrad region temporarily closed amid drone threat – social media
     published_at: 2026-11-21T19:10Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129055741/https://www.ukrinform.net/rubric-ato/4187239-airport-in-russias-kaliningrad-region-temporarily-closed-amid-drone-threat-social-media.html
+        captured_at: 2026-11-29T05:57:41Z
 assessment:
   status: unverified
   credibility: 6

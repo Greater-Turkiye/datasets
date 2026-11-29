@@ -1,0 +1,27 @@
+id: evt_01m8mtzmkee29vy2src1r7gfzc
+schema: event/1
+event_type: kinetic.attack
+title:
+  tr: Alfa özel kuvvetleri, geçen hafta 4.932 Rus askerinin öldürüldüğünü doğruladı
+  en: Alpha special forces confirm 4,932 Russian soldiers killed over past week
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-11-29T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-11-29T06:41Z
+regions: [black-sea]
+sources:
+  - url: https://www.ukrinform.net/rubric-ato/4189678-alpha-special-forces-confirm-4932-russian-soldiers-killed-over-past-week.html
+    title: Alpha special forces confirm 4,932 Russian soldiers killed over past week
+    published_at: 2026-11-29T06:41Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-ukr-ukrinform-war-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-ukr-ukrinform-war-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

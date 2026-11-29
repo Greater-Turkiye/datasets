@@ -24,6 +24,10 @@ sources:
     title: "Zelensky: Russia attacked Ukrainian bridges 109 times before Ukraine struck Kerch Bridge"
     published_at: 2026-11-21T12:28Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261122021401/https://www.ukrinform.net/rubric-ato/4187137-zelensky-russia-attacked-ukrainian-bridges-109-times-before-ukraine-struck-kerch-bridge.html
+        captured_at: 2026-11-22T02:14:01Z
 assessment:
   status: unverified
   credibility: 6

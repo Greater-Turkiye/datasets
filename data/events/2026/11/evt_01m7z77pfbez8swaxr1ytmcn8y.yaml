@@ -24,6 +24,10 @@ sources:
     title: Russian forces hit industrial facility in Rivne region overnight, one person injured
     published_at: 2026-11-21T09:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129150855/https://www.ukrinform.net/rubric-ato/4187093-russian-forces-hit-industrial-facility-in-rivne-region-overnight-one-person-injured.html
+        captured_at: 2026-11-29T15:08:55Z
 assessment:
   status: unverified
   credibility: 6

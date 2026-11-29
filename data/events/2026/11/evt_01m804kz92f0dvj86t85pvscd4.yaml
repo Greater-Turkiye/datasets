@@ -24,6 +24,10 @@ sources:
     title: Russian drone strikes private enterprise in Poltava region
     published_at: 2026-11-21T13:52Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261122203352/https://www.ukrinform.net/rubric-ato/4187171-russian-drone-strikes-private-enterprise-in-poltava-region.html
+        captured_at: 2026-11-22T20:33:52Z
 assessment:
   status: unverified
   credibility: 6

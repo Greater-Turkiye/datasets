@@ -24,6 +24,10 @@ sources:
     title: Electricity supply situation remains difficult in Odesa region – Ministry of Energy
     published_at: 2026-11-21T16:54Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261121183144/https://www.ukrinform.net/rubric-ato/4187223-electricity-supply-situation-remains-difficult-in-odesa-region-ministry-of-energy.html
+        captured_at: 2026-11-21T18:31:44Z
 assessment:
   status: unverified
   credibility: 6

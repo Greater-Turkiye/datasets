@@ -18,6 +18,10 @@ sources:
     title: Injury toll in Russian attack on Kryvyi Rih rises to 73, including nine children
     published_at: 2026-11-21T20:25Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129055815/https://www.ukrinform.net/rubric-ato/4187248-injury-toll-in-russian-attack-on-kryvyi-rih-rises-to-73-including-nine-children.html
+        captured_at: 2026-11-29T05:58:15Z
 assessment:
   status: unverified
   credibility: 6
