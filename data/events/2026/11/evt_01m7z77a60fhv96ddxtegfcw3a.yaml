@@ -18,6 +18,10 @@ sources:
     title: "War update: 203 combat engagements on front line over past day, most in Pokrovsk direction"
     published_at: 2026-11-21T07:51Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129054511/https://www.ukrinform.net/rubric-ato/4187060-war-update-203-combat-engagements-on-front-line-over-past-day-most-in-pokrovsk-direction.html
+        captured_at: 2026-11-29T05:45:11Z
 assessment:
   status: unverified
   credibility: 6

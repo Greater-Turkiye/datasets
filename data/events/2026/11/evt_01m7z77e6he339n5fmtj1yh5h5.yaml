@@ -24,6 +24,10 @@ sources:
     title: Crimean bridge, which Putin uses to transport weapons, to not remain standing, Zelensky says
     published_at: 2026-11-21T08:37Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129054506/https://www.ukrinform.net/rubric-ato/4187063-crimean-bridge-which-putin-uses-to-transport-weapons-to-not-remain-standing-zelensky-says.html
+        captured_at: 2026-11-29T05:45:06Z
 assessment:
   status: unverified
   credibility: 6

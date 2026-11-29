@@ -18,6 +18,10 @@ sources:
     title: Ukrainian forces strike bridge, ammunition depot and Russian command posts
     published_at: 2026-11-21T10:42Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129150851/https://www.ukrinform.net/rubric-ato/4187102-ukrainian-forces-strike-bridge-ammunition-depot-and-russian-command-posts.html
+        captured_at: 2026-11-29T15:08:51Z
 assessment:
   status: unverified
   credibility: 6

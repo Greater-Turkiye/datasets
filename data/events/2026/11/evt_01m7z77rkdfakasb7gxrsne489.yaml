@@ -18,6 +18,10 @@ sources:
     title: Iranian Foreign Minister Says Case For Changing Country's Nuclear Doctrine Has 'Strong Logic'
     published_at: 2026-11-21T10:17Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129054942/https://www.rferl.org/a/iran-nuclear-doctrine-change-bomb/33903080.html
+        captured_at: 2026-11-29T05:49:42Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: Kindergarten hit in Russian attack on Zaporizhzhia, man injured
     published_at: 2026-11-21T05:15Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129054144/https://www.ukrinform.net/rubric-ato/4187032-kindergarten-hit-in-russian-attack-on-zaporizhzhia-man-injured.html
+        captured_at: 2026-11-29T05:41:44Z
 assessment:
   status: unverified
   credibility: 6

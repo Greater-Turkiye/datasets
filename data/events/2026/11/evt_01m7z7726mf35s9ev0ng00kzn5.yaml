@@ -32,6 +32,10 @@ sources:
     title: Injury toll in Russian attacks on Kryvyi Rih rises to 60
     published_at: 2026-11-21T09:35Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129054423/https://www.ukrinform.net/rubric-ato/4187086-injury-toll-in-russian-attacks-on-kryvyi-rih-rises-to-60.html
+        captured_at: 2026-11-29T05:44:23Z
 assessment:
   status: unverified
   credibility: 6

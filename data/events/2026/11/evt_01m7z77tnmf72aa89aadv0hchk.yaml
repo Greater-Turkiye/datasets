@@ -18,6 +18,10 @@ sources:
     title: World Champion Boxer 'Pink Panther' Says She Will Fight For Ukraine In The Ring
     published_at: 2026-11-21T10:36Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129150826/https://www.rferl.org/a/ukraine-boxing-champion-pink-panther/33902103.html
+        captured_at: 2026-11-29T15:08:26Z
 assessment:
   status: unverified
   credibility: 6

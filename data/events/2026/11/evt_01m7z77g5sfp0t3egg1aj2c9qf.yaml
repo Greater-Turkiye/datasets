@@ -24,6 +24,10 @@ sources:
     title: Kyiv reports damage in three districts after morning Russian attack, two people injured
     published_at: 2026-11-21T08:56Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129150627/https://www.ukrinform.net/rubric-ato/4187078-kyiv-reports-damage-in-three-districts-after-morning-russian-attack-two-people-injured.html
+        captured_at: 2026-11-29T15:06:27Z
 assessment:
   status: unverified
   credibility: 6

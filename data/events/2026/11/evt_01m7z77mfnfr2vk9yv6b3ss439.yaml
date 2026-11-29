@@ -24,6 +24,10 @@ sources:
     title: Russian forces strike civilian and energy infrastructure in Zhytomyr region, two people injured
     published_at: 2026-11-21T09:15Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129054645/https://www.ukrinform.net/rubric-ato/4187081-russian-forces-strike-civilian-and-energy-infrastructure-in-zhytomyr-region-two-people-injured.html
+        captured_at: 2026-11-29T05:46:45Z
 assessment:
   status: unverified
   credibility: 6

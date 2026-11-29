@@ -18,6 +18,10 @@ sources:
     title: Russia launches another attack on Kryvyi Rih, fire breaks out at industrial facility
     published_at: 2026-11-21T04:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129053949/https://www.ukrinform.net/rubric-ato/4187031-russia-launches-another-attack-on-kryvyi-rih-fire-breaks-out-at-industrial-facility.html
+        captured_at: 2026-11-29T05:39:49Z
 assessment:
   status: unverified
   credibility: 6
