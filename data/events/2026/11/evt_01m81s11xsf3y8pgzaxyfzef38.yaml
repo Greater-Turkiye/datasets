@@ -18,6 +18,10 @@ sources:
     title: Russia launches approximately 2,700 drones, nearly 1,460 glide bombs, and 165 missiles at Ukraine in one week – Zelensky
     published_at: 2026-11-22T09:52Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129061030/https://www.ukrinform.net/rubric-ato/4187329-russia-launches-approximately-2700-drones-nearly-1460-glide-bombs-and-165-missiles-at-ukraine-in-one-week-zelensky.html
+        captured_at: 2026-11-29T06:10:30Z
 assessment:
   status: unverified
   credibility: 6

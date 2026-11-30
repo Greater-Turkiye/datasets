@@ -24,6 +24,10 @@ sources:
     title: Russian forces shell nine settlements in Kharkiv region over past day
     published_at: 2026-11-22T09:17Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129060817/https://www.ukrinform.net/rubric-ato/4187324-russian-forces-shell-nine-settlements-in-kharkiv-region-over-past-day.html
+        captured_at: 2026-11-29T06:08:17Z
 assessment:
   status: unverified
   credibility: 6

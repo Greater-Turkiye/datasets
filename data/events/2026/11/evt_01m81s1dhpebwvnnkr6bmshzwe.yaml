@@ -18,6 +18,10 @@ sources:
     title: Security forces kill senior ISIS figure in Diyala
     published_at: 2026-11-22T13:05Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261130061049/https://shafaq.com/en/Security/Security-forces-kill-senior-ISIS-figure-in-Diyala
+        captured_at: 2026-11-30T06:10:49Z
 assessment:
   status: unverified
   credibility: 6

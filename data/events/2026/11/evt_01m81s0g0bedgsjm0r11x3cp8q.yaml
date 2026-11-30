@@ -24,6 +24,10 @@ sources:
     title: Residential building damaged in Russian drone attack in Vyshhorod district, residents evacuated
     published_at: 2026-11-22T05:30Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129060333/https://www.ukrinform.net/rubric-ato/4187278-residential-building-damaged-in-russian-drone-attack-in-vyshhorod-district-residents-evacuated.html
+        captured_at: 2026-11-29T06:03:33Z
 assessment:
   status: unverified
   credibility: 6

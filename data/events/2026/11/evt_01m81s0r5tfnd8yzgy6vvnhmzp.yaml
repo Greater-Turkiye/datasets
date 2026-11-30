@@ -24,6 +24,10 @@ sources:
     title: Russian National Guard headquarters in Krasnodar possibly caught fire after drone attack – media
     published_at: 2026-11-22T07:48Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129060822/https://www.ukrinform.net/rubric-ato/4187300-russian-national-guard-headquarters-in-krasnodar-possibly-caught-fire-after-drone-attack-media.html
+        captured_at: 2026-11-29T06:08:22Z
 assessment:
   status: unverified
   credibility: 6

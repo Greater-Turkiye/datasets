@@ -24,10 +24,18 @@ sources:
     title: Drone attack damages apartment block in Kyiv region, people may be trapped under rubble
     published_at: 2026-11-22T08:08Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261124073635/https://www.ukrinform.net/rubric-ato/4187306-drone-attack-damages-apartment-block-in-kyiv-region-people-may-be-trapped-under-rubble.html
+        captured_at: 2026-11-24T07:36:35Z
   - url: https://www.ukrinform.net/rubric-ato/4187332-attack-on-vyshhorod-district-eight-people-may-be-trapped-under-rubble-of-apartment-building.html
     title: "Attack on Vyshhorod district: Eight people may be trapped under rubble of apartment building"
     published_at: 2026-11-22T10:18Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261123025813/https://www.ukrinform.net/rubric-ato/4187332-attack-on-vyshhorod-district-eight-people-may-be-trapped-under-rubble-of-apartment-building.html
+        captured_at: 2026-11-23T02:58:13Z
 assessment:
   status: unverified
   credibility: 6

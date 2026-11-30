@@ -24,6 +24,10 @@ sources:
     title: Up to 15 people may be trapped under rubble of damaged building in Dymer
     published_at: 2026-11-22T10:38Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129061030/https://www.ukrinform.net/rubric-ato/4187352-up-to-15-people-may-be-trapped-under-rubble-of-damaged-building-in-dymer.html
+        captured_at: 2026-11-29T06:10:30Z
 assessment:
   status: unverified
   credibility: 6
