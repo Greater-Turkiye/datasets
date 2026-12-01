@@ -24,6 +24,10 @@ sources:
     title: Russia strikes gas service facility in Dnipropetrovsk region with guided bomb, several injured
     published_at: 2026-11-22T15:20Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261126130530/https://www.ukrinform.net/rubric-ato/4187418-russia-strikes-gas-service-facility-in-dnipropetrovsk-region-with-guided-bomb-several-injured.html
+        captured_at: 2026-11-26T13:05:30Z
 assessment:
   status: unverified
   credibility: 6

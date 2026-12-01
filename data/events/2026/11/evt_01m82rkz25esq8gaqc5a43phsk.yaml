@@ -24,6 +24,10 @@ sources:
     title: Russian forces pound Dnipropetrovsk region with over 40 attacks, one killed, several injured
     published_at: 2026-11-22T17:30Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261123104254/https://www.ukrinform.net/rubric-ato/4187442-russian-forces-pound-dnipropetrovsk-region-with-over-40-attacks-one-killed-several-injured.html
+        captured_at: 2026-11-23T10:42:54Z
 assessment:
   status: unverified
   credibility: 6

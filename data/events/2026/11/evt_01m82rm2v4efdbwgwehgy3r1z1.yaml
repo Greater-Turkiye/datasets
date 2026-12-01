@@ -24,14 +24,26 @@ sources:
     title: Death toll from Russian attack on supermarket in Vyshneve rises to two
     published_at: 2026-11-22T18:38Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261123094117/https://www.ukrinform.net/rubric-ato/4187456-death-toll-from-russian-attack-on-supermarket-in-vyshneve-rises-to-two.html
+        captured_at: 2026-11-23T09:41:17Z
   - url: https://www.ukrinform.net/rubric-ato/4187471-death-toll-from-russian-strike-on-supermarket-in-vyshneve-rises-to-three.html
     title: Death toll from Russian strike on supermarket in Vyshneve rises to three
     published_at: 2026-11-22T19:37Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261123063115/https://www.ukrinform.net/rubric-ato/4187471-death-toll-from-russian-strike-on-supermarket-in-vyshneve-rises-to-three.html
+        captured_at: 2026-11-23T06:31:15Z
   - url: https://www.ukrinform.net/rubric-ato/4187474-death-toll-from-russian-attack-in-dymer-rises-to-four-zelensky.html
     title: Death toll from Russian attack in Dymer rises to four – Zelensky
     published_at: 2026-11-22T19:56Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261122230104/https://www.ukrinform.net/rubric-ato/4187474-death-toll-from-russian-attack-in-dymer-rises-to-four-zelensky.html
+        captured_at: 2026-11-22T23:01:04Z
 assessment:
   status: unverified
   credibility: 6

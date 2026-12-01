@@ -24,10 +24,18 @@ sources:
     title: Woman injured in Russian drone attack on Bila Tserkva district in Kyiv region
     published_at: 2026-11-22T16:05Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261123122318/https://www.ukrinform.net/rubric-ato/4187424-woman-injured-in-russian-drone-attack-on-bila-tserkva-district-in-kyiv-region.html
+        captured_at: 2026-11-23T12:23:18Z
   - url: https://www.ukrinform.net/rubric-ato/4187458-man-killed-in-russian-attack-in-bila-tserkva-district.html
     title: Man killed in Russian attack in Bila Tserkva district
     published_at: 2026-11-22T18:54Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261124030022/https://www.ukrinform.net/rubric-ato/4187458-man-killed-in-russian-attack-in-bila-tserkva-district.html
+        captured_at: 2026-11-24T03:00:22Z
 assessment:
   status: unverified
   credibility: 6

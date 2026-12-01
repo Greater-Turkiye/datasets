@@ -1,0 +1,27 @@
+id: evt_01m8qhxpcjev4vxrp7th5t4r2a
+schema: event/1
+event_type: kinetic.drone-strike
+title:
+  tr: Ukrayna kuvvetleri bir haftada 871'i jet motorlu olmak üzere 1.600 Rus dronunu etkisiz hâle getirdi
+  en: Ukrainian forces neutralize 1,600 Russian drones in one week, including 871 jet-powered ones
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-11-30T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-11-30T05:05Z
+regions: [black-sea]
+sources:
+  - url: https://www.ukrinform.net/rubric-ato/4189900-ukrainian-forces-neutralize-1600-russian-drones-in-one-week-including-871-jetpowered-ones.html
+    title: Ukrainian forces neutralize 1,600 Russian drones in one week, including 871 jet-powered ones
+    published_at: 2026-11-30T05:05Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-ukr-ukrinform-war-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-ukr-ukrinform-war-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

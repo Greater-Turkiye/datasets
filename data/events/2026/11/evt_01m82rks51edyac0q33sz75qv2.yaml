@@ -24,6 +24,10 @@ sources:
     title: One killed, three injured in Russian attack on store in Kyiv region
     published_at: 2026-11-22T16:27Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261123113512/https://www.ukrinform.net/rubric-ato/4187427-one-killed-three-injured-in-russian-attack-on-store-in-kyiv-region.html
+        captured_at: 2026-11-23T11:35:12Z
 assessment:
   status: unverified
   credibility: 6

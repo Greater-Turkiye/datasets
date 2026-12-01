@@ -24,6 +24,10 @@ sources:
     title: Rescuers Search For Victims After Russia Attacks Apartment Building Near Kyiv
     published_at: 2026-11-22T18:46Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261123145227/https://www.rferl.org/a/ukraine-dymer-russian-strike-apartment-building/33903592.html
+        captured_at: 2026-11-23T14:52:27Z
 assessment:
   status: unverified
   credibility: 6
