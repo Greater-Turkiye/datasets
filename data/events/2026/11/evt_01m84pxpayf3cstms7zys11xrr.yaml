@@ -18,6 +18,10 @@ sources:
     title: Russia loses 2,471 troops, three multiple rocket launchers in Ukraine war over past day
     published_at: 2026-11-23T06:18Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261124144710/https://www.ukrinform.net/rubric-ato/4187517-russia-loses-2471-troops-three-multiple-rocket-launchers-in-ukraine-war-over-past-day.html
+        captured_at: 2026-11-24T14:47:10Z
 assessment:
   status: unverified
   credibility: 6

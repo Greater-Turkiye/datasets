@@ -24,6 +24,10 @@ sources:
     title: Russian attacks on Kharkiv continue, strike reported in one district
     published_at: 2026-11-22T20:31Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261123030203/https://www.ukrinform.net/rubric-ato/4187481-russian-attacks-on-kharkiv-continue-strike-reported-in-one-district.html
+        captured_at: 2026-11-23T03:02:03Z
 assessment:
   status: unverified
   credibility: 6

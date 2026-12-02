@@ -18,6 +18,10 @@ sources:
     title: Montenegro defense minister arrives in Armenia on official visit
     published_at: 2026-11-23T04:16Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261202011322/https://news.am/en/news/1076487
+        captured_at: 2026-12-02T01:13:22Z
 assessment:
   status: unverified
   credibility: 6

@@ -18,6 +18,10 @@ sources:
     title: 46th Croatian Contingent Set to Deploy to NATO’s KFOR Peace-Support Operation in Kosovo
     published_at: 2026-11-19T13:23Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261202011248/https://www.morh.hr/en/46th-croatian-contingent-set-to-deploy-to-natos-kfor-peace-support-operation-in-kosovo/
+        captured_at: 2026-12-02T01:12:48Z
 assessment:
   status: unverified
   credibility: 6

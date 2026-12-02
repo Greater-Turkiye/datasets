@@ -24,6 +24,10 @@ sources:
     title: Russian forces strike Sloviansk, killing two, injuring three others
     published_at: 2026-11-22T21:52Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261123033511/https://www.ukrinform.net/rubric-ato/4187484-russian-forces-strike-sloviansk-killing-two-injuring-three-others.html
+        captured_at: 2026-11-23T03:35:11Z
 assessment:
   status: unverified
   credibility: 6

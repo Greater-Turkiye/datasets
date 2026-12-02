@@ -24,6 +24,10 @@ sources:
     title: Libya Says Suspected Drone Boat Hit Russian Ship Near Benghazi Amid Ukraine Speculation
     published_at: 2026-11-22T23:01Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261127020141/https://www.rferl.org/a/benghazi-libya-russian-ship-sunk-drone-ukraine/33903623.html
+        captured_at: 2026-11-27T02:01:41Z
 assessment:
   status: unverified
   credibility: 6

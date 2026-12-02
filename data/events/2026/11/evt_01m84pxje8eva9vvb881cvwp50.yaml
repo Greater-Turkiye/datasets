@@ -24,6 +24,10 @@ sources:
     title: Woman injured in drone attack in Zaporizhzhia
     published_at: 2026-11-23T05:36Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261124084816/https://www.ukrinform.net/rubric-ato/4187509-woman-injured-in-drone-attack-in-zaporizhzhia.html
+        captured_at: 2026-11-24T08:48:16Z
 assessment:
   status: unverified
   credibility: 6

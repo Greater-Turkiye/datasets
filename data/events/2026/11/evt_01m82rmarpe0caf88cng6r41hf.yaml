@@ -24,6 +24,10 @@ sources:
     title: Shahed drone strikes kindergarten in Kharkiv, several injured
     published_at: 2026-11-22T21:02Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261122230104/https://www.ukrinform.net/rubric-ato/4187482-shahed-drone-strikes-kindergarten-in-kharkiv-several-injured.html
+        captured_at: 2026-11-22T23:01:04Z
 assessment:
   status: unverified
   credibility: 6

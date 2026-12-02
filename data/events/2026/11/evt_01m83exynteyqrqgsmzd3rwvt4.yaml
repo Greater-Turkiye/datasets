@@ -18,6 +18,10 @@ sources:
     title: Europe Is ‘Somewhere Between Peace And War’ With Russia, Former Finnish Defense Chief Says
     published_at: 2026-11-22T23:11Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261128174118/https://www.rferl.org/a/lindberg-finland-sparta-russia-ukraine-war-europe/33903620.html
+        captured_at: 2026-11-28T17:41:18Z
 assessment:
   status: unverified
   credibility: 6
