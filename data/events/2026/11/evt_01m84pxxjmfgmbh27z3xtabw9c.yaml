@@ -18,6 +18,10 @@ sources:
     title: Air defenses neutralize 134 of 153 Russian drones launched at Ukraine overnight
     published_at: 2026-11-23T06:55Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261124013452/https://www.ukrinform.net/rubric-ato/4187520-air-defenses-neutralize-134-of-153-russian-drones-launched-at-ukraine-overnight.html
+        captured_at: 2026-11-24T01:34:52Z
 assessment:
   status: unverified
   credibility: 6

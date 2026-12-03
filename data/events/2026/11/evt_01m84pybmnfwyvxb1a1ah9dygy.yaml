@@ -18,6 +18,10 @@ sources:
     title: UK statement on Ukraine - IAEA Board of Governors November 2026
     published_at: 2026-11-23T09:49Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261124185713/https://www.gov.uk/government/speeches/uk-statement-on-ukraine-iaea-board-of-governors-november-2026
+        captured_at: 2026-11-24T18:57:13Z
 assessment:
   status: unverified
   credibility: 6

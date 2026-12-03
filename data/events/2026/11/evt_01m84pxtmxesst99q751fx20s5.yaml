@@ -18,6 +18,10 @@ sources:
     title: "Armenia premier: After adoption of new constitution, we will sign, ratify peace agreement with Azerbaijan (VIDEO)"
     published_at: 2026-11-23T06:40Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261203062235/https://news.am/en/news/1076517
+        captured_at: 2026-12-03T06:22:35Z
 assessment:
   status: unverified
   credibility: 6

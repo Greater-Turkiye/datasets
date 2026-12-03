@@ -18,6 +18,10 @@ sources:
     title: Enterprise, private homes damaged in Russian attack on Vinnytsia region
     published_at: 2026-11-23T08:40Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261126050708/https://www.ukrinform.net/rubric-ato/4187559-enterprise-private-homes-damaged-in-russian-attack-on-vinnytsia-region.html
+        captured_at: 2026-11-26T05:07:08Z
 assessment:
   status: unverified
   credibility: 6

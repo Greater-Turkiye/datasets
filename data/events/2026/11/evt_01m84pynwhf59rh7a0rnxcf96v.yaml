@@ -24,6 +24,10 @@ sources:
     title: Ukraine Strikes Russian Warship, Cargo Vessel Off Libya's Coast
     published_at: 2026-11-23T11:16Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261124205249/https://www.rferl.org/a/ukraine-strikes-russian-warship-off-libya-s-coast/33904036.html
+        captured_at: 2026-11-24T20:52:49Z
 assessment:
   status: unverified
   credibility: 6

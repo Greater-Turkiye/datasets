@@ -1,0 +1,27 @@
+id: evt_01m8x8pak7etqa9nf6e4t3xw4d
+schema: event/1
+event_type: diplomatic.statement
+title:
+  tr: Güvenlik Konseyi'nin Huti Gözaltısında Bulunan İnsan Hakları Yüksek Komiserliği (OHCHR) Personelinin Ölümü Hakkında Basın Açıklaması
+  en: Security Council Press Statement on Death of OHCHR Staff Member in Houthi Detention
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-01T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-01T16:39Z
+regions: [gulf-red-sea]
+sources:
+  - url: https://press.un.org/en/2026/sc16522.doc.htm
+    title: Security Council Press Statement on Death of OHCHR Staff Member in Houthi Detention
+    published_at: 2026-12-01T16:39Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: un-press-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: un-press-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

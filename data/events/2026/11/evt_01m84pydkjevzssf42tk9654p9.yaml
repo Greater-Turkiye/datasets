@@ -24,6 +24,10 @@ sources:
     title: Two people still missing after Russian strike on Dymer, Zelensky says
     published_at: 2026-11-23T10:25Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261130133204/https://www.ukrinform.net/rubric-ato/4187609-two-people-still-missing-after-russian-strike-on-dymer-zelensky-says.html
+        captured_at: 2026-11-30T13:32:04Z
 assessment:
   status: unverified
   credibility: 6

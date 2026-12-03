@@ -18,6 +18,10 @@ sources:
     title: FM presents Azerbaijan's first reaction to text of Armenia draft new constitution
     published_at: 2026-11-23T11:14Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261203062714/https://news.am/en/news/1076621
+        captured_at: 2026-12-03T06:27:14Z
 assessment:
   status: unverified
   credibility: 6

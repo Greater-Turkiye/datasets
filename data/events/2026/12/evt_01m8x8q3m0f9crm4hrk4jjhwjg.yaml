@@ -1,0 +1,27 @@
+id: evt_01m8x8q3m0f9crm4hrk4jjhwjg
+schema: event/1
+event_type: exercise.military
+title:
+  tr: Arnavutluk'taki suç şebekeleri polisi alt etmek için teknolojiden nasıl yararlanıyor?
+  en: How Albania’s Criminal Networks Harness Tech to Outsmart the Police
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-02T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-02T06:57Z
+regions: [balkans]
+sources:
+  - url: https://balkaninsight.com/2026/12/02/how-albanias-criminal-networks-harness-tech-to-outsmart-the-police/bi/
+    title: How Albania’s Criminal Networks Harness Tech to Outsmart the Police
+    published_at: 2026-12-02T06:57Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-bih-balkaninsight. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-bih-balkaninsight. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

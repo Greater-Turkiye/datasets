@@ -1,0 +1,27 @@
+id: evt_01m8x8kezvfcksj3h9ep4g1c68
+schema: event/1
+event_type: kinetic.attack
+title:
+  tr: "\"Yeni Bir Hayatta Kalma Seviyesi\": Kırım, Rusya'ya giden karayolu köprüsünün kesilmesinin ardından zorluk yaşıyor"
+  en: "'A New Level Of Survival': Crimea Struggles After Road Bridge To Russia Severed"
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-11-30T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-11-30T20:03Z
+regions: [black-sea]
+sources:
+  - url: https://www.rferl.org/a/crimea-life-after-bridge-strikes-power-fuel-shortages/33908589.html
+    title: "'A New Level Of Survival': Crimea Struggles After Road Bridge To Russia Severed"
+    published_at: 2026-11-30T20:03Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-rferl-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-rferl-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]
