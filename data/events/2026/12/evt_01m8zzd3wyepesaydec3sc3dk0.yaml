@@ -1,0 +1,27 @@
+id: evt_01m8zzd3wyepesaydec3sc3dk0
+schema: event/1
+event_type: policy.sanctions
+title:
+  tr: Birleşik Krallık, yeni yaptırım turuyla Kremlin'in uzayı silahlandırma girişimlerini hedef alıyor
+  en: UK targets Kremlin’s attempts to weaponise space with new round of sanctions
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-02T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-02T09:12Z
+regions: [black-sea]
+sources:
+  - url: https://www.gov.uk/government/news/uk-targets-kremlins-attempts-to-weaponise-space-with-new-round-of-sanctions
+    title: UK targets Kremlin’s attempts to weaponise space with new round of sanctions
+    published_at: 2026-12-02T09:12Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: atom-gbr-fcdo. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: atom-gbr-fcdo. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

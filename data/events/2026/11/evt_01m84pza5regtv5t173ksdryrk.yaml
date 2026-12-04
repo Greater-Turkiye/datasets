@@ -24,6 +24,10 @@ sources:
     title: Russian attacks target railways and energy infrastructure since yesterday, six killed across Ukraine
     published_at: 2026-11-23T13:52Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261124050436/https://www.ukrinform.net/rubric-ato/4187713-russian-attacks-target-railways-and-energy-infrastructure-since-yesterday-six-killed-across-ukraine.html
+        captured_at: 2026-11-24T05:04:36Z
 assessment:
   status: unverified
   credibility: 6

@@ -18,6 +18,10 @@ sources:
     title: Ukraine has liberated more territory than Russia has captured over past two months – Khmara
     published_at: 2026-11-23T13:23Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261124161911/https://www.ukrinform.net/rubric-ato/4187692-ukraine-has-liberated-more-territory-than-russia-has-captured-over-past-two-months-khmara.html
+        captured_at: 2026-11-24T16:19:11Z
 assessment:
   status: unverified
   credibility: 6

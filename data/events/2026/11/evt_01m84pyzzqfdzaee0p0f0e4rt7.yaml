@@ -24,6 +24,10 @@ sources:
     title: Two killed, two injured as Russian drone hits evacuation vehicle in Kramatorsk
     published_at: 2026-11-23T12:23Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261124230244/https://www.ukrinform.net/rubric-ato/4187659-two-killed-two-injured-as-russian-drone-hits-evacuation-vehicle-in-kramatorsk.html
+        captured_at: 2026-11-24T23:02:44Z
 assessment:
   status: unverified
   credibility: 6

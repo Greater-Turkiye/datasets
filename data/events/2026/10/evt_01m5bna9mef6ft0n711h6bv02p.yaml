@@ -24,6 +24,10 @@ sources:
     title: Meet the Army Athletes Competing in the United World Wrestling Championships
     published_at: 2026-10-19T20:13Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261204073834/https://www.war.gov/News/Feature-Stories/Story/Article/4628733/meet-the-army-athletes-competing-in-the-united-world-wrestling-championships/
+        captured_at: 2026-12-04T07:38:34Z
 assessment:
   status: unverified
   credibility: 6

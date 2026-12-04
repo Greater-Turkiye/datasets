@@ -18,6 +18,10 @@ sources:
     title: USS Bulkeley participates in Mavi Balina 2026
     published_at: 2026-11-20T08:33Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261204073846/https://www.c6f.navy.mil/Press-Room/News/Article/4655420/uss-bulkeley-participates-in-mavi-balina-2026/
+        captured_at: 2026-12-04T07:38:46Z
 assessment:
   status: unverified
   credibility: 6

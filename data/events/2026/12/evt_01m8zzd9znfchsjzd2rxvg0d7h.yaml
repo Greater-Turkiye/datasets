@@ -1,0 +1,27 @@
+id: evt_01m8zzd9znfchsjzd2rxvg0d7h
+schema: event/1
+event_type: diplomatic.talks
+title:
+  tr: "New York Post: Papa Leo, Davos'taki bir sonraki Dünya Ekonomik Forumu'nda açılış konuşmacısı olabilir"
+  en: "New York Post: Pope Leo may be keynote speaker at next World Economic Forum in Davos"
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-02T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-02T10:54Z
+regions: [caucasus]
+sources:
+  - url: https://news.am/en/news/1078554
+    title: "New York Post: Pope Leo may be keynote speaker at next World Economic Forum in Davos"
+    published_at: 2026-12-02T10:54Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-arm-newsam-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-arm-newsam-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

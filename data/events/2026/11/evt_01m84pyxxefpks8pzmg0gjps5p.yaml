@@ -24,6 +24,10 @@ sources:
     title: "Libya: UN mission urges probe into Benghazi port attacks"
     published_at: 2026-11-23T12:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261204074346/https://news.un.org/feed/view/en/story/2026/11/1168857
+        captured_at: 2026-12-04T07:43:46Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: Ukrainian forces strike Novoshakhtinsk oil refinery, General Staff reports damage
     published_at: 2026-11-23T12:41Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261124224829/https://www.ukrinform.net/rubric-ato/4187663-ukrainian-forces-strike-novoshakhtinsk-oil-refinery-general-staff-reports-damage.html
+        captured_at: 2026-11-24T22:48:29Z
 assessment:
   status: unverified
   credibility: 6

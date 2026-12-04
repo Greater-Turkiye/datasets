@@ -18,6 +18,10 @@ sources:
     title: Phoenix Express 2026 concludes in Tunisia
     published_at: 2026-09-18T11:20Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261204073331/https://www.c6f.navy.mil/Press-Room/News/Article/4604751/phoenix-express-2026-concludes-in-tunisia/
+        captured_at: 2026-12-04T07:33:31Z
 assessment:
   status: unverified
   credibility: 6

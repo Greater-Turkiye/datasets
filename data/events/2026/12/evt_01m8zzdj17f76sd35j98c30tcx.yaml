@@ -1,0 +1,27 @@
+id: evt_01m8zzdj17f76sd35j98c30tcx
+schema: event/1
+event_type: diplomatic.talks
+title:
+  tr: Mihail Mişustin ile Pakistan İslam Cumhuriyeti Başbakanı Şahbaz Şerif arasında gerçekleşen görüşme
+  en: Meeting between Mikhail Mishustin and Prime Minister of the Islamic Republic of Pakistan Shehbaz Sharif
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-02T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-02T11:45Z
+regions: [black-sea]
+sources:
+  - url: http://government.ru/en/news/60620/
+    title: Meeting between Mikhail Mishustin and Prime Minister of the Islamic Republic of Pakistan Shehbaz Sharif
+    published_at: 2026-12-02T11:45Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-rus-government-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-rus-government-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]
