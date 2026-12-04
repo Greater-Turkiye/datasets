@@ -18,6 +18,10 @@ sources:
     title: "Unable to achieve his objectives on the battlefield, President Putin is seeking to weaponise food and energy: UK statement at the UN Security Council"
     published_at: 2026-11-23T17:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261204202633/https://www.gov.uk/government/speeches/unable-to-achieve-his-objectives-on-the-battlefield-president-putin-is-seeking-to-weaponise-food-and-energy-uk-statement-at-the-un-security-council
+        captured_at: 2026-12-04T20:26:33Z
 assessment:
   status: unverified
   credibility: 6

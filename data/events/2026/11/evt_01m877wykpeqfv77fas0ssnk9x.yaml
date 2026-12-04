@@ -18,6 +18,10 @@ sources:
     title: Air defenses neutralize 73 of 96 drones Russia launched against Ukraine overnight
     published_at: 2026-11-24T06:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261203183850/https://www.ukrinform.net/rubric-ato/4187924-air-defenses-neutralize-73-of-96-drones-russia-launched-against-ukraine-overnight.html
+        captured_at: 2026-12-03T18:38:50Z
 assessment:
   status: unverified
   credibility: 6

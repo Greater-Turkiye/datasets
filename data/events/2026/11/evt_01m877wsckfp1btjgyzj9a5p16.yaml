@@ -18,6 +18,10 @@ sources:
     title: Russia’s war casualty toll in Ukraine up by 1,848 over past day
     published_at: 2026-11-24T06:18Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261126041811/https://www.ukrinform.net/rubric-ato/4187903-russias-war-casualty-toll-in-ukraine-up-by-1848-over-past-day.html
+        captured_at: 2026-11-26T04:18:11Z
 assessment:
   status: unverified
   credibility: 6

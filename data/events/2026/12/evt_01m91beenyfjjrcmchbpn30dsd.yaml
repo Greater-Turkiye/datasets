@@ -1,0 +1,27 @@
+id: evt_01m91beenyfjjrcmchbpn30dsd
+schema: event/1
+event_type: air.intercept
+title:
+  tr: Irak güçleri 33,5 kg uyuşturucu taşıyan balonu ele geçirdi
+  en: Iraqi forces intercept balloon carrying 33.5 kg of drugs
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-04T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-04T18:45Z
+regions: [iraq]
+sources:
+  - url: https://shafaq.com/en/Security/Iraqi-forces-intercept-balloon-carrying-33-5-kg-of-drugs
+    title: Iraqi forces intercept balloon carrying 33.5 kg of drugs
+    published_at: 2026-12-04T18:45Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-irq-shafaq-security-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-irq-shafaq-security-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

@@ -18,6 +18,10 @@ sources:
     title: Serbia’s Student Movement Criticises European Parliament’s Vukovar Resolution
     published_at: 2026-11-23T16:08Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261204202316/https://balkaninsight.com/2026/11/23/serbias-student-movement-criticises-european-parliaments-vukovar-resolution/bi/
+        captured_at: 2026-12-04T20:23:16Z
 assessment:
   status: unverified
   credibility: 6

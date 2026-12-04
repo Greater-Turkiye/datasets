@@ -1,0 +1,27 @@
+id: evt_01m91bd5n5et5a9gfatwc48bvz
+schema: event/1
+event_type: diplomatic.statement
+title:
+  tr: "Ukrayna'da adil ve kalıcı bir barışın desteklenmesi: Birleşik Krallık'ın 2026 AGİT Bakanlar Konseyi'ne kapanış konuşması"
+  en: "Supporting a just and lasting peace in Ukraine: UK closing statement to the OSCE Ministerial Council 2026"
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-04T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-04T10:38Z
+regions: [black-sea]
+sources:
+  - url: https://www.gov.uk/government/speeches/supporting-a-just-and-lasting-peace-in-ukraine-uk-closing-statement-to-the-osce-ministerial-council-2026
+    title: "Supporting a just and lasting peace in Ukraine: UK closing statement to the OSCE Ministerial Council 2026"
+    published_at: 2026-12-04T10:38Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: atom-gbr-fcdo. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: atom-gbr-fcdo. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

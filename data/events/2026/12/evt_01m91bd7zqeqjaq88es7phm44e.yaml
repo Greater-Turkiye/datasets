@@ -1,0 +1,33 @@
+id: evt_01m91bd7zqeqjaq88es7phm44e
+schema: event/1
+event_type: policy.defense
+title:
+  tr: Rusya'ya ait bir dronun Kiev'deki Alman Büyükelçiliği yakınlarına düşmesinin ardından Almanya, Ukrayna'ya ek hava savunma füzeleri tedarik edecek.
+  en: Germany to supply Ukraine with additional air defense missiles after Russian drone falling near German embassy in Kyiv
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-04T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-04T10:57Z
+location:
+  geometry: {type: Point, coordinates: [30.515, 50.435]}
+  precision: locality
+  uncertainty_m: 20000
+  method: inferred
+  place_name: {tr: Kyiv, en: Kyiv}
+regions: [black-sea]
+sources:
+  - url: https://news.am/en/news/1079035
+    title: Germany to supply Ukraine with additional air defense missiles after Russian drone falling near German embassy in Kyiv
+    published_at: 2026-12-04T10:57Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-arm-newsam-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Konum, başlıktaki yer adından çıkarıldı (Natural Earth; ±20 km). Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-arm-newsam-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. The location was inferred from the place named in the headline (Natural Earth; ±20 km). Not verified."
+tags: [otomatik]

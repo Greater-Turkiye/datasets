@@ -24,6 +24,10 @@ sources:
     title: Russian strikes on Zaporizhzhia leave two people killed, 11 injured, houses destroyed
     published_at: 2026-11-24T04:20Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261124170935/https://www.ukrinform.net/rubric-ato/4187890-russian-strikes-on-zaporizhzhia-leave-11-injured-houses-destroyed.html
+        captured_at: 2026-11-24T17:09:35Z
 assessment:
   status: unverified
   credibility: 6

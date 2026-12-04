@@ -18,6 +18,10 @@ sources:
     title: Russia develops new reconnaissance version of Molniya drone with gasoline engine – presidential advisor
     published_at: 2026-11-24T03:27Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261203183859/https://www.ukrinform.net/rubric-ato/4187755-russia-develops-new-reconnaissance-version-of-molniya-drone-with-gasoline-engine-presidential-advisor.html
+        captured_at: 2026-12-03T18:38:59Z
 assessment:
   status: unverified
   credibility: 6

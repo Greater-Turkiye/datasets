@@ -1,0 +1,27 @@
+id: evt_01m91bdpzcfcv8ghjh3yjae03w
+schema: event/1
+event_type: policy.defense
+title:
+  tr: Zelenski, Suharevski'nin Deniz Piyadeleri Komutanlığına atanmasını onayladı
+  en: Zelensky approves Sukharevskyi’s appointment as Marine Corps commander
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-04T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-04T13:27Z
+regions: [black-sea]
+sources:
+  - url: https://www.ukrinform.net/rubric-ato/4191749-zelensky-approves-sukharevskyis-appointment-as-marine-corps-commander.html
+    title: Zelensky approves Sukharevskyi’s appointment as Marine Corps commander
+    published_at: 2026-12-04T13:27Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-ukr-ukrinform-war-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-ukr-ukrinform-war-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

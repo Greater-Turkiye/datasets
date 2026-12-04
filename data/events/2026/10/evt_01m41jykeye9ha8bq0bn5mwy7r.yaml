@@ -18,6 +18,10 @@ sources:
     title: USS Gonzalez departs Cyprus
     published_at: 2026-09-29T06:53Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261204202107/https://www.c6f.navy.mil/Press-Room/News/Article/4614518/uss-gonzalez-departs-cyprus/
+        captured_at: 2026-12-04T20:21:07Z
 assessment:
   status: unverified
   credibility: 6

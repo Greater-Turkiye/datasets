@@ -24,6 +24,10 @@ sources:
     title: Ukrainian forces debunk Russian claims that they remotely mined city of Rylsk
     published_at: 2026-11-23T21:34Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261204203128/https://www.ukrinform.net/rubric-ato/4187544-ukrainian-forces-debunk-russian-claims-that-they-remotely-mined-city-of-rylsk.html
+        captured_at: 2026-12-04T20:31:28Z
 assessment:
   status: unverified
   credibility: 6

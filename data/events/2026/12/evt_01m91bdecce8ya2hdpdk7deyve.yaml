@@ -1,0 +1,31 @@
+id: evt_01m91bdecce8ya2hdpdk7deyve
+schema: event/1
+event_type: diplomatic.statement
+title:
+  tr: "Ukraynalı çocukların geri dönüşü: 2026 AGİT Bakanlar Konseyi'ne ortak bildiri"
+  en: "Return of Ukrainian children: joint statement to the OSCE Ministerial Council 2026"
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-04T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-04T11:36Z
+regions: [black-sea]
+sources:
+  - url: https://www.gov.uk/government/speeches/return-of-ukrainian-children-joint-statement-to-the-osce-ministerial-council-2026
+    title: "Return of Ukrainian children: joint statement to the OSCE Ministerial Council 2026"
+    published_at: 2026-12-04T11:36Z
+    lang: en
+  - url: https://www.gov.uk/government/speeches/human-rights-in-the-russian-federation-joint-statement-to-the-osce-ministerial-council-2026
+    title: "Human Rights in the Russian Federation: joint statement to the OSCE Ministerial Council 2026"
+    published_at: 2026-12-04T15:12Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: atom-gbr-fcdo. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: atom-gbr-fcdo. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

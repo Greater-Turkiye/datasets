@@ -24,6 +24,10 @@ sources:
     title: Armenia PM arrives in Romania on official visit (VIDEO)
     published_at: 2026-11-24T03:44Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261204203624/https://news.am/en/news/1076744
+        captured_at: 2026-12-04T20:36:24Z
 assessment:
   status: unverified
   credibility: 6
