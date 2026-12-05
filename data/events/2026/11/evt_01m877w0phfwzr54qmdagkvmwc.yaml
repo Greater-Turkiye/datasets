@@ -18,6 +18,10 @@ sources:
     title: Armenia, Iran sign document on transit cooperation, e-commerce
     published_at: 2026-11-23T15:44Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205060356/https://news.am/en/news/1076707
+        captured_at: 2026-12-05T06:03:56Z
 assessment:
   status: unverified
   credibility: 6

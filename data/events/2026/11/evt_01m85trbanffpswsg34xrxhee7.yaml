@@ -18,6 +18,10 @@ sources:
     title: "Zelensky: Ukraine to continue naval strikes after hitting two Russian vessels off Libya"
     published_at: 2026-11-23T21:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261124143245/https://www.ukrinform.net/rubric-ato/4187865-zelensky-ukraine-to-continue-naval-strikes-after-hitting-two-russian-vessels-off-libya.html
+        captured_at: 2026-11-24T14:32:45Z
 assessment:
   status: unverified
   credibility: 6

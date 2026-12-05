@@ -24,6 +24,10 @@ sources:
     title: General Staff confirms strike on Lukoil oil refinery in Perm
     published_at: 2026-11-23T19:53Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261124222156/https://www.ukrinform.net/rubric-ato/4187846-general-staff-confirms-strike-on-lukoil-oil-refinery-in-perm.html
+        captured_at: 2026-11-24T22:21:56Z
 assessment:
   status: unverified
   credibility: 6

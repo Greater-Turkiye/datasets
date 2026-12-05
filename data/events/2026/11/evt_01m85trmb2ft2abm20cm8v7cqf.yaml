@@ -18,6 +18,10 @@ sources:
     title: Don’t Let Christian Presence in Holy Land Become Memory, Priest Urges at Solidarity Day Commemoration, amid Support for Palestinian Cause, Ending Israeli Occupation
     published_at: 2026-11-24T00:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261204203225/https://press.un.org/en/2026/gapal1498.doc.htm
+        captured_at: 2026-12-04T20:32:25Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: Russia lacks capability to recover Kerch Bridge spans from seabed – Ukrainian Navy spokesperson
     published_at: 2026-11-23T22:27Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261204203155/https://www.ukrinform.net/rubric-ato/4187567-russia-lacks-capability-to-recover-kerch-bridge-spans-from-seabed-ukrainian-navy-spokesperson.html
+        captured_at: 2026-12-04T20:31:55Z
 assessment:
   status: unverified
   credibility: 6

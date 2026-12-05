@@ -18,6 +18,10 @@ sources:
     title: Fighting continues for Verkhnia Tersa in Huliaipole sector – Air Assault Forces
     published_at: 2026-11-23T17:42Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261130125643/https://www.ukrinform.net/rubric-ato/4187817-fighting-continues-for-verkhnia-tersa-in-huliaipole-sector-air-assault-forces.html
+        captured_at: 2026-11-30T12:56:43Z
 assessment:
   status: unverified
   credibility: 6
