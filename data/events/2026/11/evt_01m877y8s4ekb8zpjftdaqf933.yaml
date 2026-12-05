@@ -24,6 +24,10 @@ sources:
     title: Hospital damaged in Russian attack on Odesa
     published_at: 2026-11-24T11:36Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261130033811/https://www.ukrinform.net/rubric-ato/4188038-hospital-damaged-in-russian-attack-on-odesa.html
+        captured_at: 2026-11-30T03:38:11Z
 assessment:
   status: unverified
   credibility: 6

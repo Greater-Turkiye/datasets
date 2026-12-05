@@ -18,6 +18,10 @@ sources:
     title: Zelensky confirms strike on Russian ship in Gulf of Finland
     published_at: 2026-11-24T13:20Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261126235847/https://www.ukrinform.net/rubric-ato/4188087-zelensky-confirms-strike-on-russian-ship-in-gulf-of-finland.html
+        captured_at: 2026-11-26T23:58:47Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: Blocked Kerch Strait further traps Russia's Black Sea Fleet – Ukrainian Navy Spokesperson
     published_at: 2026-11-24T13:59Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261127105824/https://www.ukrinform.net/rubric-ato/4188095-blocked-kerch-strait-further-traps-russias-black-sea-fleet-ukrainian-navy-spokesperson.html
+        captured_at: 2026-11-27T10:58:24Z
 assessment:
   status: unverified
   credibility: 6

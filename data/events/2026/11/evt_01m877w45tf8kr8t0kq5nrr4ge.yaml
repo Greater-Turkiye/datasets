@@ -18,6 +18,10 @@ sources:
     title: Armenia premier travels to Romania on official visit
     published_at: 2026-11-23T16:49Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205060430/https://news.am/en/news/1076719
+        captured_at: 2026-12-05T06:04:30Z
 assessment:
   status: unverified
   credibility: 6

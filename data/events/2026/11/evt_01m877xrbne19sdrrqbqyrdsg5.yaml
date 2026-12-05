@@ -24,6 +24,10 @@ sources:
     title: "Zelensky: Russia focused its attacks on Zhytomyr region last night, defenses worked"
     published_at: 2026-11-24T10:21Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261124193201/https://www.ukrinform.net/rubric-ato/4188006-zelensky-russia-focused-its-attacks-on-zhytomyr-region-last-night-defenses-worked.html
+        captured_at: 2026-11-24T19:32:01Z
 assessment:
   status: unverified
   credibility: 6

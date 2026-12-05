@@ -18,6 +18,10 @@ sources:
     title: "President: Romania supports Armenia in all phases of dialogue with EU"
     published_at: 2026-11-24T11:28Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205151841/https://news.am/en/news/1076864
+        captured_at: 2026-12-05T15:18:41Z
 assessment:
   status: unverified
   credibility: 6

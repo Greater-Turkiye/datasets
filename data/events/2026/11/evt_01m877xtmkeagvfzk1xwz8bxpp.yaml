@@ -18,6 +18,10 @@ sources:
     title: Ukraine has right to strike military targets in Russia, but war must not spread to Baltic Sea – Pistorius
     published_at: 2026-11-24T11:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261201091734/https://www.ukrinform.net/rubric-ato/4188021-ukraine-has-right-to-strike-military-targets-in-russia-but-war-must-not-spread-to-baltic-sea-pistorius.html
+        captured_at: 2026-12-01T09:17:34Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: Ukrainian forces hit Russian military truck concentration area in Bryansk region
     published_at: 2026-11-24T11:19Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261126042336/https://www.ukrinform.net/rubric-ato/4188026-ukrainian-forces-hit-russian-military-truck-concentration-area-in-bryansk-region.html
+        captured_at: 2026-11-26T04:23:36Z
 assessment:
   status: unverified
   credibility: 6
