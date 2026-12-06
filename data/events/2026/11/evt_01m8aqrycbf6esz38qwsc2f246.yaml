@@ -18,6 +18,10 @@ sources:
     title: Ukraine’s Defense Forces strike Savasleyka airfield, hit five aircraft used in attacks on Ukraine
     published_at: 2026-11-25T11:30Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261127132553/https://www.ukrinform.net/rubric-ato/4188463-ukrainian-defense-forces-strike-savasleyka-airfield-in-russia.html
+        captured_at: 2026-11-27T13:25:53Z
 assessment:
   status: unverified
   credibility: 6

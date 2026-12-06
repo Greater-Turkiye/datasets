@@ -18,6 +18,10 @@ sources:
     title: "NATO is defensive. Russia is the aggressor: UK statement to the OSCE"
     published_at: 2026-11-25T13:47Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261202141244/https://www.gov.uk/government/speeches/nato-is-defensive-russia-is-the-aggressor-uk-statement-to-the-osce
+        captured_at: 2026-12-02T14:12:44Z
 assessment:
   status: unverified
   credibility: 6

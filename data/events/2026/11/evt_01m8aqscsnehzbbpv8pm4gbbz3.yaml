@@ -24,6 +24,10 @@ sources:
     title: Khmara, Stoltenberg discuss strengthening Ukraine's air defenses and supporting defense industry
     published_at: 2026-11-25T13:21Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261126085829/https://www.ukrinform.net/rubric-ato/4188516-khmara-stoltenberg-discuss-strengthening-ukraines-air-defenses-and-supporting-defense-industry.html
+        captured_at: 2026-11-26T08:58:29Z
 assessment:
   status: unverified
   credibility: 6

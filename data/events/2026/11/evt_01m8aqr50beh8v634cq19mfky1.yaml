@@ -18,6 +18,10 @@ sources:
     title: ‘The Issue of Armenian Prisoners Must Be a Top Priority on the Agenda of the Security Council Secretary of Their Country of Citizenship:’ Siranush Sahakyan
     published_at: 2026-11-25T06:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206152154/https://news.am/en/news/1076882
+        captured_at: 2026-12-06T15:21:54Z
 assessment:
   status: unverified
   credibility: 6

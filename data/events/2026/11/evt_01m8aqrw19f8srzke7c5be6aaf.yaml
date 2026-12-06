@@ -24,6 +24,10 @@ sources:
     title: Ukrainian forces strike two Russian oil refineries
     published_at: 2026-11-25T11:21Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261126200745/https://www.ukrinform.net/rubric-ato/4188460-ukrainian-forces-strike-two-russian-oil-refineries.html
+        captured_at: 2026-11-26T20:07:45Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: Ukrainian forces thwart Russian attempt to break through near Dobropillia
     published_at: 2026-11-25T15:03Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261126030306/https://www.ukrinform.net/rubric-ato/4188565-ukrainian-forces-thwart-russian-attempt-to-break-through-near-dobropillia.html
+        captured_at: 2026-11-26T03:03:06Z
 assessment:
   status: unverified
   credibility: 6

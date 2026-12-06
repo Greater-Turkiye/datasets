@@ -1,0 +1,27 @@
+id: evt_01m95ys6htedrspzchv64v391d
+schema: event/1
+event_type: procurement.delivery
+title:
+  tr: Zelenski, Gripen savaş uçaklarının önümüzdeki yılın başlarında teslim edileceğini duyurdu
+  en: Zelensky announces delivery of Gripen fighter jets early next year
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-06T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-06T08:40Z
+regions: [black-sea]
+sources:
+  - url: https://www.ukrinform.net/rubric-ato/4192179-zelensky-announces-delivery-of-gripen-fighter-jets-early-next-year.html
+    title: Zelensky announces delivery of Gripen fighter jets early next year
+    published_at: 2026-12-06T08:40Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-ukr-ukrinform-war-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-ukr-ukrinform-war-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]
