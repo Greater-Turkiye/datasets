@@ -24,6 +24,10 @@ sources:
     title: Russian strikes on Odesa region kill two, including 17-year-old boy, injure three
     published_at: 2026-11-24T20:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261126141554/https://www.ukrinform.net/rubric-ato/4188254-russian-strikes-on-odesa-region-kill-two-including-17yearold-boy-injure-three.html
+        captured_at: 2026-11-26T14:15:54Z
 assessment:
   status: unverified
   credibility: 6

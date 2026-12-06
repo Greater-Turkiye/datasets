@@ -24,6 +24,10 @@ sources:
     title: Gaza war has undone 77 years of human development, UN warns
     published_at: 2026-11-23T12:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205235214/https://news.un.org/feed/view/en/story/2026/11/1168862
+        captured_at: 2026-12-05T23:52:14Z
 assessment:
   status: unverified
   credibility: 6

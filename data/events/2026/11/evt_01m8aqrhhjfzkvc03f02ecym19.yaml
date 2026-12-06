@@ -24,6 +24,10 @@ sources:
     title: Injury toll in Russian attack on Kyiv rises to three
     published_at: 2026-11-25T08:39Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261203225555/https://www.ukrinform.net/rubric-ato/4188349-injury-toll-in-russian-attack-on-kyiv-rises-to-three.html
+        captured_at: 2026-12-03T22:55:55Z
 assessment:
   status: unverified
   credibility: 6

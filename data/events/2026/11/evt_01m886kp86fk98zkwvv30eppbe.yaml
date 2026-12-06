@@ -24,6 +24,10 @@ sources:
     title: Debris from Russian drone causes fire in 16-story residential building in Kyiv
     published_at: 2026-11-24T21:57Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261126070850/https://www.ukrinform.net/rubric-ato/4188265-debris-from-russian-drone-causes-fire-in-16story-residential-building-in-kyiv.html
+        captured_at: 2026-11-26T07:08:50Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: Russian drone attack on Volyn region injures five, fire at enterprise extinguished
     published_at: 2026-11-25T07:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261126072650/https://www.ukrinform.net/rubric-ato/4188329-russian-drone-attack-on-volyn-region-injures-five-fire-at-enterprise-extinguished.html
+        captured_at: 2026-11-26T07:26:50Z
 assessment:
   status: unverified
   credibility: 6

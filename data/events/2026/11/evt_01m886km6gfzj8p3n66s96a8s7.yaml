@@ -24,6 +24,10 @@ sources:
     title: Russian drones strike Merefa, Lozova in Kharkiv region, six injured
     published_at: 2026-11-24T21:17Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261204233851/https://www.ukrinform.net/rubric-ato/4188257-russian-drones-strike-merefa-lozova-in-kharkiv-region-six-injured.html
+        captured_at: 2026-12-04T23:38:51Z
 assessment:
   status: unverified
   credibility: 6

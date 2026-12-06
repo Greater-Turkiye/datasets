@@ -24,6 +24,10 @@ sources:
     title: Two Rosneft oil refineries in Russia’s Samara region on fire following drone attack – media
     published_at: 2026-11-25T07:38Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261201073003/https://www.ukrinform.net/rubric-ato/4188325-two-rosneft-oil-refineries-in-russias-samara-region-on-fire-following-drone-attack-media.html
+        captured_at: 2026-12-01T07:30:03Z
 assessment:
   status: unverified
   credibility: 6
