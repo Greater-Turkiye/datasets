@@ -18,6 +18,10 @@ sources:
     title: Injury toll in Russian airstrike on Sloviansk rises to 10, one person killed
     published_at: 2026-11-25T17:18Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261128210832/https://www.ukrinform.net/rubric-ato/4188608-injury-toll-in-russian-airstrike-on-sloviansk-rises-to-10-one-person-killed.html
+        captured_at: 2026-11-28T21:08:32Z
 assessment:
   status: unverified
   credibility: 6

@@ -18,6 +18,10 @@ sources:
     title: Cabinet eases approval of new Ukrainian drones, EW systems and explosives for military use
     published_at: 2026-11-25T20:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261203000211/https://www.ukrinform.net/rubric-ato/4188677-cabinet-eases-approval-of-new-ukrainian-drones-ew-systems-and-explosives-for-military-use.html
+        captured_at: 2026-12-03T00:02:11Z
 assessment:
   status: unverified
   credibility: 6

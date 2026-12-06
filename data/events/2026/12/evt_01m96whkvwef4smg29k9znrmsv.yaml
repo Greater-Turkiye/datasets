@@ -1,0 +1,27 @@
+id: evt_01m96whkvwef4smg29k9znrmsv
+schema: event/1
+event_type: maritime.incident
+title:
+  tr: Pentagon, düşürülen F-16'nın ABD uçağı tarafından yanlışlıkla hedef alındığını açıkladı
+  en: Pentagon Says Downed F-16 Was Mistakenly Targeted By US Aircraft
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-06T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-06T21:44Z
+regions: [gulf-red-sea]
+sources:
+  - url: https://www.rferl.org/a/f16-hormuz-crash-friendly-fire-centcom/33914402.html
+    title: Pentagon Says Downed F-16 Was Mistakenly Targeted By US Aircraft
+    published_at: 2026-12-06T21:44Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-rferl-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-rferl-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

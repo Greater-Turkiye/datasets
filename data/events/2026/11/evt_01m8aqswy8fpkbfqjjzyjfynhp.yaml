@@ -18,6 +18,10 @@ sources:
     title: Security Council Committee concerning Libya Adds Vessel to Its Sanctions List
     published_at: 2026-11-25T16:50Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129235446/https://press.un.org/en/2026/sc16519.doc.htm
+        captured_at: 2026-11-29T23:54:46Z
 assessment:
   status: unverified
   credibility: 6

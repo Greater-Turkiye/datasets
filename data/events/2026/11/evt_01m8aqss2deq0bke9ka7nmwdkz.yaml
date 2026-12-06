@@ -24,6 +24,10 @@ sources:
     title: Russian forces strike Zaporizhzhia, sparking fire at transport company, injuring five
     published_at: 2026-11-25T15:41Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261202124304/https://www.ukrinform.net/rubric-ato/4188578-russian-forces-strike-zaporizhzhia-sparking-fire-at-transport-company-injuring-five.html
+        captured_at: 2026-12-02T12:43:04Z
 assessment:
   status: unverified
   credibility: 6

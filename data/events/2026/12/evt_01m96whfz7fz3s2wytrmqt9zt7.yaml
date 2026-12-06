@@ -1,0 +1,27 @@
+id: evt_01m96whfz7fz3s2wytrmqt9zt7
+schema: event/1
+event_type: kinetic.attack
+title:
+  tr: Drapatyi, yeni Uzun Menzilli Saldırı Komutanlığının amacını açıklıyor
+  en: Drapatyi explains purpose of new Long-Range Strike Command
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-06T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-06T20:40Z
+regions: [black-sea]
+sources:
+  - url: https://www.ukrinform.net/rubric-ato/4192384-drapatyi-explains-purpose-of-new-longrange-strike-command.html
+    title: Drapatyi explains purpose of new Long-Range Strike Command
+    published_at: 2026-12-06T20:40Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-ukr-ukrinform-war-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-ukr-ukrinform-war-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

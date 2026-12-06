@@ -24,6 +24,10 @@ sources:
     title: Russian army attacks sawmill in Chernihiv region, three injured
     published_at: 2026-11-25T16:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261128052828/https://www.ukrinform.net/rubric-ato/4188588-russian-army-attacks-sawmill-in-chernihiv-region-three-injured.html
+        captured_at: 2026-11-28T05:28:28Z
 assessment:
   status: unverified
   credibility: 6

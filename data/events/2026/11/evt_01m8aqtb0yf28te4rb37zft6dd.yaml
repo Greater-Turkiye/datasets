@@ -18,6 +18,10 @@ sources:
     title: Russian aircraft and vessels carrying military cargo legitimate targets for Ukraine – Zelensky
     published_at: 2026-11-25T19:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261126135633/https://www.ukrinform.net/rubric-ato/4188644-russian-aircraft-and-vessels-carrying-military-cargo-legitimate-targets-for-ukraine-zelensky.html
+        captured_at: 2026-11-26T13:56:33Z
 assessment:
   status: unverified
   credibility: 6

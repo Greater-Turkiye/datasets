@@ -24,6 +24,10 @@ sources:
     title: Kyiv under ballistic missile attack. Strike hits shopping mall
     published_at: 2026-11-25T21:29Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261128012317/https://www.ukrinform.net/rubric-ato/4188681-kyiv-under-ballistic-missile-attack-strikes-reported-in-industrial-area.html
+        captured_at: 2026-11-28T01:23:17Z
 assessment:
   status: unverified
   credibility: 6

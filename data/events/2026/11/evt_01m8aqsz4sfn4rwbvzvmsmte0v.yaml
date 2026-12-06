@@ -24,6 +24,10 @@ sources:
     title: "‘We Became A Target’: Ukrainian Reporter On Being Hunted By Russian Drones"
     published_at: 2026-11-25T16:54Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261202103334/https://www.rferl.org/a/ukrainian-reporter-on-being-hunted-by-russian-drones/33905817.html
+        captured_at: 2026-12-02T10:33:34Z
 assessment:
   status: unverified
   credibility: 6

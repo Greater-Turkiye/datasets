@@ -18,6 +18,10 @@ sources:
     title: 25–26 ноября состоится рабочий визит в Россию Президента Казахстана
     published_at: 2026-11-25T09:00Z
     lang: ru
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206152257/http://kremlin.ru/events/president/news/81341
+        captured_at: 2026-12-06T15:22:57Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: New EU Sanctions Plan Targets Russian Sports Influence, Energy, And Crypto
     published_at: 2026-11-25T17:44Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129204130/https://www.rferl.org/a/eu-russia-sanctions-kremlev-trump-jr-sport/33905834.html
+        captured_at: 2026-11-29T20:41:30Z
 assessment:
   status: unverified
   credibility: 6

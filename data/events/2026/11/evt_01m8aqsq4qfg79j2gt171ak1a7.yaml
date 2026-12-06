@@ -18,6 +18,10 @@ sources:
     title: Poland could have intercepted Russian missiles, drones over Ukraine, but legal changes needed – ex-defense minister
     published_at: 2026-11-25T15:25Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261203092823/https://www.ukrinform.net/rubric-ato/4188574-poland-could-have-intercepted-russian-missiles-drones-over-ukraine-but-legal-changes-needed-exdefense-minister.html
+        captured_at: 2026-12-03T09:28:23Z
 assessment:
   status: unverified
   credibility: 6

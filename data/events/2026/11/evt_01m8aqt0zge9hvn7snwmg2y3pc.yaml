@@ -24,6 +24,10 @@ sources:
     title: Air Assault Trooper ‘Beard’ and His Princess
     published_at: 2026-11-25T17:05Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261128021434/https://www.ukrinform.net/rubric-ato/4188595-air-assault-trooper-beard-and-his-princess.html
+        captured_at: 2026-11-28T02:14:34Z
 assessment:
   status: unverified
   credibility: 6

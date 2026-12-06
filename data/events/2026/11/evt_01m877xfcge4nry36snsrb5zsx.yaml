@@ -18,6 +18,10 @@ sources:
     title: Masked person attacks politician in Germany
     published_at: 2026-11-24T08:23Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206151616/https://news.am/en/news/1076775
+        captured_at: 2026-12-06T15:16:16Z
 assessment:
   status: unverified
   credibility: 6
