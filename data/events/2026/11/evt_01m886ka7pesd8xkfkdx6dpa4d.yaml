@@ -24,6 +24,10 @@ sources:
     title: Injury toll in Russian strike on Dnipro apartment building rises to six
     published_at: 2026-11-24T17:43Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261126113647/https://www.ukrinform.net/rubric-ato/4188203-injury-toll-in-russian-strike-on-dnipro-apartment-building-rises-to-six.html
+        captured_at: 2026-11-26T11:36:47Z
 assessment:
   status: unverified
   credibility: 6

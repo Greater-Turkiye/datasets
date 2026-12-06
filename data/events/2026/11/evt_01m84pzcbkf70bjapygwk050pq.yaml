@@ -24,6 +24,10 @@ sources:
     title: "FM: I reaffirmed Italy’s full support for peace process between Azerbaijan, Armenia"
     published_at: 2026-11-23T14:04Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205151345/https://news.am/en/news/1076692
+        captured_at: 2026-12-05T15:13:45Z
 assessment:
   status: unverified
   credibility: 6

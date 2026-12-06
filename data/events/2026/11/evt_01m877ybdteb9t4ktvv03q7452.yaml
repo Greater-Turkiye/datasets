@@ -18,6 +18,10 @@ sources:
     title: It’s in Romania's strategic interests for Armenia to become EU member, President Dan says
     published_at: 2026-11-24T11:57Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205151908/https://news.am/en/news/1076879
+        captured_at: 2026-12-05T15:19:08Z
 assessment:
   status: unverified
   credibility: 6

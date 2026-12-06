@@ -24,6 +24,10 @@ sources:
     title: First UK Defence Secretary to visit Kharkiv as UK ramps up support for Ukraine
     published_at: 2026-11-24T15:09Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261202211805/https://www.gov.uk/government/news/first-uk-defence-secretary-to-visit-kharkiv-as-uk-ramps-up-support-for-ukraine
+        captured_at: 2026-12-02T21:18:05Z
 assessment:
   status: unverified
   credibility: 6

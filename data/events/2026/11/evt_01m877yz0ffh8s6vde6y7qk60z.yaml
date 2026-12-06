@@ -18,6 +18,10 @@ sources:
     title: Official welcoming ceremony held before visiting Armenia premier’s meeting with Romania counterpart (VIDEO)
     published_at: 2026-11-24T13:23Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206001018/https://news.am/en/news/1076921
+        captured_at: 2026-12-06T00:10:18Z
 assessment:
   status: unverified
   credibility: 6

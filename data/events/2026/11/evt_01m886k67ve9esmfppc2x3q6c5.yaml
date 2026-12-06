@@ -24,6 +24,10 @@ sources:
     title: Two women injured as Russian drone hits homes and shop in Chernihiv Region
     published_at: 2026-11-24T16:03Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261201084841/https://www.ukrinform.net/rubric-ato/4188175-two-women-injured-as-russian-drone-hits-homes-and-shop-in-chernihiv-region.html
+        captured_at: 2026-12-01T08:48:41Z
 assessment:
   status: unverified
   credibility: 6

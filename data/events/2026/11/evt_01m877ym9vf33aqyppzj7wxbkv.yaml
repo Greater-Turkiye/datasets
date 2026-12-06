@@ -18,6 +18,10 @@ sources:
     title: TRIPP project will enable Armenia, Romania to provide transit services to each other, PM Pashinyan says
     published_at: 2026-11-24T12:07Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206000721/https://news.am/en/news/1076883
+        captured_at: 2026-12-06T00:07:21Z
 assessment:
   status: unverified
   credibility: 6

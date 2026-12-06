@@ -18,6 +18,10 @@ sources:
     title: At least 11 injured in car bomb explosion near regional governor's office in Colombia
     published_at: 2026-11-24T08:53Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206000037/https://news.am/en/news/1076784
+        captured_at: 2026-12-06T00:00:37Z
 assessment:
   status: unverified
   credibility: 6

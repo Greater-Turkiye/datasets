@@ -18,6 +18,10 @@ sources:
     title: Russia has targeted Naftogaz facilities more than 800 times since the full-scale invasion
     published_at: 2026-11-24T16:19Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261126151853/https://www.ukrinform.net/rubric-ato/4188179-russia-has-targeted-naftogaz-facilities-more-than-800-times-since-the-fullscale-invasion.html
+        captured_at: 2026-11-26T15:18:53Z
 assessment:
   status: unverified
   credibility: 6
