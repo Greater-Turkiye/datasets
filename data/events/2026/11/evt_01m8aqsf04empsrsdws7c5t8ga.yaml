@@ -18,6 +18,10 @@ sources:
     title: Iran announces imposing stricter control over Hormuz strait amid US pressure
     published_at: 2026-11-25T13:21Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207061110/https://news.am/en/news/1077156
+        captured_at: 2026-12-07T06:11:10Z
 assessment:
   status: unverified
   credibility: 6

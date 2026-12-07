@@ -24,6 +24,10 @@ sources:
     title: Iraqi army drones destroy militant vehicle in Al-Anbar
     published_at: 2026-11-25T18:27Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207061133/https://shafaq.com/en/Security/Iraqi-army-drones-destroy-militant-vehicle-in-Al-Anbar
+        captured_at: 2026-12-07T06:11:33Z
 assessment:
   status: unverified
   credibility: 6

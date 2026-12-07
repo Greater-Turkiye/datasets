@@ -18,6 +18,10 @@ sources:
     title: Azerbaijan may expand list of goods being supplied to Armenia, FM states
     published_at: 2026-11-25T10:24Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207061611/https://news.am/en/news/1077104
+        captured_at: 2026-12-07T06:16:11Z
 assessment:
   status: unverified
   credibility: 6

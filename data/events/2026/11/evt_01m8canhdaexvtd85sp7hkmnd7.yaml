@@ -18,6 +18,10 @@ sources:
     title: North Korea declares Swiss diplomat persona non grata
     published_at: 2026-11-25T07:27Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207061447/https://news.am/en/news/1077034
+        captured_at: 2026-12-07T06:14:47Z
 assessment:
   status: unverified
   credibility: 6

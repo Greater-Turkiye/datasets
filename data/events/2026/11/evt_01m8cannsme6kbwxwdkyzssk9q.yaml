@@ -18,6 +18,10 @@ sources:
     title: Over 100,000 tons of cargo transported via Azerbaijan to Armenia in past 1 year, Aliyev says
     published_at: 2026-11-25T10:08Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207061547/https://news.am/en/news/1077100
+        captured_at: 2026-12-07T06:15:47Z
 assessment:
   status: unverified
   credibility: 6

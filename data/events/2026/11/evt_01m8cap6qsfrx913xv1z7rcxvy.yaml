@@ -24,6 +24,10 @@ sources:
     title: Drone strike on high-rise building in Kharkiv kills two people
     published_at: 2026-11-26T07:27Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261202093632/https://www.ukrinform.net/rubric-ato/4188730-drone-strike-on-highrise-building-in-kharkiv-kills-two-people.html
+        captured_at: 2026-12-02T09:36:32Z
 assessment:
   status: unverified
   credibility: 6

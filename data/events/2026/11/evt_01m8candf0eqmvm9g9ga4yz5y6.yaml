@@ -18,6 +18,10 @@ sources:
     title: "Newspaper: Who will accompany PM in upcoming Russia trips? Armenia authorities' sloppy signature"
     published_at: 2026-11-25T04:44Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207061353/https://news.am/en/news/1077004
+        captured_at: 2026-12-07T06:13:53Z
 assessment:
   status: unverified
   credibility: 6
