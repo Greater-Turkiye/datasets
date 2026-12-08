@@ -18,6 +18,10 @@ sources:
     title: 167 clashes reported along front line in past 24 hours, with Pokrovsk sector remaining hottest spot
     published_at: 2026-11-26T08:17Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261128125624/https://www.ukrinform.net/rubric-ato/4188741-167-clashes-reported-along-front-line-in-past-24-hours-with-pokrovsk-sector-remaining-hottest-spot.html
+        captured_at: 2026-11-28T12:56:24Z
 assessment:
   status: unverified
   credibility: 6

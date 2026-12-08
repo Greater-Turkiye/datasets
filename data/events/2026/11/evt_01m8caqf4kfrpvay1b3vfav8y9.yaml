@@ -18,6 +18,10 @@ sources:
     title: "Report by the High Commissioner on National Minorities, November 2026: UK statement to the OSCE"
     published_at: 2026-11-26T13:10Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261202091738/https://www.gov.uk/government/speeches/report-by-the-high-commissioner-on-national-minorities-november-2026-uk-statement-to-the-osce
+        captured_at: 2026-12-02T09:17:38Z
 assessment:
   status: unverified
   credibility: 6

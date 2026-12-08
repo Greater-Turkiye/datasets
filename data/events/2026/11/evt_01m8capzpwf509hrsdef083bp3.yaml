@@ -18,6 +18,10 @@ sources:
     title: Commonwealth of Independent States to grant “partner” status to Iran
     published_at: 2026-11-26T11:49Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208012322/https://news.am/en/news/1077399
+        captured_at: 2026-12-08T01:23:22Z
 assessment:
   status: unverified
   credibility: 6

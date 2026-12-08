@@ -24,6 +24,10 @@ sources:
     title: Russian drone hits university building in Kharkiv, killing woman
     published_at: 2026-11-26T11:20Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261127225741/https://www.ukrinform.net/rubric-ato/4188843-russian-drone-hits-university-building-in-kharkiv-killing-woman.html
+        captured_at: 2026-11-27T22:57:41Z
 assessment:
   status: unverified
   credibility: 6

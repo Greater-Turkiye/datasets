@@ -24,6 +24,10 @@ sources:
     title: Baghdad drug bust nets Pakistani national, 11kg meth
     published_at: 2026-11-26T10:57Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208011933/https://shafaq.com/en/Security/Baghdad-drug-bust-nets-Pakistani-national-11kg-meth
+        captured_at: 2026-12-08T01:19:33Z
 assessment:
   status: unverified
   credibility: 6

@@ -18,6 +18,10 @@ sources:
     title: "Russia has violated the security architecture it helped create: UK statement to the OSCE"
     published_at: 2026-11-26T13:09Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261130090035/https://www.gov.uk/government/speeches/russia-has-violated-the-security-architecture-it-helped-create-uk-statement-to-the-osce
+        captured_at: 2026-11-30T09:00:35Z
 assessment:
   status: unverified
   credibility: 6

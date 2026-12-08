@@ -24,6 +24,10 @@ sources:
     title: Russian strike kills four police investigators in Zaporizhzhia
     published_at: 2026-11-26T12:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261202190751/https://www.ukrinform.net/rubric-ato/4188859-russian-strike-kills-four-police-investigators-in-zaporizhzhia.html
+        captured_at: 2026-12-02T19:07:51Z
 assessment:
   status: unverified
   credibility: 6

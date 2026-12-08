@@ -18,6 +18,10 @@ sources:
     title: Protesters Across Balkans Demand Action to Curb Violence Against Women
     published_at: 2026-11-26T10:08Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261202230434/https://balkaninsight.com/2026/11/26/protesters-across-balkans-demand-action-to-curb-violence-against-women/bi/
+        captured_at: 2026-12-02T23:04:34Z
 assessment:
   status: unverified
   credibility: 6

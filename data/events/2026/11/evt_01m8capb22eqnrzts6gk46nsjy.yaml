@@ -24,6 +24,10 @@ sources:
     title: Russian forces launch 20 drone attacks on four districts in Dnipropetrovsk region, injuring one person
     published_at: 2026-11-26T07:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261203232814/https://www.ukrinform.net/rubric-ato/4188732-russian-forces-launch-20-drone-attacks-on-four-districts-in-dnipropetrovsk-region-injuring-one-person.html
+        captured_at: 2026-12-03T23:28:14Z
 assessment:
   status: unverified
   credibility: 6

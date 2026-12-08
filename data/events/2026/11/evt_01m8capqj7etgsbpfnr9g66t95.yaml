@@ -18,6 +18,10 @@ sources:
     title: Russia’s November losses in Ukraine already top 55,000, setting new wartime record – General Staff
     published_at: 2026-11-26T10:19Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129074812/https://www.ukrinform.net/rubric-ato/4188814-russias-november-losses-in-ukraine-already-top-55000-setting-new-wartime-record-general-staff.html
+        captured_at: 2026-11-29T07:48:12Z
 assessment:
   status: unverified
   credibility: 6

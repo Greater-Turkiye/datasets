@@ -24,6 +24,10 @@ sources:
     title: Ukraine strikes Russian airfield and Transneft oil hub
     published_at: 2026-11-26T12:41Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261203232441/https://www.ukrinform.net/rubric-ato/4188879-ukraine-strikes-russian-airfield-and-transneft-oil-hub.html
+        captured_at: 2026-12-03T23:24:41Z
 assessment:
   status: unverified
   credibility: 6
