@@ -1,0 +1,27 @@
+id: evt_01m9bbtqz0fb4sync4208nbdxk
+schema: event/1
+event_type: diplomatic.statement
+title:
+  tr: "Birleşik Krallık, İran'ın asla nükleer silah geliştirmemesini veya edinmemesini sağlayacak kalıcı bir diplomatik çözüme bağlı kalmaya devam etmektedir: Birleşik Krallık'ın BM Güvenlik Konseyi'ndeki açıklaması"
+  en: "The United Kingdom remains committed to a lasting diplomatic solution that ensures Iran never develops or acquires a nuclear weapon: UK statement at the UN Security Council"
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-07T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-07T21:52Z
+regions: [iran]
+sources:
+  - url: https://www.gov.uk/government/speeches/the-united-kingdom-remains-committed-to-a-lasting-diplomatic-solution-that-ensures-iran-never-develops-or-acquires-a-nuclear-weapon-uk-statement-at-th
+    title: "The United Kingdom remains committed to a lasting diplomatic solution that ensures Iran never develops or acquires a nuclear weapon: UK statement at the UN Security Council"
+    published_at: 2026-12-07T21:52Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: atom-gbr-fcdo. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: atom-gbr-fcdo. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

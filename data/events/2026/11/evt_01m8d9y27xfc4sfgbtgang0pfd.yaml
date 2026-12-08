@@ -18,6 +18,10 @@ sources:
     title: Zelensky warns Russia is preparing new large-scale attack
     published_at: 2026-11-26T20:02Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261202175610/https://www.ukrinform.net/rubric-ato/4189052-zelensky-warns-russia-is-preparing-new-largescale-attack.html
+        captured_at: 2026-12-02T17:56:10Z
 assessment:
   status: unverified
   credibility: 6

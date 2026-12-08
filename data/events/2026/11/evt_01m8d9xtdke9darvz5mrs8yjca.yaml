@@ -24,6 +24,10 @@ sources:
     title: Iraqi authorities intercept Captagon shipment, seize crystal meth
     published_at: 2026-11-26T17:52Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208174825/https://shafaq.com/en/Security/Iraqi-authorities-intercept-Captagon-shipment-seize-crystal-meth
+        captured_at: 2026-12-08T17:48:25Z
 assessment:
   status: unverified
   credibility: 6

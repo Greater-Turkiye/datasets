@@ -1,0 +1,27 @@
+id: evt_01m9bbtdpaez7rw3xzyje3g9ad
+schema: event/1
+event_type: diplomatic.talks
+title:
+  tr: İran Atom Enerjisi Kurumu Başkanı, İran'ın dini liderinin ABD ile nükleer müzakerelere izin vermediğini söyledi
+  en: Iran's Supreme Leader Has Not Authorized Nuclear Talks With US, Says Atomic Energy Chief
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-07T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-07T18:16Z
+regions: [iran]
+sources:
+  - url: https://www.rferl.org/a/iran-us-talks-nuclear-program/33915110.html
+    title: Iran's Supreme Leader Has Not Authorized Nuclear Talks With US, Says Atomic Energy Chief
+    published_at: 2026-12-07T18:16Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-rferl-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-rferl-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

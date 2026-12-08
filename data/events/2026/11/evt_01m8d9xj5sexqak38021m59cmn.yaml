@@ -24,6 +24,10 @@ sources:
     title: Ukrainian aviation strikes Russian troop hub in Huliaipole
     published_at: 2026-11-26T15:45Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261202045138/https://www.ukrinform.net/rubric-ato/4188969-ukrainian-aviation-strikes-russian-troop-hub-in-huliaipole.html
+        captured_at: 2026-12-02T04:51:38Z
 assessment:
   status: unverified
   credibility: 6

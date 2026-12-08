@@ -24,6 +24,10 @@ sources:
     title: Russian plans to reach Kramatorsk and Sloviansk by winter completely foiled – military
     published_at: 2026-11-26T14:36Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205161523/https://www.ukrinform.net/rubric-ato/4188946-russian-plans-to-reach-kramatorsk-and-sloviansk-by-winter-completely-foiled-military.html
+        captured_at: 2026-12-05T16:15:23Z
 assessment:
   status: unverified
   credibility: 6

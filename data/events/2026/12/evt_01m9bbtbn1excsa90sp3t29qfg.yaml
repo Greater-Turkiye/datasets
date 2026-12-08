@@ -1,0 +1,33 @@
+id: evt_01m9bbtbn1excsa90sp3t29qfg
+schema: event/1
+event_type: kinetic.attack
+title:
+  tr: Rus saldırısı Bila Tserkva'daki otoparkta büyük bir yangına neden oldu
+  en: Russian attack sparks large fire at car park in Bila Tserkva
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-07T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-07T17:42Z
+location:
+  geometry: {type: Point, coordinates: [30.131, 49.774]}
+  precision: locality
+  uncertainty_m: 20000
+  method: inferred
+  place_name: {tr: Bila Tserkva, en: Bila Tserkva}
+regions: [black-sea]
+sources:
+  - url: https://www.ukrinform.net/rubric-ato/4192741-russian-attack-sparks-large-fire-at-car-park-in-bila-tserkva.html
+    title: Russian attack sparks large fire at car park in Bila Tserkva
+    published_at: 2026-12-07T17:42Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-ukr-ukrinform-war-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Konum, başlıktaki yer adından çıkarıldı (Natural Earth; ±20 km). Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-ukr-ukrinform-war-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. The location was inferred from the place named in the headline (Natural Earth; ±20 km). Not verified."
+tags: [otomatik]

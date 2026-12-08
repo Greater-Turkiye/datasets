@@ -24,6 +24,10 @@ sources:
     title: Ukraine hits Russian refinery in Krasnodar Krai, setting fire to key facilities
     published_at: 2026-11-26T16:35Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207181314/https://www.ukrinform.net/rubric-ato/4188986-ukraine-hits-russian-refinery-in-krasnodar-krai-setting-fire-to-key-facilities.html
+        captured_at: 2026-12-07T18:13:14Z
 assessment:
   status: unverified
   credibility: 6

@@ -1,0 +1,27 @@
+id: evt_01m9bbtt7mfhtvk6k8ct3p8es2
+schema: event/1
+event_type: deployment.announced
+title:
+  tr: Genel Kurul, UNWRA Dokunulmazlıkları, Batı Sahra, BM Küresel İletişim Faaliyetleri Hakkındaki Metinler de Dâhil Olmak Üzere 30'dan Fazla Dördüncü Komite Taslağını ve 2 Kararı Kabul Etti
+  en: General Assembly Adopts Over 30 Fourth Committee Drafts, 2 Decisions, Including Texts on UNWRA Immunities, Western Sahara, UN Global Communications
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-07T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-07T23:57Z
+regions: [levant]
+sources:
+  - url: https://press.un.org/en/2026/ga12814.doc.htm
+    title: General Assembly Adopts Over 30 Fourth Committee Drafts, 2 Decisions, Including Texts on UNWRA Immunities, Western Sahara, UN Global Communications
+    published_at: 2026-12-07T23:57Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: un-press-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: un-press-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

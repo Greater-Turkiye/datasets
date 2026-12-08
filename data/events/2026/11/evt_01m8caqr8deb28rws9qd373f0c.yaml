@@ -18,6 +18,10 @@ sources:
     title: Romanian Far-Right Leader Charged With Inciting Violence
     published_at: 2026-11-26T14:55Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129140841/https://balkaninsight.com/2026/11/26/romanian-far-right-leader-charged-with-inciting-violence/bi/
+        captured_at: 2026-11-29T14:08:41Z
 assessment:
   status: unverified
   credibility: 6

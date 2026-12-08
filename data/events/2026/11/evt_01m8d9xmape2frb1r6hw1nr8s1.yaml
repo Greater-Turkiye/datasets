@@ -24,6 +24,10 @@ sources:
     title: Iraqi army orders closures along Nineveh–Erbil boundary
     published_at: 2026-11-26T15:56Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205011710/https://shafaq.com/en/Security/Iraqi-army-orders-closures-along-Nineveh-Erbil-boundary
+        captured_at: 2026-12-05T01:17:10Z
 assessment:
   status: unverified
   credibility: 6

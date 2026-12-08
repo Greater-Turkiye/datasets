@@ -24,6 +24,10 @@ sources:
     title: Dnipropetrovsk region comes under more than 50 attacks in one day, causing damage
     published_at: 2026-11-26T18:27Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261201150758/https://www.ukrinform.net/rubric-ato/4189012-dnipropetrovsk-region-comes-under-more-than-50-attacks-in-one-day-causing-damage.html
+        captured_at: 2026-12-01T15:07:58Z
 assessment:
   status: unverified
   credibility: 6

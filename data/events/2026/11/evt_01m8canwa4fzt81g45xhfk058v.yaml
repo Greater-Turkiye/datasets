@@ -24,6 +24,10 @@ sources:
     title: Man sentenced to death for killing police officer near Sri Lanka embassy in Jordan
     published_at: 2026-11-25T14:22Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208011656/https://news.am/en/news/1077161
+        captured_at: 2026-12-08T01:16:56Z
 assessment:
   status: unverified
   credibility: 6

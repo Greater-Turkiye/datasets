@@ -24,6 +24,10 @@ sources:
     title: European Parliament Backs Vukovar Anniversary Resolution Criticising Serbia
     published_at: 2026-11-26T16:38Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207162534/https://balkaninsight.com/2026/11/26/european-parliament-backs-vukovar-anniversary-resolution-criticising-serbia/btj/
+        captured_at: 2026-12-07T16:25:34Z
 assessment:
   status: unverified
   credibility: 6
