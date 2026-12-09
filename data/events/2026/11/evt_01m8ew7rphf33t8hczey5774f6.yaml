@@ -18,6 +18,10 @@ sources:
     title: Russian attacks on Izium injure six, damage homes and cars
     published_at: 2026-11-27T06:38Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261204221921/https://www.ukrinform.net/rubric-ato/4189116-russian-attacks-on-izium-injure-six-damage-homes-and-cars.html
+        captured_at: 2026-12-04T22:19:21Z
 assessment:
   status: unverified
   credibility: 6

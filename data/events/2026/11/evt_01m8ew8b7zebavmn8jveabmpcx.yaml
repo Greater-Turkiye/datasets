@@ -18,6 +18,10 @@ sources:
     title: "War update: 136 clashes on front line over past day, two sectors see fiercest fighting"
     published_at: 2026-11-27T09:20Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261130211912/https://www.ukrinform.net/rubric-ato/4189177-war-update-136-clashes-on-front-line-over-past-day-two-sectors-see-fiercest-fighting.html
+        captured_at: 2026-11-30T21:19:12Z
 assessment:
   status: unverified
   credibility: 6

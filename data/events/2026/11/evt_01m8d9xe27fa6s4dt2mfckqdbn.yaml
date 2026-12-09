@@ -18,6 +18,10 @@ sources:
     title: European Parliament adopts resolution on Georgia, calls for sanctions against country’s leadership
     published_at: 2026-11-26T14:37Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209031713/https://news.am/en/news/1077443
+        captured_at: 2026-12-09T03:17:13Z
 assessment:
   status: unverified
   credibility: 6

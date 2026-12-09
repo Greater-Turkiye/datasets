@@ -24,6 +24,10 @@ sources:
     title: Ukraine foils Russia’s ‘Bear’s Corner’ encirclement plan in Kharkiv region – military spox
     published_at: 2026-11-27T03:40Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261203230638/https://www.ukrinform.net/rubric-ato/4188854-ukraine-foils-russias-bears-corner-encirclement-plan-in-kharkiv-region-military-spox.html
+        captured_at: 2026-12-03T23:06:38Z
 assessment:
   status: unverified
   credibility: 6

@@ -1,0 +1,27 @@
+id: evt_01m9ccn8fvfqev7vmfpbfh7ed3
+schema: event/1
+event_type: deployment.announced
+title:
+  tr: Rusya, Ukrayna'ya karşı yürüttüğü savaşta 24 saat içinde 1.853 askerini daha kaybetti
+  en: Russia loses 1,853 more troops in war against Ukraine over 24 hours
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-08T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-08T06:30Z
+regions: [black-sea]
+sources:
+  - url: https://www.ukrinform.net/rubric-ato/4192838-russia-loses-1853-more-troops-in-war-against-ukraine-over-24-hours.html
+    title: Russia loses 1,853 more troops in war against Ukraine over 24 hours
+    published_at: 2026-12-08T06:30Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-ukr-ukrinform-war-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-ukr-ukrinform-war-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

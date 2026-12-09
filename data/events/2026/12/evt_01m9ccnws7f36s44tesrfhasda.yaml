@@ -1,0 +1,31 @@
+id: evt_01m9ccnws7f36s44tesrfhasda
+schema: event/1
+event_type: kinetic.attack
+title:
+  tr: Rusya'nın İzyum'a düzenlediği saldırıda ölü sayısı üçe, yaralı sayısı 21'e yükseldi
+  en: Death toll from Russian strike on Izium rises to three, 21 injured
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-08T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-08T11:23Z
+regions: [black-sea]
+sources:
+  - url: https://www.ukrinform.net/rubric-ato/4192949-death-toll-from-russian-strike-on-izium-rises-to-three-21-injured.html
+    title: Death toll from Russian strike on Izium rises to three, 21 injured
+    published_at: 2026-12-08T11:23Z
+    lang: en
+  - url: https://www.ukrinform.net/rubric-ato/4193071-death-toll-from-russian-strike-on-outskirts-of-vinnytsia-rises-to-three-with-13-injured.html
+    title: Death toll from Russian strike on outskirts of Vinnytsia rises to three, with 13 injured
+    published_at: 2026-12-08T14:32Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-ukr-ukrinform-war-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-ukr-ukrinform-war-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

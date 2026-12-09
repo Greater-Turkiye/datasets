@@ -24,6 +24,10 @@ sources:
     title: Russian strike hits petrol station in Kharkiv
     published_at: 2026-11-27T07:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261204095246/https://www.ukrinform.net/rubric-ato/4189124-russian-strike-hits-petrol-station-in-kharkiv.html
+        captured_at: 2026-12-04T09:52:46Z
 assessment:
   status: unverified
   credibility: 6

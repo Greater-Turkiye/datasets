@@ -24,6 +24,10 @@ sources:
     title: Trump Urges Putin To 'Pull Back' Aggression In Europe As US Delays Troop Posture Review
     published_at: 2026-11-27T00:54Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207072427/https://www.rferl.org/a/trump-putin-europe-ukraine-russia-aggression/33906739.html
+        captured_at: 2026-12-07T07:24:27Z
 assessment:
   status: unverified
   credibility: 6

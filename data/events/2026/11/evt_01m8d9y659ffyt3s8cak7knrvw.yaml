@@ -24,6 +24,10 @@ sources:
     title: Enemy attack sparks warehouse fire in Bila Tserkva district
     published_at: 2026-11-26T22:03Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129071937/https://www.ukrinform.net/rubric-ato/4189074-enemy-attack-sparks-warehouse-fire-in-bila-tserkva-district.html
+        captured_at: 2026-11-29T07:19:37Z
 assessment:
   status: unverified
   credibility: 6

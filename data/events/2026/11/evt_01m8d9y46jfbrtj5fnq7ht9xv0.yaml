@@ -18,6 +18,10 @@ sources:
     title: Ukraine seeks additional weapons from partners to protect infrastructure, Zelensky says
     published_at: 2026-11-26T20:30Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261203213935/https://www.ukrinform.net/rubric-ato/4189065-ukraine-seeks-additional-weapons-from-partners-to-protect-infrastructure-zelensky-says.html
+        captured_at: 2026-12-03T21:39:35Z
 assessment:
   status: unverified
   credibility: 6

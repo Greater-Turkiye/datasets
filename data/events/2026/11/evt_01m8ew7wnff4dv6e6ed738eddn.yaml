@@ -24,6 +24,10 @@ sources:
     title: Russian shelling of Dnipropetrovsk region kills one, injures several in more than 20 attacks
     published_at: 2026-11-27T07:32Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261203024608/https://www.ukrinform.net/rubric-ato/4189122-russian-shelling-of-dnipropetrovsk-region-kills-one-injures-several-in-more-than-20-attacks.html
+        captured_at: 2026-12-03T02:46:08Z
 assessment:
   status: unverified
   credibility: 6
