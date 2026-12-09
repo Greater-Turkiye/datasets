@@ -18,6 +18,10 @@ sources:
     title: Russian aggression claims 777 children's lives in Ukraine
     published_at: 2026-11-27T10:06Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261204234711/https://www.ukrinform.net/rubric-ato/4189198-russian-aggression-claims-777-childrens-lives-in-ukraine.html
+        captured_at: 2026-12-04T23:47:11Z
 assessment:
   status: unverified
   credibility: 6

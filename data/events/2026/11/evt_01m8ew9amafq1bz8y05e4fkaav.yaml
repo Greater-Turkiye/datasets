@@ -18,6 +18,10 @@ sources:
     title: British Swimmer Braves Strait Of Hormuz To Warn Of Iran War's Environmental Toll
     published_at: 2026-11-27T14:20Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206170344/https://www.rferl.org/a/british-swimmer-braves-strait-of-hormuz-to-warn-of-iran-war-s-environmental-toll/33907016.html
+        captured_at: 2026-12-06T17:03:44Z
 assessment:
   status: unverified
   credibility: 6

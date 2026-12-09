@@ -18,6 +18,10 @@ sources:
     title: Ukrainian forces strike Russian oil facilities, defense industry plants, military airfields over past week
     published_at: 2026-11-27T11:39Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261203090901/https://www.ukrinform.net/rubric-ato/4189251-ukrainian-forces-strike-russian-oil-facilities-defense-industry-plants-military-airfields-over-past-week.html
+        captured_at: 2026-12-03T09:09:01Z
 assessment:
   status: unverified
   credibility: 6

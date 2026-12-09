@@ -18,6 +18,10 @@ sources:
     title: EU to spend tens of billions of euros to reduce dependence on US in defense
     published_at: 2026-11-27T07:53Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209200558/https://news.am/en/news/1077554
+        captured_at: 2026-12-09T20:05:58Z
 assessment:
   status: unverified
   credibility: 6

@@ -1,0 +1,27 @@
+id: evt_01m9e64rs6ev39747nvz2bh3pv
+schema: event/1
+event_type: diplomatic.talks
+title:
+  tr: "Gazete: Ermenistan-Azerbaycan barış anlaşması Miami'deki G20 zirvesinde imzalanacak"
+  en: "Newspaper: Armenia-Azerbaijan peace agreement to be signed at G20 summit in Miami"
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-09T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-09T07:23Z
+regions: [caucasus]
+sources:
+  - url: https://news.am/en/news/1080011
+    title: "Newspaper: Armenia-Azerbaijan peace agreement to be signed at G20 summit in Miami"
+    published_at: 2026-12-09T07:23Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-arm-newsam-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-arm-newsam-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

@@ -24,6 +24,10 @@ sources:
     title: Iraqi navy seizes two tugboats over suspected fuel smuggling
     published_at: 2026-11-26T13:32Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209200052/https://shafaq.com/en/Security/Iraqi-navy-seizes-two-tugboats-over-suspected-fuel-smuggling
+        captured_at: 2026-12-09T20:00:52Z
 assessment:
   status: unverified
   credibility: 6

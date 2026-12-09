@@ -24,6 +24,10 @@ sources:
     title: Explosions rock Russian plant producing components for Iskander missile fuel
     published_at: 2026-11-27T09:48Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261204020850/https://www.ukrinform.net/rubric-ato/4189183-explosions-rock-russian-plant-producing-components-for-iskander-missile-fuel.html
+        captured_at: 2026-12-04T02:08:50Z
 assessment:
   status: unverified
   credibility: 6

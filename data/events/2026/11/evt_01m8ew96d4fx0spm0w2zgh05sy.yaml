@@ -24,6 +24,10 @@ sources:
     title: Russian drone attack on Kremenchuk injures two
     published_at: 2026-11-27T13:35Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209201749/https://www.ukrinform.net/rubric-ato/4189308-russian-drone-attack-on-kremenchuk-injures-two.html
+        captured_at: 2026-12-09T20:17:49Z
 assessment:
   status: unverified
   credibility: 6

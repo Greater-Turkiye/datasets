@@ -18,6 +18,10 @@ sources:
     title: Ukrainian forces thwart Russian advance attempts, destroy armor before it reaches front lines
     published_at: 2026-11-27T17:23Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261202215748/https://www.ukrinform.net/rubric-ato/4189390-ukrainian-forces-thwart-russian-advance-attempts-destroy-armor-before-it-reaches-front-lines.html
+        captured_at: 2026-12-02T21:57:48Z
 assessment:
   status: unverified
   credibility: 6

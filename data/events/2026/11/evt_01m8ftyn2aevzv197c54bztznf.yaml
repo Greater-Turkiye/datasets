@@ -24,6 +24,10 @@ sources:
     title: Russian attack on Pisochyn in Kharkiv region leaves eight injured, including three children
     published_at: 2026-11-27T17:45Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207192422/https://www.ukrinform.net/rubric-ato/4189394-russian-attack-on-pisochyn-in-kharkiv-region-leaves-eight-injured-including-three-children.html
+        captured_at: 2026-12-07T19:24:22Z
 assessment:
   status: unverified
   credibility: 6

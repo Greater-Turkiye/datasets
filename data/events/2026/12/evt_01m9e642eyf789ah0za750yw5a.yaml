@@ -1,0 +1,27 @@
+id: evt_01m9e642eyf789ah0za750yw5a
+schema: event/1
+event_type: deployment.announced
+title:
+  tr: Ermenistan'ın Avrasya Ekonomik Birliği üyeliğinin askıya alınmasına ilişkin taslak karar, Kazakistan hükümetinin internet sitesinden kaldırıldı
+  en: Armenia’s EAEU membership suspension draft decision removed from Kazakhstan government website
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-08T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-08T17:35Z
+regions: [caucasus]
+sources:
+  - url: https://news.am/en/news/1079981
+    title: Armenia’s EAEU membership suspension draft decision removed from Kazakhstan government website
+    published_at: 2026-12-08T17:35Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-arm-newsam-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-arm-newsam-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

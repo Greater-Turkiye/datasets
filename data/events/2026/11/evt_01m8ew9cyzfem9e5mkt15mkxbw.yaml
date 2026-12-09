@@ -24,6 +24,10 @@ sources:
     title: Russian forces prepare for winter and new landings on Kherson’s Karantynny Island, Pivden reports
     published_at: 2026-11-27T14:28Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206053348/https://www.ukrinform.net/rubric-ato/4189317-russian-forces-prepare-for-winter-and-new-landings-on-khersons-karantynny-island-pivden-reports.html
+        captured_at: 2026-12-06T05:33:48Z
 assessment:
   status: unverified
   credibility: 6
