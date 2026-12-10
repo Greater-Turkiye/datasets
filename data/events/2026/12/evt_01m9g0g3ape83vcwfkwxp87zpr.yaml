@@ -1,0 +1,27 @@
+id: evt_01m9g0g3ape83vcwfkwxp87zpr
+schema: event/1
+event_type: diplomatic.statement
+title:
+  tr: Dışişleri Bakanı'nın Birleşik Krallık'ta FCDO personelini gözetlemekle suçlanan bir kişi hakkındaki açıklaması
+  en: Foreign Secretary Statement on an individual charged for surveillance of FCDO staff in the UK
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-09T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-09T08:05Z
+regions: [iran]
+sources:
+  - url: https://www.gov.uk/government/news/foreign-secretary-statement-on-an-individual-charged-for-surveillance-of-fcdo-staff-in-the-uk
+    title: Foreign Secretary Statement on an individual charged for surveillance of FCDO staff in the UK
+    published_at: 2026-12-09T08:05Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: atom-gbr-fcdo. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: atom-gbr-fcdo. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

@@ -18,6 +18,10 @@ sources:
     title: "Russia MFA spox on Germany FM's statement on Armenia constitution: Disrespectful interference in internal affairs of sovereign state"
     published_at: 2026-11-26T14:51Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261210130143/https://news.am/en/news/1077468
+        captured_at: 2026-12-10T13:01:43Z
 assessment:
   status: unverified
   credibility: 6

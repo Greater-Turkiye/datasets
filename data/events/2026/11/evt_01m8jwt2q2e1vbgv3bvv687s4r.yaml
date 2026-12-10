@@ -24,6 +24,10 @@ sources:
     title: Two people injured in Russian strike on transport infrastructure in Dnipro
     published_at: 2026-11-28T05:38Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261202233551/https://www.ukrinform.net/rubric-ato/4189465-two-people-injured-in-russian-strike-on-transport-infrastructure-in-dnipro.html
+        captured_at: 2026-12-02T23:35:51Z
 assessment:
   status: unverified
   credibility: 6

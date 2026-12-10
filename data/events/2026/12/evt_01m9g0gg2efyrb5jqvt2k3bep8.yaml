@@ -1,0 +1,27 @@
+id: evt_01m9g0gg2efyrb5jqvt2k3bep8
+schema: event/1
+event_type: policy.defense
+title:
+  tr: ABD Kongresi, Ukrayna ile istihbarat paylaşımının 2028'in sonuna kadar uzatılmasını onayladı
+  en: US Congress approves extension of intelligence sharing with Ukraine until end of 2028
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-09T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-09T10:07Z
+regions: [black-sea]
+sources:
+  - url: https://news.am/en/news/1080094
+    title: US Congress approves extension of intelligence sharing with Ukraine until end of 2028
+    published_at: 2026-12-09T10:07Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-arm-newsam-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-arm-newsam-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

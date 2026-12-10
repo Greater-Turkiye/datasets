@@ -1,0 +1,27 @@
+id: evt_01m9g0gbp6fhzak8xmpgv3wcg8
+schema: event/1
+event_type: policy.defense
+title:
+  tr: Senato, ABD hükümetinin finansmanını 19 Mart 2027'ye kadar uzatacak tasarıyı sundu
+  en: Senate introduces bill to extend US government funding until March 19, 2027
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-09T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-09T09:26Z
+regions: [black-sea]
+sources:
+  - url: https://news.am/en/news/1080058
+    title: Senate introduces bill to extend US government funding until March 19, 2027
+    published_at: 2026-12-09T09:26Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-arm-newsam-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-arm-newsam-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

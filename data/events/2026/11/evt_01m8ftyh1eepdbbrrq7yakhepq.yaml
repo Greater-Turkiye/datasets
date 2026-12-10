@@ -24,6 +24,10 @@ sources:
     title: General Staff confirms strike on Tula factory producing fuel for Iskander missiles
     published_at: 2026-11-27T16:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206193027/https://www.ukrinform.net/rubric-ato/4189367-general-staff-confirms-strike-on-tula-factory-producing-fuel-for-iskander-missiles.html
+        captured_at: 2026-12-06T19:30:27Z
 assessment:
   status: unverified
   credibility: 6

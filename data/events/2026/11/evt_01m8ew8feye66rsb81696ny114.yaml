@@ -18,6 +18,10 @@ sources:
     title: Iran wants to deploy new air defense system in case of renewed conflict with US
     published_at: 2026-11-27T09:41Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261210130625/https://news.am/en/news/1077578
+        captured_at: 2026-12-10T13:06:25Z
 assessment:
   status: unverified
   credibility: 6

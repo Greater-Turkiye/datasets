@@ -24,6 +24,10 @@ sources:
     title: Ukraine Offers Black Sea Cease-Fire, Awaits Kremlin Response
     published_at: 2026-11-27T23:05Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207033556/https://www.rferl.org/a/ukraine-black-sea-ceasefire-russia-shipping-exports/33907217.html
+        captured_at: 2026-12-07T03:35:56Z
 assessment:
   status: unverified
   credibility: 6

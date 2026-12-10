@@ -24,6 +24,10 @@ sources:
     title: Russian drone attack damages two educational facilities in Kremenchuk, injuring two children
     published_at: 2026-11-27T20:20Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206203054/https://www.ukrinform.net/rubric-ato/4189423-russian-drone-attack-damages-two-educational-facilities-in-kremenchuk-injuring-two-children.html
+        captured_at: 2026-12-06T20:30:54Z
 assessment:
   status: unverified
   credibility: 6

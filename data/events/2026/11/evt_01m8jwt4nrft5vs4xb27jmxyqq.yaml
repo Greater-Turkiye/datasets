@@ -18,6 +18,10 @@ sources:
     title: Russian army loses 2,825 troops, 10 air defense systems in war against Ukraine in past day
     published_at: 2026-11-28T06:03Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208233446/https://www.ukrinform.net/rubric-ato/4189467-russian-army-loses-2825-troops-10-air-defense-systems-in-war-against-ukraine-in-past-day.html
+        captured_at: 2026-12-08T23:34:46Z
 assessment:
   status: unverified
   credibility: 6

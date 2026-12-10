@@ -18,10 +18,18 @@ sources:
     title: Ukrainian forces strike 15 Russian military depots in one week
     published_at: 2026-11-28T05:16Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205230200/https://www.ukrinform.net/rubric-ato/4189463-ukrainian-forces-strike-15-russian-military-depots-in-one-week.html
+        captured_at: 2026-12-05T23:02:00Z
   - url: https://www.ukrinform.net/rubric-ato/4189610-ukrainian-forces-strike-russian-military-logistics-hub-in-kursk-region.html
     title: Ukrainian forces strike Russian military logistics hub in Kursk region
     published_at: 2026-11-28T16:27Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261202054736/https://www.ukrinform.net/rubric-ato/4189610-ukrainian-forces-strike-russian-military-logistics-hub-in-kursk-region.html
+        captured_at: 2026-12-02T05:47:36Z
 assessment:
   status: unverified
   credibility: 6

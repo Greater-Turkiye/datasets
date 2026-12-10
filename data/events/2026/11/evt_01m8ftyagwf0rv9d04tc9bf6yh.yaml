@@ -24,6 +24,10 @@ sources:
     title: "Spox Pletenchuk: Russia seeks alternative supply routes for troops after partial collapse of Kerch Bridge"
     published_at: 2026-11-27T15:36Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209204637/https://www.ukrinform.net/rubric-ato/4189356-spox-pletenchuk-russia-seeks-alternative-supply-routes-for-troops-after-partial-collapse-of-kerch-bridge.html
+        captured_at: 2026-12-09T20:46:37Z
 assessment:
   status: unverified
   credibility: 6
