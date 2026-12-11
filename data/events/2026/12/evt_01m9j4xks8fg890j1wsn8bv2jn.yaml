@@ -1,0 +1,37 @@
+id: evt_01m9j4xks8fg890j1wsn8bv2jn
+schema: event/1
+event_type: kinetic.attack
+title:
+  tr: Rusya'nın Çernihiv'e yönelik saldırılarında çocuklar da dâhil olmak üzere 33 kişi yaralandı, bir kişi hayatını kaybetti
+  en: Russian attacks on Chernihiv leave 33 injured, including children, one person killed
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-10T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-10T05:18Z
+location:
+  geometry: {type: Point, coordinates: [31.302, 51.505]}
+  precision: locality
+  uncertainty_m: 20000
+  method: inferred
+  place_name: {tr: Chernihiv, en: Chernihiv}
+regions: [black-sea]
+sources:
+  - url: https://www.ukrinform.net/rubric-ato/4193607-russian-attacks-on-chernihiv-leave-33-injured-including-children-one-person-killed.html
+    title: Russian attacks on Chernihiv leave 33 injured, including children, one person killed
+    published_at: 2026-12-10T05:18Z
+    lang: en
+  - url: https://www.ukrinform.net/rubric-ato/4193636-injury-toll-in-russian-attacks-on-chernihiv-rises-to-35-one-person-killed.html
+    title: Injury toll in Russian attacks on Chernihiv rises to 35, one person killed
+    published_at: 2026-12-10T07:15Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-ukr-ukrinform-war-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Konum, başlıktaki yer adından çıkarıldı (Natural Earth; ±20 km). Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-ukr-ukrinform-war-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. The location was inferred from the place named in the headline (Natural Earth; ±20 km). Not verified."
+tags: [otomatik]

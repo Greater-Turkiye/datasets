@@ -24,6 +24,10 @@ sources:
     title: Seven killed as rescue operation concludes after Russian attack on Nizhyn
     published_at: 2026-11-28T08:07Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261128180829/https://www.ukrinform.net/rubric-ato/4189499-seven-killed-as-rescue-operation-concludes-after-russian-attack-on-nizhyn.html
+        captured_at: 2026-11-28T18:08:29Z
 assessment:
   status: unverified
   credibility: 6

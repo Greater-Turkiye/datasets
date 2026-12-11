@@ -18,6 +18,10 @@ sources:
     title: Air defenses down 141 of 162 Russian drones launched against Ukraine overnight
     published_at: 2026-11-28T07:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205045328/https://www.ukrinform.net/rubric-ato/4189482-air-defenses-down-141-of-162-russian-drones-launched-against-ukraine-overnight.html
+        captured_at: 2026-12-05T04:53:28Z
 assessment:
   status: unverified
   credibility: 6

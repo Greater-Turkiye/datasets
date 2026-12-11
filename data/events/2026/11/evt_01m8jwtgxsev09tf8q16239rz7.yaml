@@ -24,6 +24,10 @@ sources:
     title: Russian forces launch missile strike on Kharkiv
     published_at: 2026-11-28T08:20Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261203214228/https://www.ukrinform.net/rubric-ato/4189500-russian-forces-launch-missile-strike-on-kharkiv.html
+        captured_at: 2026-12-03T21:42:28Z
 assessment:
   status: unverified
   credibility: 6

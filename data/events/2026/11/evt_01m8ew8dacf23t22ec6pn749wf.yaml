@@ -24,6 +24,10 @@ sources:
     title: 3 police officers injured, 16 arrested in Georgia after clash with Turkey’s Besiktas football club fans
     published_at: 2026-11-27T09:26Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261211085728/https://news.am/en/news/1077577
+        captured_at: 2026-12-11T08:57:28Z
 assessment:
   status: unverified
   credibility: 6

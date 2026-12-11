@@ -24,14 +24,26 @@ sources:
     title: Four civilians killed, eight injured in Russian attacks on Donetsk region over past day
     published_at: 2026-11-28T08:37Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261204082503/https://www.ukrinform.net/rubric-ato/4189502-four-civilians-killed-eight-injured-in-russian-attacks-on-donetsk-region-over-past-day.html
+        captured_at: 2026-12-04T08:25:03Z
   - url: https://www.ukrinform.net/rubric-ato/4189505-two-women-injured-in-russian-attacks-on-sumy-region-over-past-day.html
     title: Two women injured in Russian attacks on Sumy region over past day
     published_at: 2026-11-28T08:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261201041014/https://www.ukrinform.net/rubric-ato/4189505-two-women-injured-in-russian-attacks-on-sumy-region-over-past-day.html
+        captured_at: 2026-12-01T04:10:14Z
   - url: https://www.ukrinform.net/rubric-ato/4189536-russian-attacks-injure-23-civilians-in-kharkiv-region-over-past-day.html
     title: Russian attacks injure 23 civilians in Kharkiv region over past day
     published_at: 2026-11-28T10:28Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205031430/https://www.ukrinform.net/rubric-ato/4189536-russian-attacks-injure-23-civilians-in-kharkiv-region-over-past-day.html
+        captured_at: 2026-12-05T03:14:30Z
 assessment:
   status: unverified
   credibility: 6

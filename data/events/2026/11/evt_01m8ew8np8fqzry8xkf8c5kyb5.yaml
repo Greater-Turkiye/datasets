@@ -18,6 +18,10 @@ sources:
     title: Russian strikes hit railways and energy infrastructure in nine Ukrainian regions overnight – PM Koretskyi
     published_at: 2026-11-27T10:43Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209201746/https://www.ukrinform.net/rubric-ato/4189218-russian-strikes-hit-railways-and-energy-infrastructure-in-nine-ukrainian-regions-overnight-pm-koretskyi.html
+        captured_at: 2026-12-09T20:17:46Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: Azerbaijan civil society representatives arrive in Armenia for meeting within “Peace Bridge” initiative framework
     published_at: 2026-11-26T06:57Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261210125932/https://news.am/en/news/1077292
+        captured_at: 2026-12-10T12:59:32Z
 assessment:
   status: unverified
   credibility: 6

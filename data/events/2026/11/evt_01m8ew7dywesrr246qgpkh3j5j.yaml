@@ -18,6 +18,10 @@ sources:
     title: Turkish, Israeli clubs’ football match in Georgia interrupted due to clashes, Turkey FM calls Georgian counterpart (VIDEO)
     published_at: 2026-11-26T19:48Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261210130214/https://news.am/en/news/1077511
+        captured_at: 2026-12-10T13:02:14Z
 assessment:
   status: unverified
   credibility: 6
