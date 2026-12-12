@@ -18,6 +18,10 @@ sources:
     title: Six-day search operation in Sloviansk concludes, ten bodies recovered from rubble
     published_at: 2026-11-28T12:08Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207060042/https://www.ukrinform.net/rubric-ato/4189556-sixday-search-operation-in-sloviansk-concludes-ten-bodies-recovered-from-rubble.html
+        captured_at: 2026-12-07T06:00:42Z
 assessment:
   status: unverified
   credibility: 6

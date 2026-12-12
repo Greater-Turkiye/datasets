@@ -24,6 +24,10 @@ sources:
     title: Russian forces attack railway infrastructure in Zhytomyr region, fires break out
     published_at: 2026-11-28T10:54Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206033905/https://www.ukrinform.net/rubric-ato/4189538-russian-forces-attack-railway-infrastructure-in-zhytomyr-region-fires-break-out.html
+        captured_at: 2026-12-06T03:39:05Z
 assessment:
   status: unverified
   credibility: 6

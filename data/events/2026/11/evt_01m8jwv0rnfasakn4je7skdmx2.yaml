@@ -24,6 +24,10 @@ sources:
     title: Drones attack Kremenchuk, damage industrial facility, residential buildings
     published_at: 2026-11-28T12:59Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261210213949/https://www.ukrinform.net/rubric-ato/4189559-drones-attack-kremenchuk-damage-industrial-facility-residential-buildings.html
+        captured_at: 2026-12-10T21:39:49Z
 assessment:
   status: unverified
   credibility: 6

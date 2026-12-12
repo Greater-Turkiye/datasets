@@ -18,6 +18,10 @@ sources:
     title: "FM Bayramov: Azerbaijan expanding list of goods being supplied to Armenia"
     published_at: 2026-11-27T12:40Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261212050948/https://news.am/en/news/1077651
+        captured_at: 2026-12-12T05:09:48Z
 assessment:
   status: unverified
   credibility: 6

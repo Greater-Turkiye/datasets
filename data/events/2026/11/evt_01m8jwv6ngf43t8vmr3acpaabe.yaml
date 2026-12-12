@@ -24,6 +24,10 @@ sources:
     title: Russian strike hits factory in Chuhuiv, damaging infrastructure
     published_at: 2026-11-28T14:32Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209032749/https://www.ukrinform.net/rubric-ato/4189581-russian-strike-hits-factory-in-chuhuiv-damaging-infrastructure.html
+        captured_at: 2026-12-09T03:27:49Z
 assessment:
   status: unverified
   credibility: 6

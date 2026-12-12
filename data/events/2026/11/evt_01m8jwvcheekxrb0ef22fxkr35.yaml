@@ -24,6 +24,10 @@ sources:
     title: SSU confirms strikes on Novoshakhtinsk refinery and Samara region oil terminal
     published_at: 2026-11-28T17:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206074754/https://www.ukrinform.net/rubric-ato/4189624-ssu-confirms-strikes-on-novoshakhtinsk-refinery-and-samara-region-oil-terminal.html
+        captured_at: 2026-12-06T07:47:54Z
 assessment:
   status: unverified
   credibility: 6

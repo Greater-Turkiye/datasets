@@ -24,6 +24,10 @@ sources:
     title: Russian strike on Kyiv kills woman, injures several in Solomianskyi district
     published_at: 2026-11-28T17:28Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261202063146/https://www.ukrinform.net/rubric-ato/4189620-russian-strike-on-kyiv-kills-woman-injures-several-in-solomianskyi-district.html
+        captured_at: 2026-12-02T06:31:46Z
 assessment:
   status: unverified
   credibility: 6

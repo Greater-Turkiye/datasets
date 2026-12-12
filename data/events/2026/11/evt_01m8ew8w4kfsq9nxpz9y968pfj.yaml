@@ -24,6 +24,10 @@ sources:
     title: Kremlin spokesperson calls Russian military base in Armenia a "very important element" of regional stability
     published_at: 2026-11-27T11:53Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261211085758/https://news.am/en/news/1077635
+        captured_at: 2026-12-11T08:57:58Z
 assessment:
   status: unverified
   credibility: 6

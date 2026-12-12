@@ -24,6 +24,10 @@ sources:
     title: Defence Forces confirm neutralisation of Russian Rubicon group leadership in Berdiansk
     published_at: 2026-11-28T18:30Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261130200048/https://www.ukrinform.net/rubric-ato/4189633-defence-forces-confirm-neutralisation-of-russian-rubicon-group-leadership-in-berdiansk.html
+        captured_at: 2026-11-30T20:00:48Z
 assessment:
   status: unverified
   credibility: 6

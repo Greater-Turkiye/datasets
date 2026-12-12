@@ -24,6 +24,10 @@ sources:
     title: Russian attack on Bila Tserkva injures three, damages energy facility
     published_at: 2026-11-28T09:24Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207185202/https://www.ukrinform.net/rubric-ato/4189519-russian-attack-on-bila-tserkva-injures-three-damages-energy-facility.html
+        captured_at: 2026-12-07T18:52:02Z
 assessment:
   status: unverified
   credibility: 6

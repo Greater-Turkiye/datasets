@@ -18,6 +18,10 @@ sources:
     title: Zelensky discusses FREYJA anti-ballistic programme deals with European manufacturers and Palisa
     published_at: 2026-11-28T15:59Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261202095738/https://www.ukrinform.net/rubric-ato/4189600-zelensky-discusses-freyja-antiballistic-programme-deals-with-european-manufacturers-and-palisa.html
+        captured_at: 2026-12-02T09:57:38Z
 assessment:
   status: unverified
   credibility: 6

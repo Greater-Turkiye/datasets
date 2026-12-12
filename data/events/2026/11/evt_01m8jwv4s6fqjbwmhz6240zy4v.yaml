@@ -24,6 +24,10 @@ sources:
     title: Russian strike hits critical infrastructure in Kyiv, threatening power and water disruptions
     published_at: 2026-11-28T13:32Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261203093134/https://www.ukrinform.net/rubric-ato/4189573-russian-strike-hits-critical-infrastructure-in-kyiv-threatening-power-and-water-disruptions.html
+        captured_at: 2026-12-03T09:31:34Z
 assessment:
   status: unverified
   credibility: 6

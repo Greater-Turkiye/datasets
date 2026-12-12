@@ -24,6 +24,10 @@ sources:
     title: Russian strike hits grain storage facility in Odesa region
     published_at: 2026-11-28T18:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261204151038/https://www.ukrinform.net/rubric-ato/4189638-russian-strike-hits-grain-storage-facility-in-odesa-region.html
+        captured_at: 2026-12-04T15:10:38Z
 assessment:
   status: unverified
   credibility: 6
