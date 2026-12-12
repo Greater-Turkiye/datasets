@@ -24,6 +24,10 @@ sources:
     title: Death toll in Kyiv attack rises to one, with five injured
     published_at: 2026-11-28T19:28Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206224102/https://www.ukrinform.net/rubric-ato/4189640-death-toll-in-kyiv-attack-rises-to-one-with-five-injured.html
+        captured_at: 2026-12-06T22:41:02Z
 assessment:
   status: unverified
   credibility: 6

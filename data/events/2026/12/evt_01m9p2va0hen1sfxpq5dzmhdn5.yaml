@@ -1,0 +1,27 @@
+id: evt_01m9p2va0hen1sfxpq5dzmhdn5
+schema: event/1
+event_type: kinetic.attack
+title:
+  tr: Silahlı Gruplar Çad Gölü Havzası'ndaki Saldırıları Artırırken Sudan'daki Savaş Çad'ı Zorluyor; Güvenlik Konseyi'ne Sunulan Bilgiler Böyle
+  en: Sudan’s War Strains Chad as Armed Groups Step Up Attacks in Lake Chad Basin, Security Council Hears
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-11T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-11T22:54Z
+regions: [gulf-red-sea]
+sources:
+  - url: https://press.un.org/en/2026/sc16537.doc.htm
+    title: Sudan’s War Strains Chad as Armed Groups Step Up Attacks in Lake Chad Basin, Security Council Hears
+    published_at: 2026-12-11T22:54Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: un-press-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: un-press-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

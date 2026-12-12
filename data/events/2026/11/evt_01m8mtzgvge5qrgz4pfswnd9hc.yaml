@@ -24,6 +24,10 @@ sources:
     title: Russian shelling of residential area in Kremenchuk kills one, injures five
     published_at: 2026-11-29T06:01Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209041446/https://www.ukrinform.net/rubric-ato/4189677-russian-shelling-of-residential-area-in-kremenchuk-kills-one-injures-five.html
+        captured_at: 2026-12-09T04:14:46Z
 assessment:
   status: unverified
   credibility: 6

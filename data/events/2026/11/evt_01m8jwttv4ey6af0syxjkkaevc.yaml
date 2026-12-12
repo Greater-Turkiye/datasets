@@ -18,6 +18,10 @@ sources:
     title: "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll"
     published_at: 2026-11-28T12:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261212215138/https://news.un.org/feed/view/en/story/2026/11/1168881
+        captured_at: 2026-12-12T21:51:38Z
 assessment:
   status: unverified
   credibility: 6

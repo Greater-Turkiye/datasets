@@ -24,6 +24,10 @@ sources:
     title: Attack damages eight houses in Bila Tserkva
     published_at: 2026-11-28T19:59Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209170637/https://www.ukrinform.net/rubric-ato/4189649-attack-damages-eight-houses-in-bila-tserkva.html
+        captured_at: 2026-12-09T17:06:37Z
 assessment:
   status: unverified
   credibility: 6

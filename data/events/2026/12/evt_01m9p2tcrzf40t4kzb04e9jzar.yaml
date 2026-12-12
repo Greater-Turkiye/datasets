@@ -1,0 +1,33 @@
+id: evt_01m9p2tcrzf40t4kzb04e9jzar
+schema: event/1
+event_type: kinetic.attack
+title:
+  tr: Rusya'nın Çerkası bölgesine yönelik saldırısında kritik altyapı hasar gördü, bir genç yaralandı
+  en: Critical infrastructure damaged in Russian attack on Cherkasy region, teenager injured
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-11T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-11T13:43Z
+location:
+  geometry: {type: Point, coordinates: [32.071, 49.435]}
+  precision: admin1
+  uncertainty_m: 100000
+  method: inferred
+  place_name: {tr: Cherkasy bölgesi, en: Cherkasy region}
+regions: [black-sea]
+sources:
+  - url: https://www.ukrinform.net/rubric-ato/4194287-critical-infrastructure-damaged-in-russian-attack-on-cherkasy-region-teenager-injured.html
+    title: Critical infrastructure damaged in Russian attack on Cherkasy region, teenager injured
+    published_at: 2026-12-11T13:43Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-ukr-ukrinform-war-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Konum, başlıktaki yer adından çıkarıldı (Natural Earth; ±100 km). Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-ukr-ukrinform-war-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. The location was inferred from the place named in the headline (Natural Earth; ±100 km). Not verified."
+tags: [otomatik]

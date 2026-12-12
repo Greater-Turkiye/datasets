@@ -24,6 +24,10 @@ sources:
     title: Saudi Aramco oil refinery in Saudi Arabia’s Jazan partially shut down after airstrike
     published_at: 2026-11-27T08:55Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261212214047/https://news.am/en/news/1077571
+        captured_at: 2026-12-12T21:40:47Z
 assessment:
   status: unverified
   credibility: 6

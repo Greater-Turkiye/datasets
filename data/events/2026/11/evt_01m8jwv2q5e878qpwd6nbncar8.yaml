@@ -24,6 +24,10 @@ sources:
     title: Iraqi army expands Kirkuk deployment to curb smuggling
     published_at: 2026-11-28T13:19Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261212215201/https://shafaq.com/en/Security/Iraqi-army-expands-Kirkuk-deployment-to-curb-smuggling
+        captured_at: 2026-12-12T21:52:01Z
 assessment:
   status: unverified
   credibility: 6

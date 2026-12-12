@@ -24,6 +24,10 @@ sources:
     title: Two service members in Chernivtsi region to stand trial over torture of man
     published_at: 2026-11-28T22:25Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261129033103/https://www.ukrinform.net/rubric-ato/4189498-two-service-members-in-chernivtsi-region-to-stand-trial-over-torture-of-man.html
+        captured_at: 2026-11-29T03:31:03Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: Russian attack damages residential building in Odesa
     published_at: 2026-11-29T06:22Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209134447/https://www.ukrinform.net/rubric-ato/4189680-russian-attack-damages-residential-building-in-odesa.html
+        captured_at: 2026-12-09T13:44:47Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: Russian forces strike Hatne in Kyiv region
     published_at: 2026-11-28T20:26Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207145559/https://www.ukrinform.net/rubric-ato/4189650-russian-forces-strike-hatne-in-kyiv-region.html
+        captured_at: 2026-12-07T14:55:59Z
 assessment:
   status: unverified
   credibility: 6

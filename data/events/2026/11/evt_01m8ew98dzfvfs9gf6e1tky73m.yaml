@@ -18,6 +18,10 @@ sources:
     title: Hackers breach US Air Force’s largest cloud platform
     published_at: 2026-11-27T13:40Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261212214623/https://news.am/en/news/1077658
+        captured_at: 2026-12-12T21:46:23Z
 assessment:
   status: unverified
   credibility: 6

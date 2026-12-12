@@ -1,0 +1,33 @@
+id: evt_01m9p2tpeje6nanxagb59dpp5x
+schema: event/1
+event_type: policy.defense
+title:
+  tr: Kiev'deki patlamada ölenler arasında Ukraynalı subaylar da var
+  en: Ukrainian Military Officers Among The Dead After Explosion In Kyiv
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-11T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-11T17:21Z
+location:
+  geometry: {type: Point, coordinates: [30.515, 50.435]}
+  precision: locality
+  uncertainty_m: 20000
+  method: inferred
+  place_name: {tr: Kyiv, en: Kyiv}
+regions: [black-sea]
+sources:
+  - url: https://www.rferl.org/a/ukraine-explosion-kyiv-military-officers/33918069.html
+    title: Ukrainian Military Officers Among The Dead After Explosion In Kyiv
+    published_at: 2026-12-11T17:21Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-rferl-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Konum, başlıktaki yer adından çıkarıldı (Natural Earth; ±20 km). Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-rferl-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. The location was inferred from the place named in the headline (Natural Earth; ±20 km). Not verified."
+tags: [otomatik]

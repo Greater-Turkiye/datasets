@@ -24,6 +24,10 @@ sources:
     title: Russian drone attack seriously injures two teenagers in Synelnykove
     published_at: 2026-11-28T21:02Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261202063919/https://www.ukrinform.net/rubric-ato/4189666-russian-drone-attack-seriously-injures-two-teenagers-in-synelnykove.html
+        captured_at: 2026-12-02T06:39:19Z
 assessment:
   status: unverified
   credibility: 6
