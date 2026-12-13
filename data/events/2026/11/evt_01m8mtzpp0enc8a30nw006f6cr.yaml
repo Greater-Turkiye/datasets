@@ -24,6 +24,10 @@ sources:
     title: Russian forces strike Dnipropetrovsk region more than 20 times, injuring two since evening
     published_at: 2026-11-29T06:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205013025/https://www.ukrinform.net/rubric-ato/4189699-russian-forces-strike-dnipropetrovsk-region-more-than-20-times-injuring-two-since-evening.html
+        captured_at: 2026-12-05T01:30:25Z
 assessment:
   status: unverified
   credibility: 6

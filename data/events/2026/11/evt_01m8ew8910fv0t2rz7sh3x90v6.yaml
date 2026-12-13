@@ -18,6 +18,10 @@ sources:
     title: Armenia-Azerbaijan relations’ normalization process opens up great prospects, Estonia FM says
     published_at: 2026-11-27T09:15Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261212214120/https://news.am/en/news/1077584
+        captured_at: 2026-12-12T21:41:20Z
 assessment:
   status: unverified
   credibility: 6

@@ -18,6 +18,10 @@ sources:
     title: Russia fired eight missiles, over 1,960 attack drones, over 1,600 bombs at Ukraine over past week – Zelensky
     published_at: 2026-11-29T10:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205173142/https://www.ukrinform.net/rubric-ato/4189744-russia-fired-eight-missiles-over-1960-attack-drones-over-1600-bombs-at-ukraine-over-past-week-zelensky.html
+        captured_at: 2026-12-05T17:31:42Z
 assessment:
   status: unverified
   credibility: 6

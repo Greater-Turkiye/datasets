@@ -24,6 +24,10 @@ sources:
     title: “Peace Bridge” initiative 5th meeting in Yerevan continues in “committee work” format, Azerbaijan civil society members also attending
     published_at: 2026-11-27T06:09Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261212213813/https://news.am/en/news/1077546
+        captured_at: 2026-12-12T21:38:13Z
 assessment:
   status: unverified
   credibility: 6

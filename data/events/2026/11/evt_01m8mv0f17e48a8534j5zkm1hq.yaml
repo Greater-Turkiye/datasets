@@ -18,6 +18,10 @@ sources:
     title: Drone attack sparks fires at two enterprises in Volyn region
     published_at: 2026-11-29T10:57Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206030314/https://www.ukrinform.net/rubric-ato/4189754-drone-attack-sparks-fires-at-two-enterprises-in-volyn-region.html
+        captured_at: 2026-12-06T03:03:14Z
 assessment:
   status: unverified
   credibility: 6

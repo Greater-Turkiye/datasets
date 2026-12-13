@@ -18,6 +18,10 @@ sources:
     title: Air defences down 101 of 140 Russian drones launched against Ukraine
     published_at: 2026-11-29T07:51Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261204100629/https://www.ukrinform.net/rubric-ato/4189702-air-defences-down-101-of-140-russian-drones-launched-against-ukraine.html
+        captured_at: 2026-12-04T10:06:29Z
 assessment:
   status: unverified
   credibility: 6
