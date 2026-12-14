@@ -18,6 +18,10 @@ sources:
     title: Russian shelling kills two in Vinnytsia region
     published_at: 2026-11-29T15:57Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206035125/https://www.ukrinform.net/rubric-ato/4189832-russian-shelling-kills-two-in-vinnytsia-region.html
+        captured_at: 2026-12-06T03:51:25Z
 assessment:
   status: unverified
   credibility: 6

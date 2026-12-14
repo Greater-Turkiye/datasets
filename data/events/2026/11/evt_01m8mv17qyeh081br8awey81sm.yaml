@@ -24,6 +24,10 @@ sources:
     title: Russian attacks injure 13 in Rivne region in one day
     published_at: 2026-11-29T17:01Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206003728/https://www.ukrinform.net/rubric-ato/4189850-russian-attacks-injure-13-in-rivne-region-in-one-day.html
+        captured_at: 2026-12-06T00:37:28Z
 assessment:
   status: unverified
   credibility: 6

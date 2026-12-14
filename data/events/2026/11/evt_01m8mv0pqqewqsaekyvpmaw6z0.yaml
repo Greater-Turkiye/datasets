@@ -24,6 +24,10 @@ sources:
     title: Anti-drone barriers installed at Libyan port of Benghazi after Ukrainian attack on Russian warship
     published_at: 2026-11-29T12:02Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205095813/https://www.ukrinform.net/rubric-ato/4189779-antidrone-barriers-installed-at-libyan-port-of-benghazi-after-ukrainian-attack-on-russian-warship.html
+        captured_at: 2026-12-05T09:58:13Z
 assessment:
   status: unverified
   credibility: 6

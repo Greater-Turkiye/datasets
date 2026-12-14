@@ -24,6 +24,10 @@ sources:
     title: Cleanup operations underway in two Kyiv districts following Russian strikes
     published_at: 2026-11-29T11:20Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206102833/https://www.ukrinform.net/rubric-ato/4189760-cleanup-operations-underway-in-two-kyiv-districts-following-russian-strikes.html
+        captured_at: 2026-12-06T10:28:33Z
 assessment:
   status: unverified
   credibility: 6

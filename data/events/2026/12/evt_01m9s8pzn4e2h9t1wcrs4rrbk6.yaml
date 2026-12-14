@@ -1,0 +1,33 @@
+id: evt_01m9s8pzn4e2h9t1wcrs4rrbk6
+schema: event/1
+event_type: kinetic.attack
+title:
+  tr: Rus saldırısı İvano-Frankivsk'te bir depoyu alevler içinde bıraktı, bir kişi yaralandı
+  en: Russian attack sets warehouse ablaze in Ivano-Frankivsk, injures one
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-13T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-13T08:20Z
+location:
+  geometry: {type: Point, coordinates: [24.709, 48.935]}
+  precision: locality
+  uncertainty_m: 20000
+  method: inferred
+  place_name: {tr: Ivano-Frankivsk, en: Ivano-Frankivsk}
+regions: [black-sea]
+sources:
+  - url: https://www.ukrinform.net/rubric-ato/4194706-russian-attack-sets-warehouse-ablaze-in-ivanofrankivsk-injures-one.html
+    title: Russian attack sets warehouse ablaze in Ivano-Frankivsk, injures one
+    published_at: 2026-12-13T08:20Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-ukr-ukrinform-war-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Konum, başlıktaki yer adından çıkarıldı (Natural Earth; ±20 km). Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-ukr-ukrinform-war-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. The location was inferred from the place named in the headline (Natural Earth; ±20 km). Not verified."
+tags: [otomatik]

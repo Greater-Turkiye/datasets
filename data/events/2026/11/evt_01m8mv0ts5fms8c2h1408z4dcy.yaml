@@ -24,6 +24,10 @@ sources:
     title: Ukrainian drones attack KuibyshevAzot chemical plant in Russia's Samara region
     published_at: 2026-11-29T12:37Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206193029/https://www.ukrinform.net/rubric-ato/4189786-ukrainian-drones-attack-kuibyshevazot-chemical-plant-in-russias-samara-region.html
+        captured_at: 2026-12-06T19:30:29Z
 assessment:
   status: unverified
   credibility: 6

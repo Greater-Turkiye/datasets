@@ -18,6 +18,10 @@ sources:
     title: Zelensky expects briefing on air defence missiles this evening
     published_at: 2026-11-29T14:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261204222622/https://www.ukrinform.net/rubric-ato/4189818-zelensky-expects-briefing-on-air-defence-missiles-this-evening.html
+        captured_at: 2026-12-04T22:26:22Z
 assessment:
   status: unverified
   credibility: 6

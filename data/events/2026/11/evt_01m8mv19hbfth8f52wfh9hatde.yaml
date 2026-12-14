@@ -24,6 +24,10 @@ sources:
     title: Russian strike hits apartment building in central Dnipro, child injured
     published_at: 2026-11-29T17:26Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205081109/https://www.ukrinform.net/rubric-ato/4189855-russian-strike-hits-apartment-building-in-central-dnipro-child-injured.html
+        captured_at: 2026-12-05T08:11:09Z
   - url: https://www.ukrinform.net/rubric-ato/4189871-russian-strike-on-apartment-building-in-dnipro-kills-one-injures-two.html
     title: Russian strike on apartment building in Dnipro kills one, injures two
     published_at: 2026-11-29T20:00Z

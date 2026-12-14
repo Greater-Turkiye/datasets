@@ -24,6 +24,10 @@ sources:
     title: Russian attack on Zaporizhzhia injures two
     published_at: 2026-11-29T16:28Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207071639/https://www.ukrinform.net/rubric-ato/4189848-russian-attack-on-zaporizhzhia-injures-two.html
+        captured_at: 2026-12-07T07:16:39Z
 assessment:
   status: unverified
   credibility: 6
