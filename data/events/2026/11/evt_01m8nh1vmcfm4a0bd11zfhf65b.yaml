@@ -18,6 +18,10 @@ sources:
     title: Ground-based robotic systems may take on more infantry roles, military says
     published_at: 2026-11-29T22:35Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261204140539/https://www.ukrinform.net/rubric-ato/4189681-groundbased-robotic-systems-may-take-on-more-infantry-roles-military-says.html
+        captured_at: 2026-12-04T14:05:39Z
 assessment:
   status: unverified
   credibility: 6

@@ -18,6 +18,10 @@ sources:
     title: Андрей Никитин провёл переговоры с Заместителем Председателя Правительства Султаната Оман по экономическим вопросам, Наследным принцем Зиязаном бен Хейсамом Аль Саидом
     published_at: 2026-11-29T18:00Z
     lang: ru
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209055400/http://government.ru/news/60595/
+        captured_at: 2026-12-09T05:54:00Z
 assessment:
   status: unverified
   credibility: 6

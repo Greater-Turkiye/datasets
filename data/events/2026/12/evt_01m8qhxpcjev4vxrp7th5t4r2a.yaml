@@ -18,6 +18,10 @@ sources:
     title: Ukrainian forces neutralize 1,600 Russian drones in one week, including 871 jet-powered ones
     published_at: 2026-11-30T05:05Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207040746/https://www.ukrinform.net/rubric-ato/4189900-ukrainian-forces-neutralize-1600-russian-drones-in-one-week-including-871-jetpowered-ones.html
+        captured_at: 2026-12-07T04:07:46Z
 assessment:
   status: unverified
   credibility: 6

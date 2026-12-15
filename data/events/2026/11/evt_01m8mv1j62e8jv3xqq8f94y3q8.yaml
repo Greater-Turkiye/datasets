@@ -24,6 +24,10 @@ sources:
     title: Russian invaders hit hospital in Kharkiv with drone
     published_at: 2026-11-29T18:19Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208142601/https://www.ukrinform.net/rubric-ato/4189859-russian-invaders-hit-hospital-in-kharkiv-with-drone.html
+        captured_at: 2026-12-08T14:26:01Z
 assessment:
   status: unverified
   credibility: 6

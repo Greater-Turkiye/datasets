@@ -18,6 +18,10 @@ sources:
     title: Air defense forces down 104 drones launched by Russia agaist Ukraine overnight
     published_at: 2026-11-30T06:27Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208120034/https://www.ukrinform.net/rubric-ato/4189909-air-defense-forces-down-104-drones-launched-by-russia-agaist-ukraine-overnight.html
+        captured_at: 2026-12-08T12:00:34Z
 assessment:
   status: unverified
   credibility: 6

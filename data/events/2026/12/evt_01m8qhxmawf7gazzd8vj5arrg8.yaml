@@ -24,10 +24,18 @@ sources:
     title: Six injured, including two children, in Russian strike on Zaporizhzhia
     published_at: 2026-11-30T04:20Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208180651/https://www.ukrinform.net/rubric-ato/4189896-six-injured-including-two-children-in-russian-strike-on-zaporizhzhia.html
+        captured_at: 2026-12-08T18:06:51Z
   - url: https://www.ukrinform.net/rubric-ato/4189936-ten-people-injured-in-russian-strike-on-zaporizhzhia-including-children.html
     title: Ten people injured in Russian strike on Zaporizhzhia, including children
     published_at: 2026-11-30T07:50Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261203175432/https://www.ukrinform.net/rubric-ato/4189936-ten-people-injured-in-russian-strike-on-zaporizhzhia-including-children.html
+        captured_at: 2026-12-03T17:54:32Z
 assessment:
   status: unverified
   credibility: 6

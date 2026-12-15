@@ -18,6 +18,10 @@ sources:
     title: Karabakh ex-FM David Babayan releases audio message from Azerbaijan prison
     published_at: 2026-11-30T06:22Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261215004055/https://news.am/en/news/1078034
+        captured_at: 2026-12-15T00:40:55Z
 assessment:
   status: unverified
   credibility: 6

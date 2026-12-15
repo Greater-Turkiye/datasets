@@ -18,6 +18,10 @@ sources:
     title: Iraqi forces intercept rocket shipment in Saladin
     published_at: 2026-11-29T20:13Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261215003430/https://shafaq.com/en/Security/Iraqi-forces-intercept-rocket-shipment-in-Saladin
+        captured_at: 2026-12-15T00:34:30Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: Security Council, 10279th Meeting (AM) Middle East, Palestine
     published_at: 2026-11-29T20:36Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206042021/https://press.un.org/en/blog/sc16520
+        captured_at: 2026-12-06T04:20:21Z
 assessment:
   status: unverified
   credibility: 6
