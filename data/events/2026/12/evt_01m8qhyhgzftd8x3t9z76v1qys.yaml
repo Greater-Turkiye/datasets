@@ -24,6 +24,10 @@ sources:
     title: Kherson governor shows aftermath of Russian strike involving seven guided aerial bombs
     published_at: 2026-11-30T09:11Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205130255/https://www.ukrinform.net/rubric-ato/4189954-kherson-governor-shows-aftermath-of-russian-strike-involving-seven-guided-aerial-bombs.html
+        captured_at: 2026-12-05T13:02:55Z
 assessment:
   status: unverified
   credibility: 6

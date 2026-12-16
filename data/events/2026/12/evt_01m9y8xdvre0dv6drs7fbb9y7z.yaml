@@ -1,0 +1,27 @@
+id: evt_01m9y8xdvre0dv6drs7fbb9y7z
+schema: event/1
+event_type: diplomatic.talks
+title:
+  tr: Güvenlik Konseyi, 10296. toplantı (ÖS) Suriye
+  en: Security Council, 10296th Meeting (PM) Syria
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-11T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-11T23:59Z
+regions: [syria]
+sources:
+  - url: https://press.un.org/en/blog/sc16540
+    title: Security Council, 10296th Meeting (PM) Syria
+    published_at: 2026-12-11T23:59Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: un-press-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: un-press-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

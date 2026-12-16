@@ -18,6 +18,10 @@ sources:
     title: Russian attacks cause power outages in nine regions, emergency cuts in six
     published_at: 2026-11-30T11:02Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206041228/https://www.ukrinform.net/rubric-ato/4190021-russian-attacks-cause-power-outages-in-nine-regions-emergency-cuts-in-six.html
+        captured_at: 2026-12-06T04:12:28Z
 assessment:
   status: unverified
   credibility: 6

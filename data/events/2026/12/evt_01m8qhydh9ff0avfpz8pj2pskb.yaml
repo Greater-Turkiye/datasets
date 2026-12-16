@@ -24,6 +24,10 @@ sources:
     title: Russian forces strike apartment building in Odesa, fire breaks out
     published_at: 2026-11-30T08:36Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205144616/https://www.ukrinform.net/rubric-ato/4189945-russian-forces-strike-apartment-building-in-odesa-fire-breaks-out.html
+        captured_at: 2026-12-05T14:46:16Z
 assessment:
   status: unverified
   credibility: 6

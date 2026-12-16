@@ -24,6 +24,10 @@ sources:
     title: PM Al-Zaidi names new Iraqi deputy interior minister
     published_at: 2026-11-30T07:15Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261202081430/https://shafaq.com/en/Security/PM-Al-Zaidi-reshuffles-senior-Interior-Ministry-positions
+        captured_at: 2026-12-02T08:14:30Z
 assessment:
   status: unverified
   credibility: 6

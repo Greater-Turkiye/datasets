@@ -24,6 +24,10 @@ sources:
     title: Russian attack damages four houses in Bila Tserkva district of Kyiv region
     published_at: 2026-11-30T10:28Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206170033/https://www.ukrinform.net/rubric-ato/4190005-russian-attack-damages-four-houses-in-bila-tserkva-district-of-kyiv-region.html
+        captured_at: 2026-12-06T17:00:33Z
 assessment:
   status: unverified
   credibility: 6

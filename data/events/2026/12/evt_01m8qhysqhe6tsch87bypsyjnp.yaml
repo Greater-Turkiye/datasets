@@ -24,6 +24,10 @@ sources:
     title: Violence Disrupts Albania’s Independence Day Weekend as Police, Protesters Battle
     published_at: 2026-11-30T09:57Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261213001836/https://balkaninsight.com/2026/11/30/violence-disrupts-albanias-independence-day-weekend-as-police-protesters-battle/bi/
+        captured_at: 2026-12-13T00:18:36Z
 assessment:
   status: unverified
   credibility: 6
