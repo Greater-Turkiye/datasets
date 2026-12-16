@@ -18,6 +18,10 @@ sources:
     title: Intelligence obtains Russian documents detailing plans for future attacks – Zelensky
     published_at: 2026-11-30T17:08Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206075027/https://www.ukrinform.net/rubric-ato/4190159-intelligence-obtains-russian-documents-detailing-plans-for-future-attacks-zelensky.html
+        captured_at: 2026-12-06T07:50:27Z
 assessment:
   status: unverified
   credibility: 6

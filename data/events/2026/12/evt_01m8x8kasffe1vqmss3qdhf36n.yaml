@@ -18,6 +18,10 @@ sources:
     title: Khartiia fighters capture seven Russian soldiers in underground gas pipeline on Kupiansk axis
     published_at: 2026-11-30T18:21Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261210173551/https://www.ukrinform.net/rubric-ato/4190177-khartiia-fighters-capture-seven-russian-soldiers-in-underground-gas-pipeline-on-kupiansk-axis.html
+        captured_at: 2026-12-10T17:35:51Z
 assessment:
   status: unverified
   credibility: 6

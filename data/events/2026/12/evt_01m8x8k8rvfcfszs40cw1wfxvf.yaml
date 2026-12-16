@@ -18,6 +18,10 @@ sources:
     title: Ukrainian forces strike 20 largest Russian oil refineries since start of year – Zelensky
     published_at: 2026-11-30T17:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205123939/https://www.ukrinform.net/rubric-ato/4190173-ukrainian-forces-strike-20-largest-russian-oil-refineries-since-start-of-year-zelensky.html
+        captured_at: 2026-12-05T12:39:39Z
 assessment:
   status: unverified
   credibility: 6

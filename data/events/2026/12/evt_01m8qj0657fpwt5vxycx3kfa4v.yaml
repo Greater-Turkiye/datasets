@@ -24,6 +24,10 @@ sources:
     title: Russian drone strikes car in Kramatorsk, killing three civilians
     published_at: 2026-11-30T15:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206140641/https://www.ukrinform.net/rubric-ato/4190113-russian-drone-strikes-car-in-kramatorsk-killing-three-civilians.html
+        captured_at: 2026-12-06T14:06:41Z
 assessment:
   status: unverified
   credibility: 6

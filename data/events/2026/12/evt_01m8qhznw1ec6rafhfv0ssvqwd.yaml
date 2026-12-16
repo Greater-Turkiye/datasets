@@ -18,6 +18,10 @@ sources:
     title: Gadi Eisenkot's party supports Trump's position on inadmissibility of striking Iran before formation of new Israeli government
     published_at: 2026-11-30T12:13Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261216171125/https://news.am/en/news/1078120
+        captured_at: 2026-12-16T17:11:25Z
 assessment:
   status: unverified
   credibility: 6

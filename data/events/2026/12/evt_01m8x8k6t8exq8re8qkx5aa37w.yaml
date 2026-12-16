@@ -24,6 +24,10 @@ sources:
     title: Kharkiv hit by 13 drone strikes, seven people injured
     published_at: 2026-11-30T17:37Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261210173946/https://www.ukrinform.net/rubric-ato/4190170-kharkiv-hit-by-13-drone-strikes-seven-people-injured.html
+        captured_at: 2026-12-10T17:39:46Z
 assessment:
   status: unverified
   credibility: 6

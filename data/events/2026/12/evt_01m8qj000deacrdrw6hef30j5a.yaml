@@ -24,6 +24,10 @@ sources:
     title: Israel approves deployment of international forces to Gaza to disarm Hamas
     published_at: 2026-11-30T13:46Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261216171442/https://news.am/en/news/1078141
+        captured_at: 2026-12-16T17:14:42Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: Iraqi army to hand Abu Ghraib security to Federal Police
     published_at: 2026-11-30T11:44Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261216170321/https://shafaq.com/en/Security/Iraqi-army-to-hand-Abu-Ghraib-security-to-Federal-Police
+        captured_at: 2026-12-16T17:03:21Z
 assessment:
   status: unverified
   credibility: 6

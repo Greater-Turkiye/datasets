@@ -18,6 +18,10 @@ sources:
     title: Andrei Nikitin holds a meeting with Foreign Minister of the Sultanate of Oman Badr bin Hamad Al Busaidi and tours the country’s port and logistics infrastructure
     published_at: 2026-11-30T16:15Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261204110645/http://government.ru/en/news/60602/
+        captured_at: 2026-12-04T11:06:45Z
 assessment:
   status: unverified
   credibility: 6

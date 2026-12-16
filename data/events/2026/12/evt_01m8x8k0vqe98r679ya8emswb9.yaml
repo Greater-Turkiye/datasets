@@ -18,6 +18,10 @@ sources:
     title: Centcom Forces Destroy Iranian Sea Drone in Strait of Hormuz
     published_at: 2026-11-30T16:21Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208091714/https://www.war.gov/News/News-Stories/Article/Article/4660964/centcom-forces-destroy-iranian-sea-drone-in-strait-of-hormuz/
+        captured_at: 2026-12-08T09:17:14Z
 assessment:
   status: unverified
   credibility: 6

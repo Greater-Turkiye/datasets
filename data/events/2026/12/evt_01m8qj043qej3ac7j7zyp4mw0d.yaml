@@ -24,6 +24,10 @@ sources:
     title: Russian drone strikes Polish medical mission’s vehicle in Kharkiv
     published_at: 2026-11-30T14:40Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206230830/https://www.ukrinform.net/rubric-ato/4190102-russian-drone-strikes-polish-medical-missions-vehicle-in-kharkiv.html
+        captured_at: 2026-12-06T23:08:30Z
 assessment:
   status: unverified
   credibility: 6
