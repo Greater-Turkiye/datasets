@@ -18,6 +18,10 @@ sources:
     title: Iran says Hormuz strait bill ready for parliament debates
     published_at: 2026-11-30T11:57Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261216170551/https://news.am/en/news/1078107
+        captured_at: 2026-12-16T17:05:51Z
 assessment:
   status: unverified
   credibility: 6

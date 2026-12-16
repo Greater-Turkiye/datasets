@@ -24,6 +24,10 @@ sources:
     title: "Jerusalem Post: Plane flying from Azerbaijan to Israel turns back over Armenia airspace"
     published_at: 2026-11-30T14:10Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261216171716/https://news.am/en/news/1078172
+        captured_at: 2026-12-16T17:17:16Z
 assessment:
   status: unverified
   credibility: 6

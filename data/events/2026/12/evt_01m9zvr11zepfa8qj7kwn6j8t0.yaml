@@ -1,0 +1,27 @@
+id: evt_01m9zvr11zepfa8qj7kwn6j8t0
+schema: event/1
+event_type: procurement.delivery
+title:
+  tr: "Kremlin Sözcüsü: Rusya ve Türkiye, Ankara'ya teslim edilen S-400 füze sistemlerinin geleceğini görüşüyor"
+  en: "Kremlin spox: Russia, Turkey discussing future of S-400 missile systems delivered to Ankara"
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-15T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-15T11:35Z
+regions: [black-sea]
+sources:
+  - url: https://news.am/en/news/1081468
+    title: "Kremlin spox: Russia, Turkey discussing future of S-400 missile systems delivered to Ankara"
+    published_at: 2026-12-15T11:35Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-arm-newsam-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-arm-newsam-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

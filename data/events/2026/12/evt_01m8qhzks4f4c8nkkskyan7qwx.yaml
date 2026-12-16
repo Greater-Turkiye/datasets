@@ -18,6 +18,10 @@ sources:
     title: Trump opposes new Israeli strikes on Iran until new government is formed
     published_at: 2026-11-30T12:03Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261216171057/https://news.am/en/news/1078108
+        captured_at: 2026-12-16T17:10:57Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, Kordofan displacement, Albanese denied Costa Rica entry"
     published_at: 2026-11-27T12:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261216164816/https://news.un.org/feed/view/en/story/2026/11/1168893
+        captured_at: 2026-12-16T16:48:16Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: Armenia’s Pashinyan, Russia’s Putin hold phone talk
     published_at: 2026-11-30T12:30Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261216171358/https://news.am/en/news/1078134
+        captured_at: 2026-12-16T17:13:58Z
 assessment:
   status: unverified
   credibility: 6

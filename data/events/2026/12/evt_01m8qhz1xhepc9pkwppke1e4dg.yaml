@@ -24,6 +24,10 @@ sources:
     title: Pakistan deploys troops in Saudi Arabia
     published_at: 2026-11-30T11:27Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261216170249/https://news.am/en/news/1078080
+        captured_at: 2026-12-16T17:02:49Z
 assessment:
   status: unverified
   credibility: 6

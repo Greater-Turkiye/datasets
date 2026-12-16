@@ -1,0 +1,27 @@
+id: evt_01m9zvsvh6fpzbjr1ytjdem8r4
+schema: event/1
+event_type: diplomatic.statement
+title:
+  tr: Özel Temsilci Güvenlik Konseyi'ne Libya'nın Ekonomik Koşullar Kötüleşirken Süregelen Siyasi Bölünmeyi Kaldıramayacağını Söyledi
+  en: Libya Cannot Afford Continued Political Division as Economic Conditions Worsen, Special Representative Tells Security Council
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-15T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-15T18:01Z
+regions: [libya-north-africa]
+sources:
+  - url: https://press.un.org/en/2026/sc16542.doc.htm
+    title: Libya Cannot Afford Continued Political Division as Economic Conditions Worsen, Special Representative Tells Security Council
+    published_at: 2026-12-15T18:01Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: un-press-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: un-press-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

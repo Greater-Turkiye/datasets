@@ -24,6 +24,10 @@ sources:
     title: Iraqi security detains 10 suspected oil smugglers in Babil
     published_at: 2026-11-28T11:16Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261216164901/https://shafaq.com/en/Security/Iraqi-security-detains-10-suspected-oil-smugglers-in-Babil
+        captured_at: 2026-12-16T16:49:01Z
 assessment:
   status: unverified
   credibility: 6
