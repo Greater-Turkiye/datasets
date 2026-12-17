@@ -24,6 +24,10 @@ sources:
     title: General Assembly, 43rd & 44th Meetings (AM & PM) 1 December 2026
     published_at: 2026-12-01T12:02Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261204111846/https://press.un.org/en/blog/ga12811
+        captured_at: 2026-12-04T11:18:46Z
 assessment:
   status: unverified
   credibility: 6

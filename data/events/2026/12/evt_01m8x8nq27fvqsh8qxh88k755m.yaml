@@ -24,6 +24,10 @@ sources:
     title: "'People Aren't Living Here, They're Surviving': Inside The Frontline City Of Kramatorsk"
     published_at: 2026-12-01T13:35Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261211133246/https://www.rferl.org/a/inside-the-frontline-city-of-kramatorsk/33909257.html
+        captured_at: 2026-12-11T13:32:46Z
 assessment:
   status: unverified
   credibility: 6

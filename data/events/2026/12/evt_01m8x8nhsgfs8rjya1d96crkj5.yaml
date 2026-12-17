@@ -24,6 +24,10 @@ sources:
     title: "Zelensky: Kyiv death toll rises to five; Russian attack hits bridge in Cherkasy"
     published_at: 2026-12-01T12:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207102013/https://www.ukrinform.net/rubric-ato/4190442-zelensky-kyiv-death-toll-rises-to-five-russian-attack-hits-bridge-in-cherkasy.html
+        captured_at: 2026-12-07T10:20:13Z
 assessment:
   status: unverified
   credibility: 6

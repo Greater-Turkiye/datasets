@@ -24,6 +24,10 @@ sources:
     title: Armenia Deputy FM Kostanyan in Tehran, informs Iran FM Araghchi on latest developments in South Caucasus
     published_at: 2026-12-01T10:44Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261217215714/https://news.am/en/news/1078348
+        captured_at: 2026-12-17T21:57:14Z
 assessment:
   status: unverified
   credibility: 6

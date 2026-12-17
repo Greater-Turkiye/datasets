@@ -24,6 +24,10 @@ sources:
     title: Russia targets energy, transport and civilian infrastructure in massive attack on Ukraine – PM Koretskyi
     published_at: 2026-12-01T13:40Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205223749/https://www.ukrinform.net/rubric-ato/4190482-russia-targets-energy-transport-and-civilian-infrastructure-in-massive-attack-on-ukraine-pm-koretskyi.html
+        captured_at: 2026-12-05T22:37:49Z
 assessment:
   status: unverified
   credibility: 6

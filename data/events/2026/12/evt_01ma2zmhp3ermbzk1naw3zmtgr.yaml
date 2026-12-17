@@ -1,0 +1,27 @@
+id: evt_01ma2zmhp3ermbzk1naw3zmtgr
+schema: event/1
+event_type: diplomatic.statement
+title:
+  tr: Sudan'daki Kötüleşen Güvenlik Durumundan ve Afrika Boynuzu'ndaki Gerginliğin Artmasından Derin Endişe Duyan Genel Sekreter, Azami İtidal Çağrısında Bulundu
+  en: Deeply Concerned by Sudan’s Deteriorating Security Situation, Escalating Tensions in Horn of Africa, Secretary-General Calls for Maximum Restraint
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-17T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-17T19:58Z
+regions: [gulf-red-sea]
+sources:
+  - url: https://press.un.org/en/2026/sgsm23416.doc.htm
+    title: Deeply Concerned by Sudan’s Deteriorating Security Situation, Escalating Tensions in Horn of Africa, Secretary-General Calls for Maximum Restraint
+    published_at: 2026-12-17T19:58Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: un-press-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: un-press-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

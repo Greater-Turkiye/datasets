@@ -18,6 +18,10 @@ sources:
     title: Air defense forces down 23 cruise missiles, six Banderols used by Russia in attack on Ukraine
     published_at: 2026-12-01T14:20Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206183911/https://www.ukrinform.net/rubric-ato/4190507-air-defense-forces-down-23-cruise-missiles-six-banderols-used-by-russia-in-attack-on-ukraine.html
+        captured_at: 2026-12-06T18:39:11Z
 assessment:
   status: unverified
   credibility: 6
