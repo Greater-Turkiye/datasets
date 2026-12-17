@@ -24,6 +24,10 @@ sources:
     title: Russian strike on Zaporizhzhia apartment building kills man, injures two women
     published_at: 2026-12-01T04:20Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205224846/https://www.ukrinform.net/rubric-ato/4190254-russian-strike-on-zaporizhzhia-apartment-building-kills-man-injures-two-women.html
+        captured_at: 2026-12-05T22:48:46Z
 assessment:
   status: unverified
   credibility: 6

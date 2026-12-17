@@ -18,6 +18,10 @@ sources:
     title: Air defense forces down 76 of 105 Russian drones launched at Ukraine overnight
     published_at: 2026-12-01T06:42Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261213065003/https://www.ukrinform.net/rubric-ato/4190273-air-defense-forces-down-76-of-105-russian-drones-launched-at-ukraine-overnight.html
+        captured_at: 2026-12-13T06:50:03Z
 assessment:
   status: unverified
   credibility: 6

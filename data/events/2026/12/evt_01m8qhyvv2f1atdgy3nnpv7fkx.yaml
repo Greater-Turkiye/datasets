@@ -24,6 +24,10 @@ sources:
     title: Airborne Forces’ lieutenant general explains why Russia needs its military base in Armenia
     published_at: 2026-11-30T10:14Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261216170016/https://news.am/en/news/1078095
+        captured_at: 2026-12-16T17:00:16Z
 assessment:
   status: unverified
   credibility: 6

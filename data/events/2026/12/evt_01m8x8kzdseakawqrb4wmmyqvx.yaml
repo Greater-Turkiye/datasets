@@ -18,6 +18,10 @@ sources:
     title: CinC Drapatyi introduces new Support Forces commander to personnel
     published_at: 2026-12-01T02:40Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206111551/https://www.ukrinform.net/rubric-ato/4190157-cinc-drapatyi-introduces-new-support-forces-commander-to-personnel.html
+        captured_at: 2026-12-06T11:15:51Z
 assessment:
   status: unverified
   credibility: 6

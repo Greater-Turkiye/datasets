@@ -24,6 +24,10 @@ sources:
     title: Russian drone strike kills man in Bilenke, Zaporizhzhia region
     published_at: 2026-11-30T21:26Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261204125107/https://www.ukrinform.net/rubric-ato/4190222-russian-drone-strike-kills-man-in-bilenke-zaporizhzhia-region.html
+        captured_at: 2026-12-04T12:51:07Z
 assessment:
   status: unverified
   credibility: 6

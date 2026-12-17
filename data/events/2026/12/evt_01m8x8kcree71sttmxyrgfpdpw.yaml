@@ -24,6 +24,10 @@ sources:
     title: Russian drone strikes nine-storey apartment building in Kharkiv’s Saltivskyi district
     published_at: 2026-11-30T19:28Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206070930/https://www.ukrinform.net/rubric-ato/4190213-russian-drone-strikes-ninestorey-apartment-building-in-kharkivs-saltivskyi-district.html
+        captured_at: 2026-12-06T07:09:30Z
 assessment:
   status: unverified
   credibility: 6

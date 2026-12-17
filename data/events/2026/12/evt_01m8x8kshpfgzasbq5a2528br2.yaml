@@ -24,6 +24,10 @@ sources:
     title: Security Council Hears Cautious Optimism as Hamas Pledges to Disarm, Israel Agrees to Accept Foreign Force in Gaza
     published_at: 2026-11-30T22:30Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261214093312/https://press.un.org/en/2026/sc16520.doc.htm
+        captured_at: 2026-12-14T09:33:12Z
 assessment:
   status: unverified
   credibility: 6

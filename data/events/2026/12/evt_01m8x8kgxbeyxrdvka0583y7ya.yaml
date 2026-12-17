@@ -24,6 +24,10 @@ sources:
     title: Russian attack on Odesa region infrastructure facility sparks fire, now extinguished
     published_at: 2026-11-30T20:04Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261210153911/https://www.ukrinform.net/rubric-ato/4190215-russian-attack-on-odesa-region-infrastructure-facility-sparks-fire-now-extinguished.html
+        captured_at: 2026-12-10T15:39:11Z
 assessment:
   status: unverified
   credibility: 6

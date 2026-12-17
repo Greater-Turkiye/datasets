@@ -18,6 +18,10 @@ sources:
     title: "FM Lavrov to outgoing Armenian ambassador: Russia is committed to strengthening cooperation with Armenia in spirit of truly allied relations"
     published_at: 2026-12-01T06:31Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261217044528/https://news.am/en/news/1078259
+        captured_at: 2026-12-17T04:45:28Z
 assessment:
   status: unverified
   credibility: 6

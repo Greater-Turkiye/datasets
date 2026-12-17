@@ -18,6 +18,10 @@ sources:
     title: "This resolution provides a powerful package of measures to support Somalia and the wider region in their fight against Al-Shabaab: UK Explanation of Vote at the UN Security Council"
     published_at: 2026-11-30T21:41Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261214040214/https://www.gov.uk/government/speeches/this-resolution-provides-a-powerful-package-of-measures-to-support-somalia-and-the-wider-region-in-their-fight-against-al-shabaab-uk-explanation-of-vo
+        captured_at: 2026-12-14T04:02:14Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: Drone debris falls in several districts as Russia attacks Kyiv
     published_at: 2026-12-01T05:23Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261213065009/https://www.ukrinform.net/rubric-ato/4190261-drone-attack-sparks-fire-at-warehouse-in-kyiv.html
+        captured_at: 2026-12-13T06:50:09Z
 assessment:
   status: unverified
   credibility: 6
