@@ -24,6 +24,10 @@ sources:
     title: Russian forces strike Kharkiv again, casualties reported
     published_at: 2026-12-01T10:38Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206085043/https://www.ukrinform.net/rubric-ato/4190403-russian-forces-strike-kharkiv-again-casualties-reported.html
+        captured_at: 2026-12-06T08:50:43Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: At Least 5 Dead As Russian Ballistic Missiles, Drones Target Kyiv, Other Cities
     published_at: 2026-12-01T11:19Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206215237/https://www.rferl.org/a/russia-launches-ballistic-missile-and-drone-attack-on-ukraine/33909093.html
+        captured_at: 2026-12-06T21:52:37Z
 assessment:
   status: unverified
   credibility: 6

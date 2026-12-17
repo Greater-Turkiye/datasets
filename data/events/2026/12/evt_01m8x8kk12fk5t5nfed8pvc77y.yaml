@@ -18,6 +18,10 @@ sources:
     title: "Zelensky: Russian ships carrying weapons are legitimate targets, but Ukraine respects Libya’s sovereignty"
     published_at: 2026-11-30T21:20Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261213065013/https://www.ukrinform.net/rubric-ato/4190227-zelensky-russian-ships-carrying-weapons-are-legitimate-targets-but-ukraine-respects-libyas-sovereignty.html
+        captured_at: 2026-12-13T06:50:13Z
 assessment:
   status: unverified
   credibility: 6

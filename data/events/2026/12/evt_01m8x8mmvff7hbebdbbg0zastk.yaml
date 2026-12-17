@@ -24,6 +24,10 @@ sources:
     title: Nine injured in Russian attacks on Kyiv
     published_at: 2026-12-01T09:52Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205190237/https://www.ukrinform.net/rubric-ato/4190388-nine-injured-in-russian-attacks-on-kyiv.html
+        captured_at: 2026-12-05T19:02:37Z
 assessment:
   status: unverified
   credibility: 6

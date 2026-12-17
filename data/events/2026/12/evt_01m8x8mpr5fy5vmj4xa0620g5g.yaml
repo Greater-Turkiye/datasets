@@ -24,6 +24,10 @@ sources:
     title: Russian attack damages educational facility and apartment building in Kyiv’s Obolon district, injures one
     published_at: 2026-12-01T10:06Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261213033139/https://www.ukrinform.net/rubric-ato/4190397-russian-attack-damages-educational-facility-and-apartment-building-in-kyivs-obolon-district-injures-one.html
+        captured_at: 2026-12-13T03:31:39Z
 assessment:
   status: unverified
   credibility: 6

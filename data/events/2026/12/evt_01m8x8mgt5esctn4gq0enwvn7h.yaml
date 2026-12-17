@@ -24,10 +24,18 @@ sources:
     title: Injury toll in Russian guided bomb attack on Izium rises to 15
     published_at: 2026-12-01T07:33Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261202124451/https://www.ukrinform.net/rubric-ato/4190296-injury-toll-in-russian-guided-bomb-attack-on-izium-rises-to-15.html
+        captured_at: 2026-12-02T12:44:51Z
   - url: https://www.ukrinform.net/rubric-ato/4190499-injury-toll-in-russian-attack-on-kyiv-rises-to-58-five-killed.html
     title: Injury toll in Russian attack on Kyiv rises to 58, five killed
     published_at: 2026-12-01T14:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208033321/https://www.ukrinform.net/rubric-ato/4190499-injury-toll-in-russian-attack-on-kyiv-rises-to-58-five-killed.html
+        captured_at: 2026-12-08T03:33:21Z
 assessment:
   status: unverified
   credibility: 6

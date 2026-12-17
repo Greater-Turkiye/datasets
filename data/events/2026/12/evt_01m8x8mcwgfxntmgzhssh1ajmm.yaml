@@ -18,6 +18,10 @@ sources:
     title: Major General Viktor Nazarov (Ret.), Adviser to the Commander-in-Chief of the Armed Forces of Ukraine (2021–2024)
     published_at: 2026-12-01T07:10Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261203075628/https://www.ukrinform.net/rubric-ato/4190232-major-general-viktor-nazarov-ret-adviser-to-the-commanderinchief-of-the-armed-forces-of-ukraine-20212024.html
+        captured_at: 2026-12-03T07:56:28Z
 assessment:
   status: unverified
   credibility: 6

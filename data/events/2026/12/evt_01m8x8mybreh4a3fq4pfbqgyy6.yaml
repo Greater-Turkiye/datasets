@@ -24,6 +24,10 @@ sources:
     title: Russian guided bombs strike Izium, injuring three people
     published_at: 2026-12-01T11:05Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206170747/https://www.ukrinform.net/rubric-ato/4190406-russian-guided-bombs-strike-izium-injuring-three-people.html
+        captured_at: 2026-12-06T17:07:47Z
 assessment:
   status: unverified
   credibility: 6

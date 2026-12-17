@@ -18,6 +18,10 @@ sources:
     title: Preventing Femicide in Romania Shouldn’t Depend on Where Women Live
     published_at: 2026-12-01T06:56Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261214150019/https://balkaninsight.com/2026/12/01/preventing-femicide-in-romania-shouldnt-depend-on-where-women-live/bi/
+        captured_at: 2026-12-14T15:00:19Z
 assessment:
   status: unverified
   credibility: 6

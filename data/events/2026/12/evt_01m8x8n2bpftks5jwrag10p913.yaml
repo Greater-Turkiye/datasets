@@ -24,6 +24,10 @@ sources:
     title: Ukrainian forces strike Russian factory producing Iskander warheads and MiG-31 fighter jet
     published_at: 2026-12-01T11:36Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261203061545/https://www.ukrinform.net/rubric-ato/4190432-ukrainian-forces-strike-russian-factory-producing-iskander-warheads-and-mig31-fighter-jet.html
+        captured_at: 2026-12-03T06:15:45Z
 assessment:
   status: unverified
   credibility: 6

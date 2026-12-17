@@ -18,6 +18,10 @@ sources:
     title: Security Council Extends Al-Shabaab Sanctions Measures concerning Somalia, Renews Panel of Experts’ Mandate, Adopting Resolution 2839 (2026)
     published_at: 2026-12-01T00:23Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261217122550/https://press.un.org/en/2026/sc16521.doc.htm
+        captured_at: 2026-12-17T12:25:50Z
 assessment:
   status: unverified
   credibility: 6

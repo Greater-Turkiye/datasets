@@ -18,6 +18,10 @@ sources:
     title: "'A New Level Of Survival': Crimea Struggles After Road Bridge To Russia Severed"
     published_at: 2026-11-30T20:03Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261211181737/https://www.rferl.org/a/crimea-life-after-bridge-strikes-power-fuel-shortages/33908589.html
+        captured_at: 2026-12-11T18:17:37Z
 assessment:
   status: unverified
   credibility: 6
