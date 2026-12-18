@@ -18,6 +18,10 @@ sources:
     title: Armenia deputy FM briefs Iran colleagues on latest developments in unblocking regional communication channels
     published_at: 2026-12-01T10:15Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218172332/https://news.am/en/news/1078342
+        captured_at: 2026-12-18T17:23:32Z
 assessment:
   status: unverified
   credibility: 6

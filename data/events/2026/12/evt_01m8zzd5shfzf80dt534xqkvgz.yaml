@@ -24,6 +24,10 @@ sources:
     title: "Kremlin spox: Russia president, Armenia PM to hold talks on bilateral relations"
     published_at: 2026-12-02T09:28Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218172522/https://news.am/en/news/1078580
+        captured_at: 2026-12-18T17:25:22Z
 assessment:
   status: unverified
   credibility: 6

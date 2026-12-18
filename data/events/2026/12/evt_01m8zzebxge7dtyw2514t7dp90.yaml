@@ -24,6 +24,10 @@ sources:
     title: "Russia deputy defense minister: Keeping of Russian military base in Gyumri largely depends on Armenia's wish"
     published_at: 2026-12-02T17:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206011754/https://news.am/en/news/1078708
+        captured_at: 2026-12-06T01:17:54Z
 assessment:
   status: unverified
   credibility: 6

@@ -18,6 +18,10 @@ sources:
     title: Erdogan reacts to Trump's remarks on selling F-35 fighter jets to Turkey
     published_at: 2026-12-02T14:37Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206011855/https://news.am/en/news/1078646
+        captured_at: 2026-12-06T01:18:55Z
 assessment:
   status: unverified
   credibility: 6

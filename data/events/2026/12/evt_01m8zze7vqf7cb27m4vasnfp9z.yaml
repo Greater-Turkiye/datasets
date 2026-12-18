@@ -24,6 +24,10 @@ sources:
     title: "Pashinyan to Putin: Relations with Russia remain a strategic direction for Armenia"
     published_at: 2026-12-02T16:32Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218173016/https://news.am/en/news/1078690
+        captured_at: 2026-12-18T17:30:16Z
 assessment:
   status: unverified
   credibility: 6

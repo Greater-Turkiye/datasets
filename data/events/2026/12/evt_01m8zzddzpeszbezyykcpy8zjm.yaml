@@ -18,6 +18,10 @@ sources:
     title: "FM: Germany to earmark additional €33M to Ukraine, send fighters to Estonia"
     published_at: 2026-12-02T11:23Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218172724/https://news.am/en/news/1078598
+        captured_at: 2026-12-18T17:27:24Z
 assessment:
   status: unverified
   credibility: 6

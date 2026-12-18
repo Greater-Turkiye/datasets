@@ -18,6 +18,10 @@ sources:
     title: Armenia's new ambassador to Russia presents copies of credentials
     published_at: 2026-12-01T18:17Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218172408/https://news.am/en/news/1078461
+        captured_at: 2026-12-18T17:24:08Z
 assessment:
   status: unverified
   credibility: 6

@@ -18,6 +18,10 @@ sources:
     title: "The latest escalation is compounding an already dire humanitarian crisis in Yemen: UK statement at the UN Security Council"
     published_at: 2026-12-02T15:51Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208185713/https://www.gov.uk/government/speeches/the-latest-escalation-is-compounding-an-already-dire-humanitarian-crisis-in-yemen-uk-statement-at-the-un-security-council
+        captured_at: 2026-12-08T18:57:13Z
 assessment:
   status: unverified
   credibility: 6

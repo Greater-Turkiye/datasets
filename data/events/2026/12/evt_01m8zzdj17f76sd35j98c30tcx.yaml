@@ -18,6 +18,10 @@ sources:
     title: Meeting between Mikhail Mishustin and Prime Minister of the Islamic Republic of Pakistan Shehbaz Sharif
     published_at: 2026-12-02T11:45Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205191045/http://government.ru/en/news/60620/
+        captured_at: 2026-12-05T19:10:45Z
 assessment:
   status: unverified
   credibility: 6

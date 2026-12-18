@@ -18,6 +18,10 @@ sources:
     title: Российско-армянские переговоры
     published_at: 2026-12-02T15:00Z
     lang: ru
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261217135236/http://kremlin.ru/events/president/news/81431
+        captured_at: 2026-12-17T13:52:36Z
 assessment:
   status: unverified
   credibility: 6

@@ -18,6 +18,10 @@ sources:
     title: Dry cargo ship with Azerbaijani crew runs aground off Istanbul coast
     published_at: 2026-12-02T11:05Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218172628/https://news.am/en/news/1078616
+        captured_at: 2026-12-18T17:26:28Z
 assessment:
   status: unverified
   credibility: 6

@@ -18,6 +18,10 @@ sources:
     title: A Threat Looms For Russia's Arctic Gas Exports. Attacks In The Mediterranean May Make It Worse.
     published_at: 2026-12-02T15:56Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207213615/https://www.rferl.org/a/russia-arctic-gas-exports-sanctions-ukraine-mediterranean/33911967.html
+        captured_at: 2026-12-07T21:36:15Z
 assessment:
   status: unverified
   credibility: 6

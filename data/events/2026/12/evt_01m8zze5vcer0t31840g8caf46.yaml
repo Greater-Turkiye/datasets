@@ -24,6 +24,10 @@ sources:
     title: At NATO, No Consensus Over Response To Russia's Threats As Allies Face Risk Of Ukraine War Spillover
     published_at: 2026-12-02T16:24Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261213000556/https://www.rferl.org/a/nato-rubio-ukraine-russia-war/33912063.html
+        captured_at: 2026-12-13T00:05:56Z
 assessment:
   status: unverified
   credibility: 6
