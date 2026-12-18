@@ -24,6 +24,10 @@ sources:
     title: Russian drone strike hits central Sumy, injuring one person
     published_at: 2026-12-01T21:48Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205093728/https://www.ukrinform.net/rubric-ato/4190673-russian-drone-strike-hits-central-sumy-injuring-one-person.html
+        captured_at: 2026-12-05T09:37:28Z
 assessment:
   status: unverified
   credibility: 6

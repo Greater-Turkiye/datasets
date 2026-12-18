@@ -18,6 +18,10 @@ sources:
     title: Zelensky orders escalation of strikes against Russia
     published_at: 2026-12-01T19:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261210021844/https://www.ukrinform.net/rubric-ato/4190647-zelensky-orders-escalation-of-strikes-against-russia.html
+        captured_at: 2026-12-10T02:18:44Z
 assessment:
   status: unverified
   credibility: 6

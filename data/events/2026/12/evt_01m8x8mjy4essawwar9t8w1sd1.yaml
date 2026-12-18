@@ -18,6 +18,10 @@ sources:
     title: "Armenia takes Iran's vital interests into account: Visiting Deputy FM Kostanyan meets with FM Araghchi (VIDEO)"
     published_at: 2026-12-01T09:35Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218035904/https://news.am/en/news/1078332
+        captured_at: 2026-12-18T03:59:04Z
 assessment:
   status: unverified
   credibility: 6

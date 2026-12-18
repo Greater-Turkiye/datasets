@@ -24,6 +24,10 @@ sources:
     title: Russia expelling Denmark military attaché in response to Copenhagen’s decision
     published_at: 2026-12-01T14:01Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261217220355/https://news.am/en/news/1078386
+        captured_at: 2026-12-17T22:03:55Z
 assessment:
   status: unverified
   credibility: 6

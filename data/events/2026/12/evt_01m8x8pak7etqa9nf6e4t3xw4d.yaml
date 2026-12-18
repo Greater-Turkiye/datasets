@@ -18,6 +18,10 @@ sources:
     title: Security Council Press Statement on Death of OHCHR Staff Member in Houthi Detention
     published_at: 2026-12-01T16:39Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261201182349/https://press.un.org/en/2026/sc16522.doc.htm
+        captured_at: 2026-12-01T18:23:49Z
 assessment:
   status: unverified
   credibility: 6

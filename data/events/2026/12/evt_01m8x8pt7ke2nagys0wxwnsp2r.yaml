@@ -18,6 +18,10 @@ sources:
     title: Ukraine approves Triton, its first amphibious ground robotic system, for military use
     published_at: 2026-12-02T00:31Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205114544/https://www.ukrinform.net/rubric-ato/4190573-ukraine-approves-triton-its-first-amphibious-ground-robotic-system-for-military-use.html
+        captured_at: 2026-12-05T11:45:44Z
 assessment:
   status: unverified
   credibility: 6

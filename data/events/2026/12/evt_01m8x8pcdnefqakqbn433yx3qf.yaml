@@ -24,6 +24,10 @@ sources:
     title: Kyiv attack toll rises to 62 injured, five killed
     published_at: 2026-12-01T16:49Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261203214620/https://www.ukrinform.net/rubric-ato/4190591-kyiv-attack-toll-rises-to-62-injured-five-killed.html
+        captured_at: 2026-12-03T21:46:20Z
 assessment:
   status: unverified
   credibility: 6

@@ -18,6 +18,10 @@ sources:
     title: Chinese media reports of Ukraine’s 2027 Crimea offensive plans manipulation – Bratchuk
     published_at: 2026-12-01T16:05Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205023433/https://www.ukrinform.net/rubric-ato/4190563-chinese-media-reports-of-ukraines-2027-crimea-offensive-plans-manipulation-bratchuk.html
+        captured_at: 2026-12-05T02:34:33Z
 assessment:
   status: unverified
   credibility: 6

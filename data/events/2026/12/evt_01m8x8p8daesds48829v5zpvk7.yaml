@@ -24,6 +24,10 @@ sources:
     title: "Statement: FCDO summons Russian Chargé d’Affaires"
     published_at: 2026-12-01T16:08Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206153325/https://www.gov.uk/government/news/statement-fcdo-summons-russian-charge-daffaires
+        captured_at: 2026-12-06T15:33:25Z
 assessment:
   status: unverified
   credibility: 6
