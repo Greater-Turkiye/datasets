@@ -18,6 +18,10 @@ sources:
     title: Russian army loses 1,965 troops and one aircraft in past 24 hours, Ukraine says
     published_at: 2026-12-02T06:28Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209224331/https://www.ukrinform.net/rubric-ato/4190702-russian-army-loses-1965-troops-and-one-aircraft-in-past-24-hours-ukraine-says.html
+        captured_at: 2026-12-09T22:43:31Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: Donetsk and Luhansk military enlistment offices served as reserves for Crimea’s defense in 2014 – former Ukrainian Navy chief
     published_at: 2026-12-02T03:31Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206112759/https://www.ukrinform.net/rubric-ato/4190604-donetsk-and-luhansk-military-enlistment-offices-served-as-reserves-for-crimeas-defense-in-2014-former-ukrainian-navy-chief.html
+        captured_at: 2026-12-06T11:27:59Z
 assessment:
   status: unverified
   credibility: 6

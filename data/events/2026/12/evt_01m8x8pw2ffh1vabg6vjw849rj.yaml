@@ -18,6 +18,10 @@ sources:
     title: Türkiye warns Russia-Ukraine war’s spillover beyond Black Sea could threaten maritime security
     published_at: 2026-12-02T02:22Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261204142004/https://www.ukrinform.net/rubric-ato/4190597-turkiye-warns-russiaukraine-wars-spillover-beyond-black-sea-could-threaten-maritime-security.html
+        captured_at: 2026-12-04T14:20:04Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: Russian forces strike enterprise in Chernihiv region
     published_at: 2026-12-02T08:35Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205095455/https://www.ukrinform.net/rubric-ato/4190752-russian-forces-strike-enterprise-in-chernihiv-region.html
+        captured_at: 2026-12-05T09:54:55Z
 assessment:
   status: unverified
   credibility: 6
