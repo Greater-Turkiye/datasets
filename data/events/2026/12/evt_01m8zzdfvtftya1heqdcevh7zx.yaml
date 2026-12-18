@@ -24,6 +24,10 @@ sources:
     title: Armenia’s Pashinyan arrives in Russia on working visit (PHOTOS, VIDEO)
     published_at: 2026-12-02T11:27Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206011913/https://news.am/en/news/1078624
+        captured_at: 2026-12-06T01:19:13Z
 assessment:
   status: unverified
   credibility: 6

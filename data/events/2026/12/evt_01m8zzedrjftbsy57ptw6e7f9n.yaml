@@ -24,6 +24,10 @@ sources:
     title: Russia attacks Kyiv with 29 jet-powered drones on December 2 – Air Force
     published_at: 2026-12-02T17:59Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261203230856/https://www.ukrinform.net/rubric-ato/4191051-russia-attacks-kyiv-with-29-jetpowered-drones-on-december-2-air-force.html
+        captured_at: 2026-12-03T23:08:56Z
 assessment:
   status: unverified
   credibility: 6

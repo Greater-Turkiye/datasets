@@ -24,6 +24,10 @@ sources:
     title: Russian attack on Kyiv kills National Opera artist Oleksandr Melnyk, injures several staff members
     published_at: 2026-12-02T19:48Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206125653/https://www.ukrinform.net/rubric-ato/4191101-russian-attack-on-kyiv-kills-national-opera-artist-oleksandr-melnyk-injures-several-staff-members.html
+        captured_at: 2026-12-06T12:56:53Z
 assessment:
   status: unverified
   credibility: 6

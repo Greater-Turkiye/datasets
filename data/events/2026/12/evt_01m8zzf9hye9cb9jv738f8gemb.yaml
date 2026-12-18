@@ -24,6 +24,10 @@ sources:
     title: Russian drone strike on Kharkiv injures four, sets house ablaze
     published_at: 2026-12-02T21:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207064919/https://www.ukrinform.net/rubric-ato/4191122-russian-drone-strike-on-kharkiv-injures-four-sets-house-ablaze.html
+        captured_at: 2026-12-07T06:49:19Z
 assessment:
   status: unverified
   credibility: 6

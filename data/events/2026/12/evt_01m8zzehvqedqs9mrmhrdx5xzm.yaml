@@ -18,6 +18,10 @@ sources:
     title: Risks of Armenia's possible withdrawal from Eurasian Economic Union have been calculated in advance, Russia deputy PM says
     published_at: 2026-12-02T18:26Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206052400/https://news.am/en/news/1078713
+        captured_at: 2026-12-06T05:24:00Z
 assessment:
   status: unverified
   credibility: 6

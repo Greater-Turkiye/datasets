@@ -24,6 +24,10 @@ sources:
     title: Zaporizhzhia airstrike kills four, injures 14
     published_at: 2026-12-02T21:45Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205123121/https://www.ukrinform.net/rubric-ato/4191120-zaporizhzhia-airstrike-kills-four-injures-14.html
+        captured_at: 2026-12-05T12:31:21Z
 assessment:
   status: unverified
   credibility: 6

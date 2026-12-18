@@ -18,6 +18,10 @@ sources:
     title: Russian Strikes Kill At Least 24 In Ukraine As Winter Sets In
     published_at: 2026-12-02T18:26Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261210221310/https://www.rferl.org/a/ukraine-russia-strikes-war-kyiv/33912138.html
+        captured_at: 2026-12-10T22:13:10Z
 assessment:
   status: unverified
   credibility: 6

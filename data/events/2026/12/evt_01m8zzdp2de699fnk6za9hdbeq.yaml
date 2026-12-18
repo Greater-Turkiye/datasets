@@ -18,6 +18,10 @@ sources:
     title: "Erdogan: Turkey will continue efforts to resolve situation around Iran, for regional peace"
     published_at: 2026-12-02T12:37Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206053439/https://news.am/en/news/1078621
+        captured_at: 2026-12-06T05:34:39Z
 assessment:
   status: unverified
   credibility: 6

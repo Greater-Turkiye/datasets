@@ -18,6 +18,10 @@ sources:
     title: Russian attacks kill 24 people across Ukraine, more than 90 injured
     published_at: 2026-12-02T19:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207152630/https://www.ukrinform.net/rubric-ato/4191070-russian-attacks-kill-24-people-across-ukraine-more-than-90-injured.html
+        captured_at: 2026-12-07T15:26:30Z
 assessment:
   status: unverified
   credibility: 6

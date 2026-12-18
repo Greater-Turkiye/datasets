@@ -24,6 +24,10 @@ sources:
     title: Russian strike on Zaporizhzhia kills two, injures five; people feared trapped under rubble
     published_at: 2026-12-02T20:40Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205123122/https://www.ukrinform.net/rubric-ato/4191111-russian-strike-on-zaporizhzhia-kills-two-injures-five-people-feared-trapped-under-rubble.html
+        captured_at: 2026-12-05T12:31:22Z
 assessment:
   status: unverified
   credibility: 6
