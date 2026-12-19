@@ -24,6 +24,10 @@ sources:
     title: Russian strikes on Kyiv region kill one, injure ten, including children
     published_at: 2026-12-03T12:37Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209192641/https://www.ukrinform.net/rubric-ato/4191316-russian-strikes-on-kyiv-region-kill-one-injure-ten-including-children.html
+        captured_at: 2026-12-09T19:26:41Z
 assessment:
   status: unverified
   credibility: 6

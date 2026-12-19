@@ -18,6 +18,10 @@ sources:
     title: Aviation expert outlines Ukraine’s efforts to strengthen air defences
     published_at: 2026-12-03T14:31Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208045041/https://www.ukrinform.net/rubric-ato/4191379-aviation-expert-outlines-ukraines-efforts-to-strengthen-air-defences.html
+        captured_at: 2026-12-08T04:50:41Z
 assessment:
   status: unverified
   credibility: 6

@@ -18,6 +18,10 @@ sources:
     title: Drones unlikely to fully replace manned aircraft in near future, expert says
     published_at: 2026-12-03T15:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206105144/https://www.ukrinform.net/rubric-ato/4191403-drones-unlikely-to-fully-replace-manned-aircraft-in-near-future-expert-says.html
+        captured_at: 2026-12-06T10:51:44Z
 assessment:
   status: unverified
   credibility: 6

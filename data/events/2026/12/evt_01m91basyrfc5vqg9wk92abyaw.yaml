@@ -24,6 +24,10 @@ sources:
     title: Albanian Police Under Scrutiny For Deploying Tear Gas by Drone
     published_at: 2026-12-03T14:27Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261219114009/https://balkaninsight.com/2026/12/03/albanian-police-under-scrutiny-for-deploying-tear-gas-by-drone/bi/
+        captured_at: 2026-12-19T11:40:09Z
 assessment:
   status: unverified
   credibility: 6

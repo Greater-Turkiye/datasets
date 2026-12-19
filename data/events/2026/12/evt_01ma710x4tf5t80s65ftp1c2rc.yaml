@@ -1,0 +1,27 @@
+id: evt_01ma710x4tf5t80s65ftp1c2rc
+schema: event/1
+event_type: policy.defense
+title:
+  tr: NGU, izinsiz olarak birliği terk eden her iki askerden birini birliğine geri döndürür.
+  en: NGU returns one in two service members who go AWOL to their units
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-19T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-19T03:40Z
+regions: [black-sea]
+sources:
+  - url: https://www.ukrinform.net/rubric-ato/4196701-ngu-returns-one-in-two-service-members-who-go-awol-to-their-units.html
+    title: NGU returns one in two service members who go AWOL to their units
+    published_at: 2026-12-19T03:40Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-ukr-ukrinform-war-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-ukr-ukrinform-war-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

@@ -24,6 +24,10 @@ sources:
     title: Russian forces damage unfinished 25-story building in Kyiv's Shevchenkivskyi district
     published_at: 2026-12-03T11:37Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207211244/https://www.ukrinform.net/rubric-ato/4191299-russian-forces-damage-unfinished-25story-building-in-kyivs-shevchenkivskyi-district.html
+        captured_at: 2026-12-07T21:12:44Z
 assessment:
   status: unverified
   credibility: 6

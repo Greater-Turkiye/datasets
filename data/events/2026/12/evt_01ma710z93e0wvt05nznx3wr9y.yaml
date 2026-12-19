@@ -1,0 +1,27 @@
+id: evt_01ma710z93e0wvt05nznx3wr9y
+schema: event/1
+event_type: policy.defense
+title:
+  tr: Ulusal Muhafızlar yabancı uyruklular için asker alma merkezi kuruyor
+  en: National Guard establishes recruitment center for foreign nationals
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-19T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-19T04:27Z
+regions: [black-sea]
+sources:
+  - url: https://www.ukrinform.net/rubric-ato/4196730-national-guard-establishes-recruitment-center-for-foreign-nationals.html
+    title: National Guard establishes recruitment center for foreign nationals
+    published_at: 2026-12-19T04:27Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-ukr-ukrinform-war-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-ukr-ukrinform-war-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

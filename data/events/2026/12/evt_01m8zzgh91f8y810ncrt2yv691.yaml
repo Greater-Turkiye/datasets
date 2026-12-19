@@ -24,6 +24,10 @@ sources:
     title: Ukrainian drones hit oil refinery in Russia's Nizhnekamsk
     published_at: 2026-12-03T11:59Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208081931/https://www.ukrinform.net/rubric-ato/4191307-ukrainian-drones-hit-oil-refinery-in-russias-nizhnekamsk.html
+        captured_at: 2026-12-08T08:19:31Z
 assessment:
   status: unverified
   credibility: 6

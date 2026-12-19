@@ -24,6 +24,10 @@ sources:
     title: "FM: Azerbaijan welcomes start of TRIPP project work in Armenia"
     published_at: 2026-12-03T14:32Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206052012/https://news.am/en/news/1078918
+        captured_at: 2026-12-06T05:20:12Z
 assessment:
   status: unverified
   credibility: 6
