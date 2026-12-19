@@ -24,6 +24,10 @@ sources:
     title: Russian forces strike Sumy with drone in morning attack, buildings, cars damaged
     published_at: 2026-12-03T09:32Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205114007/https://www.ukrinform.net/rubric-ato/4191231-russian-forces-strike-sumy-with-drone-in-morning-attack-buildings-cars-damaged.html
+        captured_at: 2026-12-05T11:40:07Z
 assessment:
   status: unverified
   credibility: 6

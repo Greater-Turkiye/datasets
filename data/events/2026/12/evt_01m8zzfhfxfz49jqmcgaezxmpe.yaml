@@ -18,6 +18,10 @@ sources:
     title: "Armenia PM: We must be able to ensure our country’s security ourselves"
     published_at: 2026-12-03T07:30Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261219035501/https://news.am/en/news/1078791
+        captured_at: 2026-12-19T03:55:01Z
 assessment:
   status: unverified
   credibility: 6

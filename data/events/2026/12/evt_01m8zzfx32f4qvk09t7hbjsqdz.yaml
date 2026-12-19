@@ -24,6 +24,10 @@ sources:
     title: Novoshakhtinsk oil refinery's tank farm almost completely destroyed by Ukrainian strikes – media
     published_at: 2026-12-03T09:19Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261204110238/https://www.ukrinform.net/rubric-ato/4191222-novoshakhtinsk-oil-refinerys-tank-farm-almost-completely-destroyed-by-ukrainian-strikes-media.html
+        captured_at: 2026-12-04T11:02:38Z
 assessment:
   status: unverified
   credibility: 6

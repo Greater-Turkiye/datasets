@@ -1,0 +1,27 @@
+id: evt_01ma66tsv2ef8sp2xtskcxa4s0
+schema: event/1
+event_type: procurement.delivery
+title:
+  tr: Ukrayna'ya yeni bir Şahid önleme sistemi partisi geldi, balistik füze savunma sistemlerinin teslimatı hâlâ gecikiyor - Zelenski
+  en: New batch of Shahed interceptors arrives in Ukraine, delivery of anti-ballistic missiles still delayed – Zelensky
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-18T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-18T15:23Z
+regions: [black-sea]
+sources:
+  - url: https://www.ukrinform.net/rubric-ato/4196769-new-batch-of-shahed-interceptors-arrives-in-ukraine-delivery-of-antiballistic-missiles-still-delayed-zelensky.html
+    title: New batch of Shahed interceptors arrives in Ukraine, delivery of anti-ballistic missiles still delayed – Zelensky
+    published_at: 2026-12-18T15:23Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-ukr-ukrinform-war-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-ukr-ukrinform-war-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

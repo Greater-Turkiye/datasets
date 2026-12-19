@@ -24,6 +24,10 @@ sources:
     title: Russian night-time attack injures nine in Kharkiv’s Industrial District
     published_at: 2026-12-03T07:33Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205103909/https://www.ukrinform.net/rubric-ato/4191172-russian-nighttime-attack-injures-nine-in-kharkivs-industrial-district.html
+        captured_at: 2026-12-05T10:39:09Z
 assessment:
   status: unverified
   credibility: 6

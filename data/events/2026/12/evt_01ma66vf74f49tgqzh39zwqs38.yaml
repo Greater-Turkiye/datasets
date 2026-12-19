@@ -1,0 +1,27 @@
+id: evt_01ma66vf74f49tgqzh39zwqs38
+schema: event/1
+event_type: diplomatic.statement
+title:
+  tr: Güvenlik Konseyi, 2844 (2026) sayılı kararı kabul ederek Birleşmiş Milletler Lübnan Geçici Gücü'ne (UNIFIL) asker sayısını azaltma ve geri çekilme sürecinde daha fazla görev üstlenme yetkisi vermiştir.
+  en: Adopting Resolution 2844 (2026), Security Council Authorizes United Nations Interim Force in Lebanon to Carry Out More Tasks during Its Drawdown, Withdrawal
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-18T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-18T21:29Z
+regions: [levant]
+sources:
+  - url: https://press.un.org/en/2026/sc16549.doc.htm
+    title: Adopting Resolution 2844 (2026), Security Council Authorizes United Nations Interim Force in Lebanon to Carry Out More Tasks during Its Drawdown, Withdrawal
+    published_at: 2026-12-18T21:29Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: un-press-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: un-press-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

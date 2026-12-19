@@ -18,6 +18,10 @@ sources:
     title: Russian army loses 2,367 troops in past 24 hours, Ukraine says
     published_at: 2026-12-03T07:03Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206040611/https://www.ukrinform.net/rubric-ato/4191170-russian-army-loses-2367-troops-in-past-24-hours-ukraine-says.html
+        captured_at: 2026-12-06T04:06:11Z
 assessment:
   status: unverified
   credibility: 6

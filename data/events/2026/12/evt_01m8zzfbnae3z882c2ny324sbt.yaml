@@ -18,6 +18,10 @@ sources:
     title: Polish fighter jets intercept Russian Il-20 reconnaissance aircraft over Baltic Sea
     published_at: 2026-12-02T23:33Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206233416/https://www.ukrinform.net/rubric-ato/4190766-polish-fighter-jets-intercept-russian-il20-reconnaissance-aircraft-over-baltic-sea.html
+        captured_at: 2026-12-06T23:34:16Z
 assessment:
   status: unverified
   credibility: 6

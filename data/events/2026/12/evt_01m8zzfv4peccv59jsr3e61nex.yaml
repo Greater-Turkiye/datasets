@@ -24,6 +24,10 @@ sources:
     title: Russian attack damages Kyiv shopping centre, killing four and injuring others
     published_at: 2026-12-03T08:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205204615/https://www.ukrinform.net/rubric-ato/4191178-russian-attack-damages-kyiv-shopping-centre-killing-four-and-injuring-others.html
+        captured_at: 2026-12-05T20:46:15Z
 assessment:
   status: unverified
   credibility: 6

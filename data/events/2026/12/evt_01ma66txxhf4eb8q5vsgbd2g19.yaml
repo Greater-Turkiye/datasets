@@ -1,0 +1,27 @@
+id: evt_01ma66txxhf4eb8q5vsgbd2g19
+schema: event/1
+event_type: diplomatic.talks
+title:
+  tr: Aileler, protestolara yönelik baskı sonucu yaşanan resmi ölüm sayısına itiraz ediyor
+  en: Families Challenge Iran's Official Death Toll From Protest Crackdown
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-18T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-18T16:15Z
+regions: [iran]
+sources:
+  - url: https://www.rferl.org/a/families-challenge-iran-s-official-death-toll-from-protest-crackdown/33923598.html
+    title: Families Challenge Iran's Official Death Toll From Protest Crackdown
+    published_at: 2026-12-18T16:15Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-rferl-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-rferl-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

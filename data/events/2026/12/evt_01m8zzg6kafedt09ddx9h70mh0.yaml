@@ -24,6 +24,10 @@ sources:
     title: Russian drone strikes apartment block in Chabany, two injured
     published_at: 2026-12-03T10:39Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208213604/https://www.ukrinform.net/rubric-ato/4191265-russian-drone-strikes-apartment-block-in-chabany-two-injured.html
+        captured_at: 2026-12-08T21:36:04Z
 assessment:
   status: unverified
   credibility: 6
