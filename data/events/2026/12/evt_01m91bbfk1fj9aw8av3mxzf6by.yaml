@@ -24,6 +24,10 @@ sources:
     title: Deadly Russian Strikes On Kyiv Continue For Third Straight Day
     published_at: 2026-12-03T17:55Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207073507/https://www.rferl.org/a/deadly-russian-strikes-on-kyiv-continue-for-third-straight-day/33912823.html
+        captured_at: 2026-12-07T07:35:07Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: UN mission describes latest Russian attacks on Kyiv as among most intense since 2022
     published_at: 2026-12-03T20:23Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206113348/https://www.ukrinform.net/rubric-ato/4191526-un-mission-describes-latest-russian-attacks-on-kyiv-as-among-most-intense-since-2022.html
+        captured_at: 2026-12-06T11:33:48Z
 assessment:
   status: unverified
   credibility: 6

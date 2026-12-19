@@ -24,6 +24,10 @@ sources:
     title: Russian attacks on Kyiv kill 19, injure about 160 over past three days
     published_at: 2026-12-03T18:38Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261213190346/https://www.ukrinform.net/rubric-ato/4191487-russian-attacks-on-kyiv-kill-19-injure-about-160-over-past-three-days.html
+        captured_at: 2026-12-13T19:03:46Z
 assessment:
   status: unverified
   credibility: 6

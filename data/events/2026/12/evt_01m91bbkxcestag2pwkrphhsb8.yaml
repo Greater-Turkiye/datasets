@@ -24,6 +24,10 @@ sources:
     title: Over A Quarter Of Russia's Sabotage Recruits In Ukraine Are Minors, Kyiv Says. Here's How It Happens.
     published_at: 2026-12-03T18:19Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208121312/https://www.rferl.org/a/ukraine-sabotage-russia-intelligence-teenagers-/33912745.html
+        captured_at: 2026-12-08T12:13:12Z
 assessment:
   status: unverified
   credibility: 6

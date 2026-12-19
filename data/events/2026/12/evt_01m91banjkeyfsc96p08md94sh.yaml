@@ -18,6 +18,10 @@ sources:
     title: "Rapporteur: Armenia, Azerbaijan could help break deadlock over selection of next OSCE chairmanship"
     published_at: 2026-12-03T13:17Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206052052/https://news.am/en/news/1078903
+        captured_at: 2026-12-06T05:20:52Z
 assessment:
   status: unverified
   credibility: 6

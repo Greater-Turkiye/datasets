@@ -24,6 +24,10 @@ sources:
     title: Russia Pounds Kyiv For Third Straight Day, Killing At Least 5 In Shopping Mall Strike
     published_at: 2026-12-03T20:56Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209084424/https://www.rferl.org/a/ukraine-russia-war-deadly-attack-kyiv/33912852.html
+        captured_at: 2026-12-09T08:44:24Z
 assessment:
   status: unverified
   credibility: 6

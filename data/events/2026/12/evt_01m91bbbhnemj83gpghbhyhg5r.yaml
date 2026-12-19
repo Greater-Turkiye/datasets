@@ -18,6 +18,10 @@ sources:
     title: Secretary-General Deeply Concerned by Kosovo Government’s Decision to Declare Two UN Peacekeepers ‘Persona Non Gratae’
     published_at: 2026-12-03T17:17Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207232358/https://press.un.org/en/2026/sgsm23400.doc.htm
+        captured_at: 2026-12-07T23:23:58Z
 assessment:
   status: unverified
   credibility: 6

@@ -18,6 +18,10 @@ sources:
     title: Gripen fighters armed with long-range missiles could shift balance of power in the air – aviation expert
     published_at: 2026-12-03T18:19Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206105142/https://www.ukrinform.net/rubric-ato/4191482-gripen-fighters-armed-with-longrange-missiles-could-shift-balance-of-power-in-the-air-aviation-expert.html
+        captured_at: 2026-12-06T10:51:42Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: Injury toll from Russian drone attack on Kyiv rises to 36, five dead
     published_at: 2026-12-03T17:20Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206002842/https://www.ukrinform.net/rubric-ato/4191455-injury-toll-from-russian-drone-attack-on-kyiv-rises-to-36-five-dead.html
+        captured_at: 2026-12-06T00:28:42Z
 assessment:
   status: unverified
   credibility: 6

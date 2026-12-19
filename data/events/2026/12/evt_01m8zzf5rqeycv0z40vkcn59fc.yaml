@@ -18,6 +18,10 @@ sources:
     title: Yemen Peace Efforts Cannot Wait as Fighting Intensifies, Special Envoy Tells Security Council, while Aid Official Warns of Deepening Humanitarian Crisis
     published_at: 2026-12-02T21:44Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261219113248/https://press.un.org/en/2026/sc16523.doc.htm
+        captured_at: 2026-12-19T11:32:48Z
 assessment:
   status: unverified
   credibility: 6

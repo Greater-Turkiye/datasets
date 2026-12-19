@@ -18,6 +18,10 @@ sources:
     title: "Zelensky: Ukraine needs more F-16s to shoot down jet-powered Shahed drones"
     published_at: 2026-12-03T19:21Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208171312/https://www.ukrinform.net/rubric-ato/4191508-zelensky-ukraine-needs-more-f16s-to-shoot-down-jetpowered-shahed-drones.html
+        captured_at: 2026-12-08T17:13:12Z
 assessment:
   status: unverified
   credibility: 6
