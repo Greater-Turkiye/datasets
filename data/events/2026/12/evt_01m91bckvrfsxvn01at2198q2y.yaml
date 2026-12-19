@@ -18,6 +18,10 @@ sources:
     title: Russian forces attack Kropyvnytskyi, damage civilian facilities, businesses
     published_at: 2026-12-04T07:37Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209190231/https://www.ukrinform.net/rubric-ato/4191592-russian-forces-attack-kropyvnytskyi-damage-civilian-facilities-businesses.html
+        captured_at: 2026-12-09T19:02:31Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: "Supreme Leader's adviser: Iran considers use of neighboring countries' territories for threats, military action against Tehran a red line"
     published_at: 2026-12-02T13:23Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261219163217/https://news.am/en/news/1078637
+        captured_at: 2026-12-19T16:32:17Z
 assessment:
   status: unverified
   credibility: 6

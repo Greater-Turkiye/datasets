@@ -24,6 +24,10 @@ sources:
     title: Russian port used to supply occupied Crimea attacked in Krasnodar region – media
     published_at: 2026-12-04T08:26Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207200945/https://www.ukrinform.net/rubric-ato/4191605-russian-port-used-to-supply-occupied-crimea-attacked-in-krasnodar-region-media.html
+        captured_at: 2026-12-07T20:09:45Z
 assessment:
   status: unverified
   credibility: 6

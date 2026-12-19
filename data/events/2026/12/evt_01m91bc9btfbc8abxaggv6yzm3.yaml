@@ -18,6 +18,10 @@ sources:
     title: Germany to supply Ukraine with batch of IRIS-T missiles
     published_at: 2026-12-04T05:23Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205061653/https://www.ukrinform.net/rubric-ato/4191565-germany-to-supply-ukraine-with-batch-of-irist-missiles.html
+        captured_at: 2026-12-05T06:16:53Z
 assessment:
   status: unverified
   credibility: 6

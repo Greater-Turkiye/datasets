@@ -18,6 +18,10 @@ sources:
     title: "War update: 119 clashes over past day, Pokrovsk, Kostiantynivka sectors hottest"
     published_at: 2026-12-04T08:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206075220/https://www.ukrinform.net/rubric-ato/4191597-war-update-119-clashes-over-past-day-pokrovsk-kostiantynivka-sectors-hottest.html
+        captured_at: 2026-12-06T07:52:20Z
 assessment:
   status: unverified
   credibility: 6

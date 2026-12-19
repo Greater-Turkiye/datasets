@@ -24,6 +24,10 @@ sources:
     title: Drones attack plant run by one of Russia's largest explosives manufacturers
     published_at: 2026-12-04T06:08Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207230509/https://www.ukrinform.net/rubric-ato/4191568-drones-attack-plant-run-by-one-of-russias-largest-explosives-manufacturers.html
+        captured_at: 2026-12-07T23:05:09Z
 assessment:
   status: unverified
   credibility: 6

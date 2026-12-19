@@ -18,6 +18,10 @@ sources:
     title: Air defenses intercept 44 of 71 Russian drones launched against Ukraine overnight
     published_at: 2026-12-04T07:15Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205093314/https://www.ukrinform.net/rubric-ato/4191581-air-defenses-intercept-44-of-71-russian-drones-launched-against-ukraine-overnight.html
+        captured_at: 2026-12-05T09:33:14Z
 assessment:
   status: unverified
   credibility: 6

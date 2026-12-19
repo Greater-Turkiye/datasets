@@ -24,6 +24,10 @@ sources:
     title: Iraqi PM pledges weapons control, oil-smuggling prevention
     published_at: 2026-12-02T18:24Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261219205655/https://shafaq.com/ar/Security/Iraqi-PM-pledges-weapons-control-oil-smuggling-prevention
+        captured_at: 2026-12-19T20:56:55Z
 assessment:
   status: unverified
   credibility: 6

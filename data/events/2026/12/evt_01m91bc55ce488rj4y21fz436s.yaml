@@ -24,6 +24,10 @@ sources:
     title: Russia Is Waging ‘Covert War’ Against the West, Top Estonian Lawmakers Tell RFE/RL
     published_at: 2026-12-04T00:48Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207161224/https://www.rferl.org/a/russia-covert-war-estonia-nato-europe/33913067.html
+        captured_at: 2026-12-07T16:12:24Z
 assessment:
   status: unverified
   credibility: 6

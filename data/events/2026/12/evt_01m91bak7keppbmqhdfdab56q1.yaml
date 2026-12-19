@@ -24,6 +24,10 @@ sources:
     title: UN condemns drone strike on humanitarian guesthouse in Sudan
     published_at: 2026-12-03T12:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261219113813/https://news.un.org/feed/view/en/story/2026/12/1168923
+        captured_at: 2026-12-19T11:38:13Z
 assessment:
   status: unverified
   credibility: 6
