@@ -18,6 +18,10 @@ sources:
     title: Zelensky confirms strikes on military factories in Russia
     published_at: 2026-12-04T10:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206222404/https://www.ukrinform.net/rubric-ato/4191673-zelensky-confirms-strikes-on-military-factories-in-russia.html
+        captured_at: 2026-12-06T22:24:04Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: Germany to supply Ukraine with additional air defense missiles after Russian drone falling near German embassy in Kyiv
     published_at: 2026-12-04T10:57Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206051542/https://news.am/en/news/1079035
+        captured_at: 2026-12-06T05:15:42Z
 assessment:
   status: unverified
   credibility: 6

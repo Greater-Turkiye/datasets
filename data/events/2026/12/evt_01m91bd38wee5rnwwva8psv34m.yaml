@@ -18,6 +18,10 @@ sources:
     title: Defence forces are attempting to cut off supply routes to Russian groups in Kupiansk – spox Trehubov
     published_at: 2026-12-04T10:35Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207164310/https://www.ukrinform.net/rubric-ato/4191667-defence-forces-are-attempting-to-cut-off-supply-routes-to-russian-groups-in-kupiansk-spox-trehubov.html
+        captured_at: 2026-12-07T16:43:10Z
 assessment:
   status: unverified
   credibility: 6

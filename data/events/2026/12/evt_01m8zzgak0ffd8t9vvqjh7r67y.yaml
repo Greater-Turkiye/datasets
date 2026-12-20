@@ -18,6 +18,10 @@ sources:
     title: Armenia PM does not consider possible repeal of Section 907 in the US a major failure of his policy
     published_at: 2026-12-03T11:03Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261219205842/https://news.am/en/news/1078857
+        captured_at: 2026-12-19T20:58:42Z
 assessment:
   status: unverified
   credibility: 6

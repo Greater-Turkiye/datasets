@@ -24,6 +24,10 @@ sources:
     title: US indicates possible timeframe for International Stabilization Force deployment in Gaza
     published_at: 2026-12-04T10:12Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206051541/https://news.am/en/news/1079032
+        captured_at: 2026-12-06T05:15:41Z
 assessment:
   status: unverified
   credibility: 6

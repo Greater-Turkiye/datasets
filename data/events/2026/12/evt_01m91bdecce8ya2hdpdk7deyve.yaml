@@ -22,6 +22,10 @@ sources:
     title: "Human Rights in the Russian Federation: joint statement to the OSCE Ministerial Council 2026"
     published_at: 2026-12-04T15:12Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206230648/https://www.gov.uk/government/speeches/human-rights-in-the-russian-federation-joint-statement-to-the-osce-ministerial-council-2026
+        captured_at: 2026-12-06T23:06:48Z
 assessment:
   status: unverified
   credibility: 6

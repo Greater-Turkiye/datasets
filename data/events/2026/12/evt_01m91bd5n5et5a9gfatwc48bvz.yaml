@@ -18,6 +18,10 @@ sources:
     title: "Supporting a just and lasting peace in Ukraine: UK closing statement to the OSCE Ministerial Council 2026"
     published_at: 2026-12-04T10:38Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261204225405/https://www.gov.uk/government/speeches/supporting-a-just-and-lasting-peace-in-ukraine-uk-closing-statement-to-the-osce-ministerial-council-2026
+        captured_at: 2026-12-04T22:54:05Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: 37 settlements liberated and offensive plans for Zaporizhzhia thwarted, Airborne Forces commander says
     published_at: 2026-12-04T10:05Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206203617/https://www.ukrinform.net/rubric-ato/4191656-37-settlements-liberated-and-offensive-plans-for-zaporizhzhia-thwarted-airborne-forces-commander-says.html
+        captured_at: 2026-12-06T20:36:17Z
 assessment:
   status: unverified
   credibility: 6

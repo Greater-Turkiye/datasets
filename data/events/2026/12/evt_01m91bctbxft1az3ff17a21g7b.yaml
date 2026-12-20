@@ -18,6 +18,10 @@ sources:
     title: Commission disburses nearly €1.8 billion to Ukraine for drones, ammunition and air and anti-missile defence systems
     published_at: 2026-12-04T09:19Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208233217/https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2699
+        captured_at: 2026-12-08T23:32:17Z
 assessment:
   status: unverified
   credibility: 6
