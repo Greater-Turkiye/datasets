@@ -24,6 +24,10 @@ sources:
     title: Ukrainian forces strike Russian Rubicon unit’s base in occupied Berdiansk
     published_at: 2026-12-05T14:23Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207123758/https://www.ukrinform.net/rubric-ato/4192049-ukrainian-forces-strike-russian-rubicon-units-base-in-occupied-berdiansk.html
+        captured_at: 2026-12-07T12:37:58Z
 assessment:
   status: unverified
   credibility: 6

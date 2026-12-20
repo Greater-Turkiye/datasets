@@ -18,6 +18,10 @@ sources:
     title: Russian attacks hit 13 regions of Ukraine overnight – PM Koretsky
     published_at: 2026-12-05T13:43Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209085801/https://www.ukrinform.net/rubric-ato/4192040-russian-attacks-hit-13-regions-of-ukraine-overnight-pm-koretsky.html
+        captured_at: 2026-12-09T08:58:01Z
 assessment:
   status: unverified
   credibility: 6

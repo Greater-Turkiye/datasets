@@ -18,6 +18,10 @@ sources:
     title: Iraqi forces intercept balloon carrying 33.5 kg of drugs
     published_at: 2026-12-04T18:45Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261220210703/https://shafaq.com/en/Security/Iraqi-forces-intercept-balloon-carrying-33-5-kg-of-drugs
+        captured_at: 2026-12-20T21:07:03Z
 assessment:
   status: unverified
   credibility: 6

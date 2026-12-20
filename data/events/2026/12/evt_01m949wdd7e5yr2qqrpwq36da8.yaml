@@ -24,6 +24,10 @@ sources:
     title: Fire at critical infrastructure facility in Kaniv extinguished after Russian attack
     published_at: 2026-12-05T14:40Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207075449/https://www.ukrinform.net/rubric-ato/4192053-fire-at-critical-infrastructure-facility-in-kaniv-extinguished-after-russian-attack.html
+        captured_at: 2026-12-07T07:54:49Z
 assessment:
   status: unverified
   credibility: 6

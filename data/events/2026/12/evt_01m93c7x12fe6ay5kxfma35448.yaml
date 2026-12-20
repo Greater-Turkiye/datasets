@@ -24,6 +24,10 @@ sources:
     title: "Zelensky: Four killed in Russian attacks on Kyiv, Kaniv"
     published_at: 2026-12-05T10:22Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218190940/https://www.ukrinform.net/rubric-ato/4191981-zelensky-four-killed-in-russian-attacks-on-kyiv-kaniv.html
+        captured_at: 2026-12-18T19:09:40Z
 assessment:
   status: unverified
   credibility: 6

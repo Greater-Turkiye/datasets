@@ -18,6 +18,10 @@ sources:
     title: Gunmen kill PMF fighter in Iraq’s Dhi Qar
     published_at: 2026-12-04T19:12Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261220115128/https://shafaq.com/en/Security/Gunmen-kill-PMF-fighter-in-Iraq-s-Dhi-Qar
+        captured_at: 2026-12-20T11:51:28Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: General Staff provides update on strikes against two key Russian defense industry facilities in Nizhny Novgorod region
     published_at: 2026-12-05T12:23Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261210235549/https://www.ukrinform.net/rubric-ato/4192016-general-staff-provides-update-on-strikes-against-two-key-russian-defense-industry-facilities-in-nizhny-novgorod-region.html
+        captured_at: 2026-12-10T23:55:49Z
 assessment:
   status: unverified
   credibility: 6

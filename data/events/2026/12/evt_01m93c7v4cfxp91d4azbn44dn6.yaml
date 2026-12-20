@@ -18,6 +18,10 @@ sources:
     title: One killed, another injured in Russian attack on Khmelnytskyi region
     published_at: 2026-12-05T09:42Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209033514/https://www.ukrinform.net/rubric-ato/4191961-one-killed-another-injured-in-russian-attack-on-khmelnytskyi-region.html
+        captured_at: 2026-12-09T03:35:14Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: Russian shelling of Zaporizhzhia injures five, including two children
     published_at: 2026-12-05T12:03Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206102204/https://www.ukrinform.net/rubric-ato/4192013-russian-shelling-of-zaporizhzhia-injures-five-including-two-children.html
+        captured_at: 2026-12-06T10:22:04Z
 assessment:
   status: unverified
   credibility: 6

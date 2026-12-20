@@ -24,6 +24,10 @@ sources:
     title: Russian forces strike residential area in Zaporizhzhia, killing three
     published_at: 2026-12-05T13:21Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207004242/https://www.ukrinform.net/rubric-ato/4192034-russian-forces-strike-residential-area-in-zaporizhzhia-killing-three.html
+        captured_at: 2026-12-07T00:42:42Z
 assessment:
   status: unverified
   credibility: 6
