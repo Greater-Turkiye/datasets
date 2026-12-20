@@ -24,6 +24,10 @@ sources:
     title: Kyiv attacked with missiles, five injured
     published_at: 2026-12-05T05:20Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206135721/https://www.ukrinform.net/rubric-ato/4191897-kyiv-attacked-with-missiles-five-injured.html
+        captured_at: 2026-12-06T13:57:21Z
 assessment:
   status: unverified
   credibility: 6

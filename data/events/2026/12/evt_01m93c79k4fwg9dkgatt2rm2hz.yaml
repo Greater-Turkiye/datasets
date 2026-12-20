@@ -18,6 +18,10 @@ sources:
     title: Trump Warns Iran As US Pilot Rescued After F-16 Crashes Near Hormuz
     published_at: 2026-12-05T06:16Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206121552/https://www.rferl.org/a/us-f16-crash-hormuz-pilot-rescue-iran-trump/33913798.html
+        captured_at: 2026-12-06T12:15:52Z
 assessment:
   status: unverified
   credibility: 6

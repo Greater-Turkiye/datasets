@@ -24,6 +24,10 @@ sources:
     title: Russian drones strike energy and transport infrastructure in Mykolaiv region
     published_at: 2026-12-05T07:20Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208175310/https://www.ukrinform.net/rubric-ato/4191919-russian-drones-strike-energy-and-transport-infrastructure-in-mykolaiv-region.html
+        captured_at: 2026-12-08T17:53:10Z
 assessment:
   status: unverified
   credibility: 6

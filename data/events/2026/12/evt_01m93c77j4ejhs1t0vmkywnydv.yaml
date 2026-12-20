@@ -24,6 +24,10 @@ sources:
     title: Ukrainian drone forces hit rare Russian armored vehicle in Zaporizhzhia region
     published_at: 2026-12-05T06:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208221308/https://www.ukrinform.net/rubric-ato/4191905-ukrainian-drone-forces-hit-rare-russian-armored-vehicle-in-zaporizhzhia-region.html
+        captured_at: 2026-12-08T22:13:08Z
 assessment:
   status: unverified
   credibility: 6

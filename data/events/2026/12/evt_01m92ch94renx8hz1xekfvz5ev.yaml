@@ -24,6 +24,10 @@ sources:
     title: Injuries from Russian attack in Kyiv’s Shevchenkivskyi district rise to four
     published_at: 2026-12-04T20:28Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207005746/https://www.ukrinform.net/rubric-ato/4191867-injuries-from-russian-attack-in-kyivs-shevchenkivskyi-district-rise-to-four.html
+        captured_at: 2026-12-07T00:57:46Z
 assessment:
   status: unverified
   credibility: 6

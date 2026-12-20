@@ -18,6 +18,10 @@ sources:
     title: Russian forces attack Zakarpattia with jet-powered drones
     published_at: 2026-12-05T07:57Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209190239/https://www.ukrinform.net/rubric-ato/4191927-russian-forces-attack-zakarpattia-with-jetpowered-drones.html
+        captured_at: 2026-12-09T19:02:39Z
 assessment:
   status: unverified
   credibility: 6

@@ -18,6 +18,10 @@ sources:
     title: Ukraine downs 25 Russian cruise missiles and 92 drones in overnight barrage
     published_at: 2026-12-05T09:01Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206231147/https://www.ukrinform.net/rubric-ato/4191944-ukraine-downs-25-russian-cruise-missiles-and-92-drones-in-overnight-barrage.html
+        captured_at: 2026-12-06T23:11:47Z
 assessment:
   status: unverified
   credibility: 6

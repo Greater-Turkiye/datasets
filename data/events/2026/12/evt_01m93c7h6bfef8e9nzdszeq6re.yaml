@@ -24,6 +24,10 @@ sources:
     title: Russian drone strike on Merefa in Kharkiv region kills two civilians, injures two others
     published_at: 2026-12-05T07:38Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208132953/https://www.ukrinform.net/rubric-ato/4191923-russian-drone-strike-on-merefa-in-kharkiv-region-kills-two-civilians-injures-two-others.html
+        captured_at: 2026-12-08T13:29:53Z
 assessment:
   status: unverified
   credibility: 6

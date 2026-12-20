@@ -24,6 +24,10 @@ sources:
     title: Baghdad denies plans to target Kurdistan Region
     published_at: 2026-12-04T23:32Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206104457/https://shafaq.com/en/Security/Baghdad-denies-plans-to-target-Kurdistan-Region
+        captured_at: 2026-12-06T10:44:57Z
 assessment:
   status: unverified
   credibility: 6

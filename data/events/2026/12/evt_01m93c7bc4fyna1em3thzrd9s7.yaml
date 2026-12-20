@@ -24,6 +24,10 @@ sources:
     title: Russian forces attack Dnipropetrovsk region overnight, damaging energy facility
     published_at: 2026-12-05T06:40Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261206070317/https://www.ukrinform.net/rubric-ato/4191909-russian-forces-attack-dnipropetrovsk-region-overnight-damaging-energy-facility.html
+        captured_at: 2026-12-06T07:03:17Z
 assessment:
   status: unverified
   credibility: 6
