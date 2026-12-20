@@ -24,6 +24,10 @@ sources:
     title: "Georgian opposition party leader: Russia offered Georgia more favorable terms for natural gas supplies than Azerbaijan"
     published_at: 2026-12-04T14:30Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261220114619/https://news.am/en/news/1079171
+        captured_at: 2026-12-20T11:46:19Z
 assessment:
   status: unverified
   credibility: 6

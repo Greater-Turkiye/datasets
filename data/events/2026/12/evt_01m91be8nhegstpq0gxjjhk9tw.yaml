@@ -18,6 +18,10 @@ sources:
     title: Russia Helping Iran Build Missiles That Could Reach US And Europe, New Reports Warn
     published_at: 2026-12-04T17:28Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261214102920/https://www.rferl.org/a/33913520.html
+        captured_at: 2026-12-14T10:29:20Z
 assessment:
   status: unverified
   credibility: 6

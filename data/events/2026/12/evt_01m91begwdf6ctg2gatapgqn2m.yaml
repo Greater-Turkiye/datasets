@@ -24,6 +24,10 @@ sources:
     title: Russian offensive capabilities gradually declining, spox Trehubov says
     published_at: 2026-12-04T18:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261220114956/https://www.ukrinform.net/rubric-ato/4191854-russian-offensive-capabilities-gradually-declining-spox-trehubov-says.html
+        captured_at: 2026-12-20T11:49:56Z
 assessment:
   status: unverified
   credibility: 6

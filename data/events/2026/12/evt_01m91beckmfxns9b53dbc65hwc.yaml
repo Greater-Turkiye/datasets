@@ -18,6 +18,10 @@ sources:
     title: CENTCOM Forces Destroy 2nd IRGC Mine-laying Sea Drone
     published_at: 2026-12-04T17:57Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207042450/https://www.dvidshub.net/news/580749/centcom-forces-destroy-2nd-irgc-mine-laying-sea-drone
+        captured_at: 2026-12-07T04:24:50Z
 assessment:
   status: unverified
   credibility: 6

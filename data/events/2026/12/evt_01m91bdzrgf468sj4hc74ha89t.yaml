@@ -18,6 +18,10 @@ sources:
     title: Ministerial Conference on Combatting the Shadow Fleet and the Circumvention of Sanctions
     published_at: 2026-12-04T15:26Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208115128/https://www.gov.uk/government/news/ministerial-conference-on-combatting-the-shadow-fleet-and-the-circumvention-of-sanctions
+        captured_at: 2026-12-08T11:51:28Z
 assessment:
   status: unverified
   credibility: 6

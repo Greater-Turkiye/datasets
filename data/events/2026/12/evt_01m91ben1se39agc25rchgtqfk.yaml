@@ -24,6 +24,10 @@ sources:
     title: Drone debris falls in open area in Kyiv’s Shevchenkivskyi district, casualties reported
     published_at: 2026-12-04T19:31Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207074110/https://www.ukrinform.net/rubric-ato/4191855-drone-debris-falls-in-open-area-in-kyivs-shevchenkivskyi-district-casualties-reported.html
+        captured_at: 2026-12-07T07:41:10Z
 assessment:
   status: unverified
   credibility: 6

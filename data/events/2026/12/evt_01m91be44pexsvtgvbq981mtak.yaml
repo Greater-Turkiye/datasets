@@ -24,6 +24,10 @@ sources:
     title: Ukraine's military intelligence reports damage to Russian patrol boat, other targets in Temryuk port
     published_at: 2026-12-04T16:30Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205072356/https://www.ukrinform.net/rubric-ato/4191816-ukraines-military-intelligence-reports-damage-to-russian-patrol-boat-other-targets-in-temryuk-port.html
+        captured_at: 2026-12-05T07:23:56Z
 assessment:
   status: unverified
   credibility: 6

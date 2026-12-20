@@ -18,6 +18,10 @@ sources:
     title: Valerii Frolov, former Commander of the Ukrainian Ground Forces
     published_at: 2026-12-04T14:30Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261211143050/https://www.ukrinform.net/rubric-ato/4191750-valerii-frolov-former-commander-of-the-ukrainian-ground-forces.html
+        captured_at: 2026-12-11T14:30:50Z
 assessment:
   status: unverified
   credibility: 6

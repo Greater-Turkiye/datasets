@@ -24,6 +24,10 @@ sources:
     title: Russian drone strikes roadway in Kremenchuk, killing one, injuring three
     published_at: 2026-12-04T16:37Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261205121338/https://www.ukrinform.net/rubric-ato/4191812-russian-drone-strikes-roadway-in-kremenchuk-killing-one-injuring-three.html
+        captured_at: 2026-12-05T12:13:38Z
 assessment:
   status: unverified
   credibility: 6
