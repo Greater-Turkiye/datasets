@@ -24,6 +24,10 @@ sources:
     title: Meeting with United Russia Chairman Dmitry Medvedev
     published_at: 2026-12-06T15:15Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261211205714/http://en.kremlin.ru/events/president/news/81479
+        captured_at: 2026-12-11T20:57:14Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: Russian forces strike Merefa in Kharkiv region, three people injured
     published_at: 2026-12-06T11:08Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207121725/https://www.ukrinform.net/rubric-ato/4192239-russian-forces-strike-merefa-in-kharkiv-region-three-people-injured.html
+        captured_at: 2026-12-07T12:17:25Z
 assessment:
   status: unverified
   credibility: 6

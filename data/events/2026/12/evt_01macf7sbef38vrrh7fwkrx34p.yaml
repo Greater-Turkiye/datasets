@@ -1,0 +1,27 @@
+id: evt_01macf7sbef38vrrh7fwkrx34p
+schema: event/1
+event_type: deployment.announced
+title:
+  tr: Fransa protestoların ardından temizlik yapıyor, esnaflar Noel gelirlerinde %50 düşüş olduğunu bildiriyor
+  en: France cleaning up after protests, shopkeepers report 50% drop in Christmas revenue
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-21T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-21T08:36Z
+regions: [caucasus]
+sources:
+  - url: https://news.am/en/news/1082557
+    title: France cleaning up after protests, shopkeepers report 50% drop in Christmas revenue
+    published_at: 2026-12-21T08:36Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-arm-newsam-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-arm-newsam-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

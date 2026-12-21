@@ -18,6 +18,10 @@ sources:
     title: Commercial premises damaged in Russian strike on Kropyvnytskyi
     published_at: 2026-12-06T09:20Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207173458/https://www.ukrinform.net/rubric-ato/4192205-commercial-premises-damaged-in-russian-strike-on-kropyvnytskyi.html
+        captured_at: 2026-12-07T17:34:58Z
 assessment:
   status: unverified
   credibility: 6

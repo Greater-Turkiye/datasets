@@ -1,0 +1,27 @@
+id: evt_01macf77fce2v9at8gtn5z63za
+schema: event/1
+event_type: deployment.announced
+title:
+  tr: "\"Ya olursa?\" Sırp Ordusunun Seçim Günü Konuşlandırılmasına İlişkin Rahatsız Edici Detaylar"
+  en: "‘What If?’: Disturbing Details of Serbian Army’s Election-Day Deployment"
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-21T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-21T06:45Z
+regions: [balkans]
+sources:
+  - url: https://balkaninsight.com/2026/12/21/what-if-disturbing-details-of-serbian-armys-election-day-deployment/bi/
+    title: "‘What If?’: Disturbing Details of Serbian Army’s Election-Day Deployment"
+    published_at: 2026-12-21T06:45Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-bih-balkaninsight. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-bih-balkaninsight. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

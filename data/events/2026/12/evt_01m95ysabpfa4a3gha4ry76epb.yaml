@@ -24,6 +24,10 @@ sources:
     title: Russian attacks target business, logistics company, energy infrastructure in Chernihiv region, woman injured
     published_at: 2026-12-06T10:10Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207070434/https://www.ukrinform.net/rubric-ato/4192221-russian-attacks-target-business-logistics-company-energy-infrastructure-in-chernihiv-region-woman-injured.html
+        captured_at: 2026-12-07T07:04:34Z
 assessment:
   status: unverified
   credibility: 6

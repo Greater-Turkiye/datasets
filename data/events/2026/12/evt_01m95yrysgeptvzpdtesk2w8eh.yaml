@@ -18,6 +18,10 @@ sources:
     title: "War update: 117 clashes over past day, heaviest fighting on Kostiantynivka axis"
     published_at: 2026-12-06T07:03Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207064227/https://www.ukrinform.net/rubric-ato/4192156-war-update-117-clashes-over-past-day-heaviest-fighting-on-kostiantynivka-axis.html
+        captured_at: 2026-12-07T06:42:27Z
 assessment:
   status: unverified
   credibility: 6

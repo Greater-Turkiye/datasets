@@ -18,6 +18,10 @@ sources:
     title: "Zelensky: Russia preparing new attacks to cripple Ukraine’s logistics, energy systems and cause blackout"
     published_at: 2026-12-06T12:40Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209231635/https://www.ukrinform.net/rubric-ato/4192260-zelensky-russia-preparing-new-attacks-to-cripple-ukraines-logistics-energy-systems-and-cause-blackout.html
+        captured_at: 2026-12-09T23:16:35Z
 assessment:
   status: unverified
   credibility: 6

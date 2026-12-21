@@ -24,6 +24,10 @@ sources:
     title: Russian drone strikes car in Zaporizhzhia, injuring woman
     published_at: 2026-12-06T14:33Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207104958/https://www.ukrinform.net/rubric-ato/4192294-russian-drone-strikes-car-in-zaporizhzhia-injuring-woman.html
+        captured_at: 2026-12-07T10:49:58Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: Drones attack Russian plant producing fuel components for cruise missiles
     published_at: 2026-12-06T07:26Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261210031417/https://www.ukrinform.net/rubric-ato/4192167-drones-attack-russian-plant-producing-fuel-components-for-cruise-missiles.html
+        captured_at: 2026-12-10T03:14:17Z
 assessment:
   status: unverified
   credibility: 6
