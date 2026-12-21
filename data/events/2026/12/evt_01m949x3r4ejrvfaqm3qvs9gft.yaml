@@ -24,6 +24,10 @@ sources:
     title: Two people injured in Russian artillery attack in Kherson region
     published_at: 2026-12-05T20:25Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207145813/https://www.ukrinform.net/rubric-ato/4192120-two-people-injured-in-russian-artillery-attack-in-kherson-region.html
+        captured_at: 2026-12-07T14:58:13Z
 assessment:
   status: unverified
   credibility: 6

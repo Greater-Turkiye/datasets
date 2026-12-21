@@ -1,0 +1,27 @@
+id: evt_01mabby0szfnkva4hh06q7mv0y
+schema: event/1
+event_type: other
+title:
+  tr: "Ermenistan bloğu: Mahkemenin Hukuk ve İnsanlık İlkeleri Doğrultusunda Hareket Etmesini ve Robert Koçaryan'ın Hayatını ve Sağlığını Tehdit Eden Hukuksuz Tutuklamayı İptal Etmesini Bekliyoruz"
+  en: "Armenia Bloc: We Expect the Court to Be Guided by the Law and Principles of Humanity and Revoke the Unlawful Arrest Threatening Robert Kocharyan’s Life and Health"
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-20T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-20T14:29Z
+regions: [caucasus]
+sources:
+  - url: https://news.am/en/news/1082505
+    title: "Armenia Bloc: We Expect the Court to Be Guided by the Law and Principles of Humanity and Revoke the Unlawful Arrest Threatening Robert Kocharyan’s Life and Health"
+    published_at: 2026-12-20T14:29Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-arm-newsam-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-arm-newsam-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

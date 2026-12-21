@@ -18,6 +18,10 @@ sources:
     title: Alpha special forces hit 1,164 Russian troops over past day
     published_at: 2026-12-05T17:45Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209114720/https://www.ukrinform.net/rubric-ato/4192088-alpha-special-forces-hit-1164-russian-troops-in-one-day.html
+        captured_at: 2026-12-09T11:47:20Z
 assessment:
   status: unverified
   credibility: 6

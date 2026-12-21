@@ -1,0 +1,27 @@
+id: evt_01mabbxhk1etdtvsxa2ax4mnpe
+schema: event/1
+event_type: diplomatic.talks
+title:
+  tr: "Türkiye Dışişleri Bakanı: Dünya genelinde silahlı çatışmaların sayısı II. Dünya Savaşı'ndan bu yana en yüksek seviyeye ulaştı"
+  en: "Turkish foreign minister: Number of armed conflicts worldwide hits highest level since World War II"
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-20T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-20T12:10Z
+regions: [caucasus]
+sources:
+  - url: https://news.am/en/news/1082487
+    title: "Turkish foreign minister: Number of armed conflicts worldwide hits highest level since World War II"
+    published_at: 2026-12-20T12:10Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-arm-newsam-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-arm-newsam-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

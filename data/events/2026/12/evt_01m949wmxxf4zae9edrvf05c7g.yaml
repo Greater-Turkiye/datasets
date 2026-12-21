@@ -24,6 +24,10 @@ sources:
     title: Russian drone strikes evacuation vehicle in Donetsk region
     published_at: 2026-12-05T16:03Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208145747/https://www.ukrinform.net/rubric-ato/4192074-russian-drone-strikes-evacuation-vehicle-in-donetsk-region.html
+        captured_at: 2026-12-08T14:57:47Z
 assessment:
   status: unverified
   credibility: 6

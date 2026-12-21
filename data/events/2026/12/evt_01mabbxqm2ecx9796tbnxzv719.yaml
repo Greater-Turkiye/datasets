@@ -1,0 +1,27 @@
+id: evt_01mabbxqm2ecx9796tbnxzv719
+schema: event/1
+event_type: basing.agreement
+title:
+  tr: İsrail, Eilat'ta yeni bir deniz üssü inşa edecek
+  en: Israel to build new naval base in Eilat
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-20T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-20T13:40Z
+regions: [levant]
+sources:
+  - url: https://news.am/en/news/1082484
+    title: Israel to build new naval base in Eilat
+    published_at: 2026-12-20T13:40Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-arm-newsam-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-arm-newsam-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

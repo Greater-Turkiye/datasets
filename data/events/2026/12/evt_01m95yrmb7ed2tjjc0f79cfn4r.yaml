@@ -18,6 +18,10 @@ sources:
     title: "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert"
     published_at: 2026-12-05T12:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261221040046/https://news.un.org/feed/view/en/story/2026/12/1168938
+        captured_at: 2026-12-21T04:00:46Z
 assessment:
   status: unverified
   credibility: 6

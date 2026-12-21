@@ -24,6 +24,10 @@ sources:
     title: Russian drone strike sets residential building ablaze in Pyriatyn, injures three
     published_at: 2026-12-05T17:01Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208100015/https://www.ukrinform.net/rubric-ato/4192079-russian-drone-strike-sets-residential-building-ablaze-in-pyriatyn-injures-three.html
+        captured_at: 2026-12-08T10:00:15Z
 assessment:
   status: unverified
   credibility: 6

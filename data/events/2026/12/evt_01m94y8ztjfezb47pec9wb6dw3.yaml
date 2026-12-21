@@ -18,6 +18,10 @@ sources:
     title: Military personnel to earn points for hitting and destroying jet-powered drones – Defense Ministry
     published_at: 2026-12-05T23:29Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208234946/https://www.ukrinform.net/rubric-ato/4191908-military-personnel-to-earn-points-for-hitting-and-destroying-jetpowered-drones-defense-ministry.html
+        captured_at: 2026-12-08T23:49:46Z
 assessment:
   status: unverified
   credibility: 6

@@ -1,0 +1,27 @@
+id: evt_01mabbyszafgvtp1tt2zn9rm3c
+schema: event/1
+event_type: kinetic.drone-strike
+title:
+  tr: Ukrayna hava savunması bir haftada yaklaşık 8.500 Rus saldırı dronunu etkisiz hâle getirdi - Genelkurmay
+  en: Ukrainian air defenses neutralize nearly 8,500 Russian attack drones in a week – General Staff
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-20T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-20T19:25Z
+regions: [black-sea]
+sources:
+  - url: https://www.ukrinform.net/rubric-ato/4197311-ukrainian-air-defenses-neutralize-nearly-8500-russian-attack-drones-in-a-week-general-staff.html
+    title: Ukrainian air defenses neutralize nearly 8,500 Russian attack drones in a week – General Staff
+    published_at: 2026-12-20T19:25Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-ukr-ukrinform-war-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-ukr-ukrinform-war-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

@@ -24,6 +24,10 @@ sources:
     title: Russian Drone Hits Christmas Tree On Ukrainian Square, Injures Kids
     published_at: 2026-12-05T17:05Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209014702/https://www.rferl.org/a/33913991.html
+        captured_at: 2026-12-09T01:47:02Z
 assessment:
   status: unverified
   credibility: 6

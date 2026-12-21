@@ -24,6 +24,10 @@ sources:
     title: CIA Chief Says Putin Unlikely To End Ukraine War This Winter, Sees Spring Opening For Talks
     published_at: 2026-12-06T03:33Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261213105105/https://www.rferl.org/a/cia-ratcliffe-ukraine-putin-war-negotiations-iran/33914191.html
+        captured_at: 2026-12-13T10:51:05Z
 assessment:
   status: unverified
   credibility: 6
