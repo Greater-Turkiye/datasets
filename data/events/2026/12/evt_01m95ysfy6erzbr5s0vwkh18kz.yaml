@@ -24,6 +24,10 @@ sources:
     title: Russian forces attack Zaporizhzhia, man injured
     published_at: 2026-12-06T12:20Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207053237/https://www.ukrinform.net/rubric-ato/4192254-russian-forces-attack-zaporizhzhia-man-injured.html
+        captured_at: 2026-12-07T05:32:37Z
 assessment:
   status: unverified
   credibility: 6

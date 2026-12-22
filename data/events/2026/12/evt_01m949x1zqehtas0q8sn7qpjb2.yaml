@@ -18,6 +18,10 @@ sources:
     title: Balloons and drones carry crystal meth across Southern Iraq
     published_at: 2026-12-05T20:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261222000545/https://shafaq.com/en/Security/Balloons-and-drones-carry-crystal-meth-across-Southern-Iraq
+        captured_at: 2026-12-22T00:05:45Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: Defence Secretary meets President Zelenskyy and Minister Khmara in Kyiv as UK deepens industrial support for Ukraine
     published_at: 2026-11-21T15:50Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261222001033/https://www.gov.uk/government/news/defence-secretary-meets-president-zelenskyy-and-minister-khmara-in-kyiv-as-uk-deepens-industrial-support-for-ukraine
+        captured_at: 2026-12-22T00:10:33Z
 assessment:
   status: unverified
   credibility: 6

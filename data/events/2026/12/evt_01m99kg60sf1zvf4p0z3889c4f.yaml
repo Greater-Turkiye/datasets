@@ -24,6 +24,10 @@ sources:
     title: Russian forces attack Kharkiv, injuring 10, including children
     published_at: 2026-12-07T04:20Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209100752/https://www.ukrinform.net/rubric-ato/4192412-russian-forces-attack-kharkiv-injuring-10-including-children.html
+        captured_at: 2026-12-09T10:07:52Z
 assessment:
   status: unverified
   credibility: 6

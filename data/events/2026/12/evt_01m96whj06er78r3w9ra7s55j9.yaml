@@ -18,6 +18,10 @@ sources:
     title: Drapatyi reports record 15-to-1 Russian-to-Ukrainian loss ratio
     published_at: 2026-12-06T20:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209080800/https://www.ukrinform.net/rubric-ato/4192388-drapatyi-reports-record-15to1-russiantoukrainian-loss-ratio.html
+        captured_at: 2026-12-09T08:08:00Z
 assessment:
   status: unverified
   credibility: 6

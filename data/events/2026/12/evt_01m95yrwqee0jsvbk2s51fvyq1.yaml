@@ -18,6 +18,10 @@ sources:
     title: Air defense intercepts 117 of 127 drones launched by Russia against Ukraine
     published_at: 2026-12-06T06:39Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209030801/https://www.ukrinform.net/rubric-ato/4192153-air-defense-intercepts-117-of-127-drones-launched-by-russia-against-ukraine.html
+        captured_at: 2026-12-09T03:08:01Z
 assessment:
   status: unverified
   credibility: 6

@@ -18,6 +18,10 @@ sources:
     title: One person killed, six injured as Russian drone hits apartment building in Kryvyi Rih
     published_at: 2026-12-07T05:16Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209144952/https://www.ukrinform.net/rubric-ato/4192417-one-person-killed-six-injured-as-russian-drone-hits-apartment-building-in-kryvyi-rih.html
+        captured_at: 2026-12-09T14:49:52Z
 assessment:
   status: unverified
   credibility: 6

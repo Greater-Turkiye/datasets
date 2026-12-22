@@ -18,6 +18,10 @@ sources:
     title: Drapatyi explains purpose of new Long-Range Strike Command
     published_at: 2026-12-06T20:40Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208185252/https://www.ukrinform.net/rubric-ato/4192384-drapatyi-explains-purpose-of-new-longrange-strike-command.html
+        captured_at: 2026-12-08T18:52:52Z
 assessment:
   status: unverified
   credibility: 6

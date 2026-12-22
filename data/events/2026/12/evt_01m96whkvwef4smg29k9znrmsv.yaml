@@ -18,6 +18,10 @@ sources:
     title: Pentagon Says Downed F-16 Was Mistakenly Targeted By US Aircraft
     published_at: 2026-12-06T21:44Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209110222/https://www.rferl.org/a/f16-hormuz-crash-friendly-fire-centcom/33914402.html
+        captured_at: 2026-12-09T11:02:22Z
 assessment:
   status: unverified
   credibility: 6

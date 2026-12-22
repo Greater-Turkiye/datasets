@@ -24,6 +24,10 @@ sources:
     title: Russian forces attack Dnipropetrovsk region, damaging energy facility and residential areas
     published_at: 2026-12-06T18:28Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208115023/https://www.ukrinform.net/rubric-ato/4192352-russian-forces-attack-dnipropetrovsk-region-damaging-energy-facility-and-residential-areas.html
+        captured_at: 2026-12-08T11:50:23Z
 assessment:
   status: unverified
   credibility: 6

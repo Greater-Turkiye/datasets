@@ -24,6 +24,10 @@ sources:
     title: Zelenskyy In UK To Bolster Support After Calling Out Trump On Putin
     published_at: 2026-12-06T23:02Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209154804/https://www.rferl.org/a/zelenskyy-crimea-summit-burnham-britain-trump-putin-boss/33914407.html
+        captured_at: 2026-12-09T15:48:04Z
 assessment:
   status: unverified
   credibility: 6
