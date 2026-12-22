@@ -18,6 +18,10 @@ sources:
     title: Syrskyi says front line was on verge of collapse by end of 2023
     published_at: 2026-12-07T11:57Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261210072221/https://www.ukrinform.net/rubric-ato/4192561-syrskyi-says-front-line-was-on-verge-of-collapse-by-end-of-2023.html
+        captured_at: 2026-12-10T07:22:21Z
 assessment:
   status: unverified
   credibility: 6

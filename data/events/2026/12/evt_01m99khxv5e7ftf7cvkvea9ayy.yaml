@@ -24,6 +24,10 @@ sources:
     title: Russian attack on Zaporizhzhia injures three people
     published_at: 2026-12-07T12:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261212190844/https://www.ukrinform.net/rubric-ato/4192592-russian-attack-on-zaporizhzhia-injures-three-people.html
+        captured_at: 2026-12-12T19:08:44Z
 assessment:
   status: unverified
   credibility: 6

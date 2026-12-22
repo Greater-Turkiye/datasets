@@ -18,6 +18,10 @@ sources:
     title: China opens functioning destroyer to public for first time
     published_at: 2026-12-07T12:42Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261222190052/https://news.am/en/news/1079615
+        captured_at: 2026-12-22T19:00:52Z
 assessment:
   status: unverified
   credibility: 6

@@ -18,6 +18,10 @@ sources:
     title: UK to deliver major Storm Shadow missile package to Ukraine
     published_at: 2026-12-07T13:20Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208204903/https://www.ukrinform.net/rubric-ato/4192630-uk-to-deliver-major-storm-shadow-missile-package-to-ukraine.html
+        captured_at: 2026-12-08T20:49:03Z
 assessment:
   status: unverified
   credibility: 6

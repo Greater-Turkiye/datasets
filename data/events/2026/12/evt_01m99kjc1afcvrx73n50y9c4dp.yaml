@@ -24,10 +24,18 @@ sources:
     title: Russian strike on central Dnipro injures three
     published_at: 2026-12-07T14:47Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208195025/https://www.ukrinform.net/rubric-ato/4192669-russian-strike-on-central-dnipro-injures-three.html
+        captured_at: 2026-12-08T19:50:25Z
   - url: https://www.ukrinform.net/rubric-ato/4192693-russian-drone-strike-on-dnipro-injures-four-damages-business.html
     title: Russian drone strike on Dnipro injures four, damages business
     published_at: 2026-12-07T15:43Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209224321/https://www.ukrinform.net/rubric-ato/4192693-russian-drone-strike-on-dnipro-injures-four-damages-business.html
+        captured_at: 2026-12-09T22:43:21Z
 assessment:
   status: unverified
   credibility: 6

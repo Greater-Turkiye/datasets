@@ -24,6 +24,10 @@ sources:
     title: "Russian forces strike Sumy: Drones hit near shopping mall, apartment building"
     published_at: 2026-12-07T14:25Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209023135/https://www.ukrinform.net/rubric-ato/4192655-russian-forces-strike-sumy-drones-hit-near-shopping-mall-apartment-building.html
+        captured_at: 2026-12-09T02:31:35Z
 assessment:
   status: unverified
   credibility: 6

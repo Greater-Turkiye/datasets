@@ -18,6 +18,10 @@ sources:
     title: Ukraine’s Defense Forces strike Russian Buk-M3 air defense system, drone launch site
     published_at: 2026-12-07T13:39Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261214063419/https://www.ukrinform.net/rubric-ato/4192634-ukraines-defense-forces-strike-russian-bukm3-air-defense-system-drone-launch-site.html
+        captured_at: 2026-12-14T06:34:19Z
 assessment:
   status: unverified
   credibility: 6
