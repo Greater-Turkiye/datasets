@@ -18,6 +18,10 @@ sources:
     title: Moldova’s Largest Airline FlyOne Remains Under a Cloud
     published_at: 2026-12-07T07:10Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208092916/https://balkaninsight.com/2026/12/07/moldovas-largest-airline-flyone-remains-under-a-cloud/rd/
+        captured_at: 2026-12-08T09:29:16Z
 assessment:
   status: unverified
   credibility: 6

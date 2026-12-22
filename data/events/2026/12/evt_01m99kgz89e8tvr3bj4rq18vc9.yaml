@@ -18,6 +18,10 @@ sources:
     title: Iran captures US drone near Qeshm island
     published_at: 2026-12-07T07:43Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261222063249/https://news.am/en/news/1079511
+        captured_at: 2026-12-22T06:32:49Z
 assessment:
   status: unverified
   credibility: 6

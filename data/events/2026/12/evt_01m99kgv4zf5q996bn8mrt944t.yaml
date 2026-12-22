@@ -18,6 +18,10 @@ sources:
     title: Serbia’s NIS, a Lesson in the Limits of Energy Policy
     published_at: 2026-12-07T07:28Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261212110229/https://balkaninsight.com/2026/12/07/serbias-nis-a-lesson-in-the-limits-of-energy-policy/bi/
+        captured_at: 2026-12-12T11:02:29Z
 assessment:
   status: unverified
   credibility: 6

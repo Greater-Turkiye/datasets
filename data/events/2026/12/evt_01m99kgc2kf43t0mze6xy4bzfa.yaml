@@ -18,6 +18,10 @@ sources:
     title: Ukrainian paratroopers shoot down Russian Ajax V300 reconnaissance drone for first time
     published_at: 2026-12-07T05:35Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208114612/https://www.ukrinform.net/rubric-ato/4192419-ukrainian-paratroopers-shoot-down-russian-ajax-v300-reconnaissance-drone-for-first-time.html
+        captured_at: 2026-12-08T11:46:12Z
 assessment:
   status: unverified
   credibility: 6

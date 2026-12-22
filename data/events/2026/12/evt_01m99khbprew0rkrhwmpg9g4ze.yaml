@@ -24,6 +24,10 @@ sources:
     title: Russian shelling damages residential buildings in Rivne region
     published_at: 2026-12-07T10:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261214195855/https://www.ukrinform.net/rubric-ato/4192541-russian-shelling-damages-residential-buildings-in-rivne-region.html
+        captured_at: 2026-12-14T19:58:55Z
 assessment:
   status: unverified
   credibility: 6

@@ -18,6 +18,10 @@ sources:
     title: Air defenses down 88 drones used by Russian to attack Ukraine overnight
     published_at: 2026-12-07T06:30Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209223618/https://www.ukrinform.net/rubric-ato/4192430-air-defenses-down-88-drones-used-by-russian-to-attack-ukraine-overnight.html
+        captured_at: 2026-12-09T22:36:18Z
 assessment:
   status: unverified
   credibility: 6

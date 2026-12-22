@@ -18,6 +18,10 @@ sources:
     title: "Pletenchuk: Russia still has five ships, two submarines capable of launching up to 50 missiles"
     published_at: 2026-12-07T10:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208151134/https://www.ukrinform.net/rubric-ato/4192528-pletenchuk-russia-still-has-five-ships-two-submarines-capable-of-launching-up-to-50-missiles.html
+        captured_at: 2026-12-08T15:11:34Z
 assessment:
   status: unverified
   credibility: 6

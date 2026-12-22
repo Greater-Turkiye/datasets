@@ -24,6 +24,10 @@ sources:
     title: Russian forces attack Bila Tserkva, damaging school, businesses and homes
     published_at: 2026-12-07T06:45Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208100155/https://www.ukrinform.net/rubric-ato/4192433-russian-forces-attack-bila-tserkva-damaging-school-businesses-and-homes.html
+        captured_at: 2026-12-08T10:01:55Z
 assessment:
   status: unverified
   credibility: 6

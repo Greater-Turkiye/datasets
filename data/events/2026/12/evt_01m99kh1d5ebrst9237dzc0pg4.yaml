@@ -18,6 +18,10 @@ sources:
     title: "Die Welt: EU agrees to ease sanctions on Russia only after ceasefire and deployment of Western troops in Ukraine, sources say"
     published_at: 2026-12-07T08:07Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261207144215/https://news.am/en/news/1079512
+        captured_at: 2026-12-07T14:42:15Z
 assessment:
   status: unverified
   credibility: 6

@@ -18,6 +18,10 @@ sources:
     title: "War update: 203 clashes over past day, heaviest fighting in Kostiantynivka, Pokrovsk sectors"
     published_at: 2026-12-07T07:40Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208044123/https://www.ukrinform.net/rubric-ato/4192447-war-update-203-clashes-over-past-day-heaviest-fighting-in-kostiantynivka-pokrovsk-sectors.html
+        captured_at: 2026-12-08T04:41:23Z
 assessment:
   status: unverified
   credibility: 6

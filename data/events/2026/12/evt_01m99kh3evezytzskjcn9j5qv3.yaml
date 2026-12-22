@@ -24,6 +24,10 @@ sources:
     title: Russian forces strike administrative building in Kharkiv, two people injured
     published_at: 2026-12-07T08:24Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261210192952/https://www.ukrinform.net/rubric-ato/4192455-russian-forces-strike-administrative-building-in-kharkiv-two-people-injured.html
+        captured_at: 2026-12-10T19:29:52Z
 assessment:
   status: unverified
   credibility: 6
