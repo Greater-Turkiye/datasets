@@ -18,6 +18,10 @@ sources:
     title: "EU: Europe stood by Armenia in 1988, continues to do so today"
     published_at: 2026-12-07T15:07Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208083709/https://news.am/en/news/1079661
+        captured_at: 2026-12-08T08:37:09Z
 assessment:
   status: unverified
   credibility: 6

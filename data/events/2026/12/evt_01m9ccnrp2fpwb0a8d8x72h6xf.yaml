@@ -18,6 +18,10 @@ sources:
     title: Trump sends Section 907 decision on Azerbaijan to Congress
     published_at: 2026-12-08T10:03Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261223133350/https://news.am/en/news/1079799
+        captured_at: 2026-12-23T13:33:50Z
 assessment:
   status: unverified
   credibility: 6

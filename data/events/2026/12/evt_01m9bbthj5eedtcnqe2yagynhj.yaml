@@ -18,6 +18,10 @@ sources:
     title: Poland cannot deter Russia in the long term without Ukraine and its army - Polish general
     published_at: 2026-12-07T18:43Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208195321/https://www.ukrinform.net/rubric-ato/4192762-poland-cannot-deter-russia-in-the-long-term-without-ukraine-and-its-army-polish-general.html
+        captured_at: 2026-12-08T19:53:21Z
 assessment:
   status: unverified
   credibility: 6

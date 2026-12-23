@@ -18,6 +18,10 @@ sources:
     title: General Assembly Adopts Over 30 Fourth Committee Drafts, 2 Decisions, Including Texts on UNWRA Immunities, Western Sahara, UN Global Communications
     published_at: 2026-12-07T23:57Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208000107/https://press.un.org/en/2026/ga12814.doc.htm
+        captured_at: 2026-12-08T00:01:07Z
 assessment:
   status: unverified
   credibility: 6

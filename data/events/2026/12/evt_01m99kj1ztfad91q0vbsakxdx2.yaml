@@ -24,6 +24,10 @@ sources:
     title: "RFE/RL: Armenia Security Council chief delivers to Azerbaijani side 1,254 letters addressed to Armenian prisoners in Azerbaijan"
     published_at: 2026-12-07T13:22Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261223131130/https://news.am/en/news/1079638
+        captured_at: 2026-12-23T13:11:30Z
 assessment:
   status: unverified
   credibility: 6

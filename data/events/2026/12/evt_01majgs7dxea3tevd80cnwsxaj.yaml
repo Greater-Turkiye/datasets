@@ -1,0 +1,27 @@
+id: evt_01majgs7dxea3tevd80cnwsxaj
+schema: event/1
+event_type: kinetic.clash
+title:
+  tr: "Savaşla ilgili son durum: Ön cephede 123 çatışma yaşandı, Ukrayna kuvvetleri Pokrovsk eksenindeki 16 saldırıyı püskürttü"
+  en: "War update: 123 Clashes along front line, Ukrainian forces repel 16 attacks on Pokrovsk axis"
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-23T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-23T21:18Z
+regions: [black-sea]
+sources:
+  - url: https://www.ukrinform.net/rubric-ato/4198402-war-update-123-clashes-along-front-line-ukrainian-forces-repel-16-attacks-on-pokrovsk-axis.html
+    title: "War update: 123 Clashes along front line, Ukrainian forces repel 16 attacks on Pokrovsk axis"
+    published_at: 2026-12-23T21:18Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-ukr-ukrinform-war-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-ukr-ukrinform-war-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

@@ -18,6 +18,10 @@ sources:
     title: "Zelensky: Partner countries' aircraft could shoot down Russian missiles heading toward Poland and other countries"
     published_at: 2026-12-08T10:22Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209074346/https://www.ukrinform.net/rubric-ato/4192927-zelensky-partner-countries-aircraft-could-shoot-down-russian-missiles-heading-toward-poland-and-other-countries.html
+        captured_at: 2026-12-09T07:43:46Z
 assessment:
   status: unverified
   credibility: 6

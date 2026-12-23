@@ -18,6 +18,10 @@ sources:
     title: Iran military announces oil tanker hitting sea mine in Gulf of Oman
     published_at: 2026-12-07T07:26Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261223130817/https://news.am/en/news/1079489
+        captured_at: 2026-12-23T13:08:17Z
 assessment:
   status: unverified
   credibility: 6

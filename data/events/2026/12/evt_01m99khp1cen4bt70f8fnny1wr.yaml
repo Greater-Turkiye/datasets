@@ -18,6 +18,10 @@ sources:
     title: Armenia, Iran expect to sign strategic partnership agreement in 2027, Armenian deputy FM says
     published_at: 2026-12-07T11:45Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261223131100/https://news.am/en/news/1079583
+        captured_at: 2026-12-23T13:11:00Z
 assessment:
   status: unverified
   credibility: 6

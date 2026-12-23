@@ -18,6 +18,10 @@ sources:
     title: "War update: 102 clashes on front lines over past day, Kostiantynivka axis hottest"
     published_at: 2026-12-08T09:41Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208160811/https://www.ukrinform.net/rubric-ato/4192917-war-update-102-clashes-on-front-lines-over-past-day-kostiantynivka-axis-hottest.html
+        captured_at: 2026-12-08T16:08:11Z
 assessment:
   status: unverified
   credibility: 6

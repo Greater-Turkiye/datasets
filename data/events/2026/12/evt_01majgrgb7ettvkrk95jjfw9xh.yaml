@@ -1,0 +1,27 @@
+id: evt_01majgrgb7ettvkrk95jjfw9xh
+schema: event/1
+event_type: diplomatic.talks
+title:
+  tr: Ateşkes saat 23.01'de başlayacak – Arakhamiya, Rusya ile yapılan yeni görüşmelerin ardından güncellenmiş programı yayımladı
+  en: Ceasefire to begin at 11:01 p.m. – Arakhamia publishes updated schedule following further talks with Russia
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-23T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-23T17:12Z
+regions: [black-sea]
+sources:
+  - url: https://www.ukrinform.net/rubric-ato/4198351-ceasefire-to-begin-at-1101-pm-arakhamia-publishes-updated-schedule-following-further-talks-with-russia.html
+    title: Ceasefire to begin at 11:01 p.m. – Arakhamia publishes updated schedule following further talks with Russia
+    published_at: 2026-12-23T17:12Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-ukr-ukrinform-war-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-ukr-ukrinform-war-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

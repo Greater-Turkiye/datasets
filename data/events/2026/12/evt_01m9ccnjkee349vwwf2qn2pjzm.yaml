@@ -24,6 +24,10 @@ sources:
     title: "Zhytomyr terror attack: Two students detained on suspicion of murdering Ukrainian Armed Forces officer"
     published_at: 2026-12-08T09:19Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209120429/https://www.ukrinform.net/rubric-ato/4192903-zhytomyr-terror-attack-two-students-detained-on-suspicion-of-murdering-ukrainian-armed-forces-officer.html
+        captured_at: 2026-12-09T12:04:29Z
 assessment:
   status: unverified
   credibility: 6
