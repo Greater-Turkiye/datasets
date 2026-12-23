@@ -18,6 +18,10 @@ sources:
     title: "The United Kingdom remains committed to a lasting diplomatic solution that ensures Iran never develops or acquires a nuclear weapon: UK statement at the UN Security Council"
     published_at: 2026-12-07T21:52Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261223045737/https://www.gov.uk/government/speeches/the-united-kingdom-remains-committed-to-a-lasting-diplomatic-solution-that-ensures-iran-never-develops-or-acquires-a-nuclear-weapon-uk-statement-at-th
+        captured_at: 2026-12-23T04:57:37Z
 assessment:
   status: unverified
   credibility: 6

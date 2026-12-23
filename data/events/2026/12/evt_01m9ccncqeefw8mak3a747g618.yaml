@@ -18,6 +18,10 @@ sources:
     title: North Kosovo’s Serb Mayors Face Sanctions for Not Appointing Minority Deputies
     published_at: 2026-12-08T07:09Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261216050401/https://balkaninsight.com/2026/12/08/north-kosovos-serb-mayors-face-sanctions-for-not-appointing-minority-deputies/bi/
+        captured_at: 2026-12-16T05:04:01Z
 assessment:
   status: unverified
   credibility: 6

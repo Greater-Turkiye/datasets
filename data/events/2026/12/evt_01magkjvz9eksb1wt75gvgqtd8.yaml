@@ -1,0 +1,27 @@
+id: evt_01magkjvz9eksb1wt75gvgqtd8
+schema: event/1
+event_type: procurement.contract
+title:
+  tr: Rawa-Hatra yolu güvenlik planı 400'den fazla tarım sözleşmesini yeniden canlandırmayı amaçlamaktadır
+  en: Rawa–Hatra road security plan to revive 400+ farming contracts
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-22T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-22T20:59Z
+regions: [iraq]
+sources:
+  - url: https://shafaq.com/en/Security/Rawa-Hatra-road-security-plan-to-revive-400-farming-contracts
+    title: Rawa–Hatra road security plan to revive 400+ farming contracts
+    published_at: 2026-12-22T20:59Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-irq-shafaq-security-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-irq-shafaq-security-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

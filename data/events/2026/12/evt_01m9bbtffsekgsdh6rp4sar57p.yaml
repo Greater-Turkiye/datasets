@@ -18,6 +18,10 @@ sources:
     title: Police take over checkpoints in northeastern Diyala
     published_at: 2026-12-07T18:26Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209234112/https://shafaq.com/en/Security/Police-take-over-checkpoints-in-northeastern-Diyala
+        captured_at: 2026-12-09T23:41:12Z
 assessment:
   status: unverified
   credibility: 6

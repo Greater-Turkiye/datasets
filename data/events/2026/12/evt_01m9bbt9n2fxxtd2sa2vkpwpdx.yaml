@@ -18,6 +18,10 @@ sources:
     title: Example of Azerbaijan, which has occupied Karabakh, adopted as benchmark in Ukraine army
     published_at: 2026-12-07T16:01Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208083706/https://news.am/en/news/1079662
+        captured_at: 2026-12-08T08:37:06Z
 assessment:
   status: unverified
   credibility: 6

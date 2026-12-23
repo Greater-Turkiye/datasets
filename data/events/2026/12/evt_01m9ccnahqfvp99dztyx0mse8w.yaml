@@ -18,6 +18,10 @@ sources:
     title: "Armenia permanent representative to UN: Development, peace and security and human rights are interlinked"
     published_at: 2026-12-08T06:43Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208080313/https://news.am/en/news/1079733
+        captured_at: 2026-12-08T08:03:13Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: Russian attack sparks large fire at car park in Bila Tserkva
     published_at: 2026-12-07T17:42Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209060936/https://www.ukrinform.net/rubric-ato/4192741-russian-attack-sparks-large-fire-at-car-park-in-bila-tserkva.html
+        captured_at: 2026-12-09T06:09:36Z
 assessment:
   status: unverified
   credibility: 6

@@ -18,6 +18,10 @@ sources:
     title: Iran's Supreme Leader Has Not Authorized Nuclear Talks With US, Says Atomic Energy Chief
     published_at: 2026-12-07T18:16Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209205415/https://www.rferl.org/a/iran-us-talks-nuclear-program/33915110.html
+        captured_at: 2026-12-09T20:54:15Z
 assessment:
   status: unverified
   credibility: 6

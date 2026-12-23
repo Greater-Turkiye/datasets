@@ -18,6 +18,10 @@ sources:
     title: Armenia defense minister attends Airshow China 2026 opening ceremony
     published_at: 2026-12-07T06:40Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261222185008/https://news.am/en/news/1079487
+        captured_at: 2026-12-22T18:50:08Z
 assessment:
   status: unverified
   credibility: 6

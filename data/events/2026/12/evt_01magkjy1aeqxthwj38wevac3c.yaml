@@ -1,0 +1,27 @@
+id: evt_01magkjy1aeqxthwj38wevac3c
+schema: event/1
+event_type: kinetic.clash
+title:
+  tr: "Savaşla ilgili son durum: Cephe hattında 88 çatışma yaşandı, Pokrovsk sektöründe 35 Rus askeri öldürüldü"
+  en: "War update: 88 clashes along front line, 35 Russian troops killed in Pokrovsk sector"
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-22T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-22T22:03Z
+regions: [black-sea]
+sources:
+  - url: https://www.ukrinform.net/rubric-ato/4198042-war-update-88-clashes-along-front-line-35-russian-troops-killed-in-pokrovsk-sector.html
+    title: "War update: 88 clashes along front line, 35 Russian troops killed in Pokrovsk sector"
+    published_at: 2026-12-22T22:03Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-ukr-ukrinform-war-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-ukr-ukrinform-war-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

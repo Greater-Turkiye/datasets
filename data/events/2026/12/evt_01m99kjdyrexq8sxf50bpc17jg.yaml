@@ -24,6 +24,10 @@ sources:
     title: Iraqi navy arrests 11 over diesel smuggling
     published_at: 2026-12-07T15:12Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261223045014/https://shafaq.com/en/Security/Iraqi-navy-arrests-11-over-diesel-smuggling
+        captured_at: 2026-12-23T04:50:14Z
 assessment:
   status: unverified
   credibility: 6
