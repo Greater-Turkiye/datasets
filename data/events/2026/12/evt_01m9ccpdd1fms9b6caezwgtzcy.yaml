@@ -24,6 +24,10 @@ sources:
     title: "FM: Neighboring countries are Iran's key partners in shaping region's future"
     published_at: 2026-12-08T13:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261223134852/https://news.am/en/news/1079910
+        captured_at: 2026-12-23T13:48:52Z
 assessment:
   status: unverified
   credibility: 6

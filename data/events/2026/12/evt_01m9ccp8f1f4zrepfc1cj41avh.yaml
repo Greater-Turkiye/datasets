@@ -24,6 +24,10 @@ sources:
     title: TRIPP not considered rival project, Georgia deputy FM says
     published_at: 2026-12-08T13:12Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261223134534/https://news.am/en/news/1079891
+        captured_at: 2026-12-23T13:45:34Z
 assessment:
   status: unverified
   credibility: 6

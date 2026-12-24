@@ -18,6 +18,10 @@ sources:
     title: US to deploy 2 icebreakers in Rhode Island to protect its interests in the Arctic
     published_at: 2026-12-08T13:45Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261223134813/https://news.am/en/news/1079896
+        captured_at: 2026-12-23T13:48:13Z
 assessment:
   status: unverified
   credibility: 6

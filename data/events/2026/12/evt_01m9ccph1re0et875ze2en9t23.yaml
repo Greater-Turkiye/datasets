@@ -24,6 +24,10 @@ sources:
     title: Albanian Police and Protesters Clash on National Youth Day
     published_at: 2026-12-08T16:09Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209101422/https://balkaninsight.com/2026/12/08/albanian-police-and-protesters-clash-on-national-youth-day/bi/
+        captured_at: 2026-12-09T10:14:22Z
 assessment:
   status: unverified
   credibility: 6

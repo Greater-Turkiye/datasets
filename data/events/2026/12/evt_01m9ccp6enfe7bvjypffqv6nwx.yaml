@@ -24,6 +24,10 @@ sources:
     title: "Basra: Mine clearance worker killed in cluster munition explosion"
     published_at: 2026-12-08T13:09Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261223134342/https://shafaq.com/en/Security/Basra-Mine-clearance-worker-killed-in-cluster-munition-explosion
+        captured_at: 2026-12-23T13:43:42Z
 assessment:
   status: unverified
   credibility: 6

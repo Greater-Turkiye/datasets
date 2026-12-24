@@ -18,6 +18,10 @@ sources:
     title: General Assembly reaffirms support for UNRWA and warns against dismantling agency
     published_at: 2026-12-07T12:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261224045331/https://news.un.org/feed/view/en/story/2026/12/1168950
+        captured_at: 2026-12-24T04:53:31Z
 assessment:
   status: unverified
   credibility: 6

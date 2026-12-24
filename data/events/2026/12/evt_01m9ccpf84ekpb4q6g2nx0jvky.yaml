@@ -24,6 +24,10 @@ sources:
     title: Russian forces strike central Zaporizhzhia again, injuring one person
     published_at: 2026-12-08T14:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261210142334/https://www.ukrinform.net/rubric-ato/4193074-russian-forces-strike-central-zaporizhzhia-again-injuring-one-person.html
+        captured_at: 2026-12-10T14:23:34Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: "Iran deputy foreign minister: TRIPP project should not negatively affect our relations with Armenia"
     published_at: 2026-12-08T13:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261224045633/https://news.am/en/news/1079886
+        captured_at: 2026-12-24T04:56:33Z
 assessment:
   status: unverified
   credibility: 6

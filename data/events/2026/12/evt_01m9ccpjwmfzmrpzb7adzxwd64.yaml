@@ -24,6 +24,10 @@ sources:
     title: Basra court sentences drug trafficker to death
     published_at: 2026-12-08T16:25Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261224045734/https://shafaq.com/en/Security/Basra-court-sentences-drug-trafficker-to-death-6
+        captured_at: 2026-12-24T04:57:34Z
 assessment:
   status: unverified
   credibility: 6
