@@ -24,6 +24,10 @@ sources:
     title: Fire raging at Rosneft oil depot in Kuban after drone attack – media
     published_at: 2026-12-09T08:40Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261213105717/https://www.ukrinform.net/rubric-ato/4193260-fire-raging-at-rosneft-oil-depot-in-kuban-after-drone-attack-media.html
+        captured_at: 2026-12-13T10:57:17Z
 assessment:
   status: unverified
   credibility: 6

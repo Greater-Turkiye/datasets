@@ -18,6 +18,10 @@ sources:
     title: Russian forces strike civilian infrastructure in Kropyvnytskyi again, two injured
     published_at: 2026-12-09T07:57Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261212064640/https://www.ukrinform.net/rubric-ato/4193242-russian-forces-strike-civilian-infrastructure-in-kropyvnytskyi-again-two-injured.html
+        captured_at: 2026-12-12T06:46:40Z
 assessment:
   status: unverified
   credibility: 6

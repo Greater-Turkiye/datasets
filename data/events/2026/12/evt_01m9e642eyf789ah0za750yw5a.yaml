@@ -18,6 +18,10 @@ sources:
     title: Armenia’s EAEU membership suspension draft decision removed from Kazakhstan government website
     published_at: 2026-12-08T17:35Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261224223033/https://news.am/en/news/1079981
+        captured_at: 2026-12-24T22:30:33Z
 assessment:
   status: unverified
   credibility: 6

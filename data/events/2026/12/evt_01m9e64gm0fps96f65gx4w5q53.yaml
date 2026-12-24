@@ -24,6 +24,10 @@ sources:
     title: Russian drone attack causes fires at shopping center, several businesses in Chernivtsi, one injured
     published_at: 2026-12-09T06:38Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261210075258/https://www.ukrinform.net/rubric-ato/4193235-russian-drone-attack-causes-fires-at-shopping-center-several-businesses-in-chernivtsi-one-injured.html
+        captured_at: 2026-12-10T07:52:58Z
 assessment:
   status: unverified
   credibility: 6

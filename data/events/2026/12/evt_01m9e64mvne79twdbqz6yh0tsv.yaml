@@ -18,6 +18,10 @@ sources:
     title: "Russian ballistic missile and drone attack on Ukraine: Air defenses down 50 UAVs overnight"
     published_at: 2026-12-09T07:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261210101557/https://www.ukrinform.net/rubric-ato/4193239-russian-ballistic-missile-and-drone-attack-on-ukraine-air-defenses-down-50-uavs-overnight.html
+        captured_at: 2026-12-10T10:15:57Z
 assessment:
   status: unverified
   credibility: 6

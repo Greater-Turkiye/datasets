@@ -24,6 +24,10 @@ sources:
     title: Russian attack on Mondelēz factory in Sumy region injures one person
     published_at: 2026-12-08T17:28Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209095309/https://www.ukrinform.net/rubric-ato/4193113-russian-attack-on-mondelez-factory-in-sumy-region-injures-one-person.html
+        captured_at: 2026-12-09T09:53:09Z
 assessment:
   status: unverified
   credibility: 6
