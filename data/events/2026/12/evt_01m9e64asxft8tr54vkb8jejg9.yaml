@@ -18,6 +18,10 @@ sources:
     title: Madyar presents NATO with recommendations to strengthen Alliance defence capabilities
     published_at: 2026-12-09T03:34Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261210152808/https://www.ukrinform.net/rubric-ato/4193117-madyar-presents-nato-with-recommendations-to-strengthen-alliance-defence-capabilities.html
+        captured_at: 2026-12-10T15:28:08Z
 assessment:
   status: unverified
   credibility: 6

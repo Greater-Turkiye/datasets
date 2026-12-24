@@ -18,6 +18,10 @@ sources:
     title: Latvian volunteer killed fighting on Ukraine’s front line
     published_at: 2026-12-08T19:21Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261210142659/https://www.ukrinform.net/rubric-ato/4193158-latvian-volunteer-killed-fighting-on-ukraines-front-line.html
+        captured_at: 2026-12-10T14:26:59Z
 assessment:
   status: unverified
   credibility: 6

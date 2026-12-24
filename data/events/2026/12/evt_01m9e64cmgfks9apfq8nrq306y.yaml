@@ -24,6 +24,10 @@ sources:
     title: Russian strike on Zaporizhzhia injures seven
     published_at: 2026-12-09T05:38Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261211063453/https://www.ukrinform.net/rubric-ato/4193222-russian-strike-on-zaporizhzhia-injures-seven.html
+        captured_at: 2026-12-11T06:34:53Z
 assessment:
   status: unverified
   credibility: 6

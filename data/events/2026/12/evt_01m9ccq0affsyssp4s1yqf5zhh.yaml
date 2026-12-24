@@ -24,6 +24,10 @@ sources:
     title: Russian forces strike central Kropyvnytskyi in evening attack
     published_at: 2026-12-08T19:44Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261210115122/https://www.ukrinform.net/rubric-ato/4193160-russian-forces-strike-central-kropyvnytskyi-in-evening-attack.html
+        captured_at: 2026-12-10T11:51:22Z
 assessment:
   status: unverified
   credibility: 6

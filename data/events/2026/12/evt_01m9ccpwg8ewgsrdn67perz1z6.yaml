@@ -18,6 +18,10 @@ sources:
     title: Zelensky discusses development of technology in Ukraine with representatives of ICEYE and Nokia
     published_at: 2026-12-08T18:42Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261210025743/https://www.ukrinform.net/rubric-ato/4193142-zelensky-discusses-development-of-technology-in-ukraine-with-representatives-of-iceye-and-nokia.html
+        captured_at: 2026-12-10T02:57:43Z
 assessment:
   status: unverified
   credibility: 6

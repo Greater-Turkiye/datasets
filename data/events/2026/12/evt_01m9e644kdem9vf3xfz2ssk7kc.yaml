@@ -18,6 +18,10 @@ sources:
     title: "Politico: Armenia, 8 other countries ask NATO to reconsider decision to close their diplomatic missions’ building in Brussels"
     published_at: 2026-12-08T20:16Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209121405/https://news.am/en/news/1080002
+        captured_at: 2026-12-09T12:14:05Z
 assessment:
   status: unverified
   credibility: 6

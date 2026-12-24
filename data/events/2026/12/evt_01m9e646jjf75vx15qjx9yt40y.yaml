@@ -24,6 +24,10 @@ sources:
     title: INIS foils plot to smuggle 400K+ narcotic pills
     published_at: 2026-12-08T22:26Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209201338/https://shafaq.com/en/Security/INIS-foils-plot-to-smuggle-400K-narcotic-pills
+        captured_at: 2026-12-09T20:13:38Z
 assessment:
   status: unverified
   credibility: 6

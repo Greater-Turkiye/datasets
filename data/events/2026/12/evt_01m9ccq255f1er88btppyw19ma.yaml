@@ -18,6 +18,10 @@ sources:
     title: "Operation Whale: Paratroopers describe how they destroyed concrete bunkers and enemy drone operators"
     published_at: 2026-12-08T21:36Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261211154638/https://www.ukrinform.net/rubric-ato/4192932-operation-whale-paratroopers-describe-how-they-destroyed-concrete-bunkers-and-enemy-drone-operators.html
+        captured_at: 2026-12-11T15:46:38Z
 assessment:
   status: unverified
   credibility: 6

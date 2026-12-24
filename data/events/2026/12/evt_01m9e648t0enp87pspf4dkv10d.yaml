@@ -18,6 +18,10 @@ sources:
     title: AI-powered interceptor drone downs Russian Geran-5 for first time in head-on interception in Ukraine
     published_at: 2026-12-09T00:40Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261210081527/https://www.ukrinform.net/rubric-ato/4192989-aipowered-interceptor-drone-downs-russian-geran5-for-first-time-in-headon-interception-in-ukraine.html
+        captured_at: 2026-12-10T08:15:27Z
 assessment:
   status: unverified
   credibility: 6

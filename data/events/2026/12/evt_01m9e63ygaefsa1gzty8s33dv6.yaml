@@ -24,6 +24,10 @@ sources:
     title: Security Council Remains Divided on Iranian Nuclear Issue
     published_at: 2026-12-08T16:23Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261208172546/https://press.un.org/en/2026/sc16527.doc.htm
+        captured_at: 2026-12-08T17:25:46Z
 assessment:
   status: unverified
   credibility: 6
