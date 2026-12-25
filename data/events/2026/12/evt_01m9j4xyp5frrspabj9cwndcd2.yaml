@@ -24,6 +24,10 @@ sources:
     title: Albania Turns to Facial Recognition Tech Amid Anti-Government Protests
     published_at: 2026-12-10T07:03Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218134635/https://balkaninsight.com/2026/12/10/albania-turns-to-facial-recognition-tech-amid-anti-government-protests/bi/
+        captured_at: 2026-12-18T13:46:35Z
 assessment:
   status: unverified
   credibility: 6

@@ -18,6 +18,10 @@ sources:
     title: Paratroopers show how they crossed rivers during Operation Whale
     published_at: 2026-12-10T09:21Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261211110036/https://www.ukrinform.net/rubric-ato/4193696-paratroopers-show-how-they-crossed-rivers-during-operation-whale.html
+        captured_at: 2026-12-11T11:00:36Z
 assessment:
   status: unverified
   credibility: 6

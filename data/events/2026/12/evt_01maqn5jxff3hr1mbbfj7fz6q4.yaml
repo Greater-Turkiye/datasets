@@ -1,0 +1,27 @@
+id: evt_01maqn5jxff3hr1mbbfj7fz6q4
+schema: event/1
+event_type: policy.defense
+title:
+  tr: Kongre'nin 70'ten fazla üyesi, ABD'nin Azerbaycan'a askeri yardım sağlamasına yönelik kısıtlamaların kaldırılmasına karşı çıkıyor
+  en: More than 70 members of Congress oppose lifting restrictions on providing US military aid to Azerbaijan
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-25T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-25T14:30Z
+regions: [caucasus]
+sources:
+  - url: https://news.am/en/news/1083656
+    title: More than 70 members of Congress oppose lifting restrictions on providing US military aid to Azerbaijan
+    published_at: 2026-12-25T14:30Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-arm-newsam-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-arm-newsam-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

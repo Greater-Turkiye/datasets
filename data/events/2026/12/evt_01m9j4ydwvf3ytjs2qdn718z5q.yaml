@@ -18,6 +18,10 @@ sources:
     title: CinC Drapatyi introduces Commander Sukharevskyi to Ukrainian Marines
     published_at: 2026-12-10T09:42Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261211093210/https://www.ukrinform.net/rubric-ato/4193698-cinc-drapatyi-introduces-commander-sukharevskyi-to-ukrainian-marines.html
+        captured_at: 2026-12-11T09:32:10Z
 assessment:
   status: unverified
   credibility: 6

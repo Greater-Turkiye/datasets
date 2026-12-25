@@ -24,6 +24,10 @@ sources:
     title: Russian forces target nursery school in Chernihiv
     published_at: 2026-12-09T20:59Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261215083831/https://www.ukrinform.net/rubric-ato/4193572-russian-forces-target-nursery-school-in-chernihiv.html
+        captured_at: 2026-12-15T08:38:31Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: Rubio Warns Ukraine War May Drag On, Defends Trump’s Russia Strategy
     published_at: 2026-12-09T22:59Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261211182029/https://www.rferl.org/a/rubio-ukraine-war-trump-russia-strategy/33916607.html
+        captured_at: 2026-12-11T18:20:29Z
 assessment:
   status: unverified
   credibility: 6
