@@ -1,0 +1,27 @@
+id: evt_01mapmrpzpern8htf4jd0f6e70
+schema: event/1
+event_type: policy.defense
+title:
+  tr: Türkiye, ABD'den F-35 savaş uçakları almak için Rus S-400 hava savunma sistemlerini Endonezya'ya devredecek
+  en: Turkey to transfer Russian S-400 air defense systems to Indonesia so as to receive US F-35 fighter jets
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-25T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-25T07:19Z
+regions: [black-sea]
+sources:
+  - url: https://news.am/en/news/1083529
+    title: Turkey to transfer Russian S-400 air defense systems to Indonesia so as to receive US F-35 fighter jets
+    published_at: 2026-12-25T07:19Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-arm-newsam-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-arm-newsam-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

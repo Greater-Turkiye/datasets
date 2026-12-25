@@ -18,6 +18,10 @@ sources:
     title: Stressing Need for Israeli Accountability in Middle East, Civil Society Highlights Importance of Palestinian Rights, Two-State Solution in Region
     published_at: 2026-12-09T23:21Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261209235432/https://press.un.org/en/2026/gapal1499.doc.htm
+        captured_at: 2026-12-09T23:54:32Z
 assessment:
   status: unverified
   credibility: 6

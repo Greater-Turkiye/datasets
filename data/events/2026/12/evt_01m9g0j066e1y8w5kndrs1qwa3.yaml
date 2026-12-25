@@ -24,6 +24,10 @@ sources:
     title: Rocket attack hits military factories in Taganrog, with fatalities and injuries reported by media
     published_at: 2026-12-09T19:35Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261210170702/https://www.ukrinform.net/rubric-ato/4193546-rocket-attack-hits-military-factories-in-taganrog-with-fatalities-and-injuries-reported-by-media.html
+        captured_at: 2026-12-10T17:07:02Z
 assessment:
   status: unverified
   credibility: 6

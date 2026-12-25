@@ -18,6 +18,10 @@ sources:
     title: Russian forces seek to advance towards Oskol to threaten Kupiansk from south, spox Trehubov says
     published_at: 2026-12-09T17:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261211051325/https://www.ukrinform.net/rubric-ato/4193514-russian-forces-seek-to-advance-towards-oskol-to-threaten-kupiansk-from-south-spox-trehubov-says.html
+        captured_at: 2026-12-11T05:13:25Z
 assessment:
   status: unverified
   credibility: 6

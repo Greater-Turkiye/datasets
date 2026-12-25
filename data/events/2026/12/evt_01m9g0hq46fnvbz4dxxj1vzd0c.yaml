@@ -24,6 +24,10 @@ sources:
     title: Russian FAB strikes damage 50 buildings in Sloviansk, killing one and injuring several
     published_at: 2026-12-09T17:27Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261212040801/https://www.ukrinform.net/rubric-ato/4193508-russian-fab-strikes-damage-50-buildings-in-sloviansk-killing-one-and-injuring-several.html
+        captured_at: 2026-12-12T04:08:01Z
 assessment:
   status: unverified
   credibility: 6

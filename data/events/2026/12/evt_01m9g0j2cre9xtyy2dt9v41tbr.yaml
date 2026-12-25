@@ -24,6 +24,10 @@ sources:
     title: Russian strike hits car park in Kovel, setting lorries ablaze
     published_at: 2026-12-09T19:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261211045857/https://www.ukrinform.net/rubric-ato/4193552-russian-strike-hits-car-park-in-kovel-setting-lorries-ablaze.html
+        captured_at: 2026-12-11T04:58:57Z
 assessment:
   status: unverified
   credibility: 6

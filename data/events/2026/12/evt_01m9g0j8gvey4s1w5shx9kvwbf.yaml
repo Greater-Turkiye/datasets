@@ -24,6 +24,10 @@ sources:
     title: Two Pakistanis arrested in Baghdad over alleged financial crimes
     published_at: 2026-12-09T22:37Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261212134822/https://shafaq.com/en/Security/Two-Pakistanis-arrested-in-Baghdad-over-alleged-financial-crimes
+        captured_at: 2026-12-12T13:48:22Z
 assessment:
   status: unverified
   credibility: 6
