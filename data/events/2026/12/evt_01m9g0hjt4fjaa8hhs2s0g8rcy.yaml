@@ -18,6 +18,10 @@ sources:
     title: Ukraine's General Staff 'thanks' Gerasimov for misleading Putin and 'conscientious sabotage'
     published_at: 2026-12-09T16:05Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261212101132/https://www.ukrinform.net/rubric-ato/4193470-ukraines-general-staff-thanks-gerasimov-for-misleading-putin-and-conscientious-sabotage.html
+        captured_at: 2026-12-12T10:11:32Z
 assessment:
   status: unverified
   credibility: 6

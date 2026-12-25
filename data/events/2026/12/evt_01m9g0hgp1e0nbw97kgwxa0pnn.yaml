@@ -24,6 +24,10 @@ sources:
     title: Orikhiv remains under Ukrainian control – Zaporizhzhia Regional Military Administration
     published_at: 2026-12-09T15:42Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218062438/https://www.ukrinform.net/rubric-ato/4193466-orikhiv-remains-under-ukrainian-control-zaporizhzhia-regional-military-administration.html
+        captured_at: 2026-12-18T06:24:38Z
 assessment:
   status: unverified
   credibility: 6

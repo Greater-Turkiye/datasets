@@ -24,6 +24,10 @@ sources:
     title: "Ukraine's Underground War: The Battle Through Abandoned Gas Pipelines"
     published_at: 2026-12-09T11:12Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261211230654/https://www.rferl.org/a/inside-ukraine-s-underground-war/33916294.html
+        captured_at: 2026-12-11T23:06:54Z
 assessment:
   status: unverified
   credibility: 6

@@ -1,0 +1,27 @@
+id: evt_01manqwa04f0bb5ry8en2be6ba
+schema: event/1
+event_type: diplomatic.talks
+title:
+  tr: Azerbaycan Dışişleri Bakanı, Ermenistan ve Azerbaycan'ın yakında TRIPP projesi için gerekli olan sınır belirleme çalışmalarına başlayacağını söyledi
+  en: Armenia and Azerbaijan to soon begin border delimitation necessary for TRIPP project, Azerbaijan MFA chief says
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-24T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-24T12:15Z
+regions: [caucasus]
+sources:
+  - url: https://news.am/en/news/1083400
+    title: Armenia and Azerbaijan to soon begin border delimitation necessary for TRIPP project, Azerbaijan MFA chief says
+    published_at: 2026-12-24T12:15Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-arm-newsam-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-arm-newsam-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

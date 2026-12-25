@@ -24,6 +24,10 @@ sources:
     title: Russian drone attacks police car in Kherson region, causing casualties
     published_at: 2026-12-09T10:30Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261210215941/https://www.ukrinform.net/rubric-ato/4193311-russian-drone-attacks-police-car-in-kherson-region-causing-casualties.html
+        captured_at: 2026-12-10T21:59:41Z
 assessment:
   status: unverified
   credibility: 6

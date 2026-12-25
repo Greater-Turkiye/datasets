@@ -18,6 +18,10 @@ sources:
     title: France delivers additional Mirage jets to Ukraine, will speed up SAMP/T missile supplies – Khmara
     published_at: 2026-12-09T14:49Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218062443/https://www.ukrinform.net/rubric-ato/4193444-france-delivers-additional-mirage-jets-to-ukraine-will-speed-up-sampt-missile-supplies-khmara.html
+        captured_at: 2026-12-18T06:24:43Z
 assessment:
   status: unverified
   credibility: 6

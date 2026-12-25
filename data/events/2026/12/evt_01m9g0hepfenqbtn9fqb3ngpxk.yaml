@@ -24,6 +24,10 @@ sources:
     title: Fire breaks out at company supplying Russian defense industry near St. Petersburg – social media
     published_at: 2026-12-09T15:03Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261211145737/https://www.ukrinform.net/rubric-ato/4193447-fire-breaks-out-at-company-supplying-russian-defense-industry-near-st-petersburg-social-media.html
+        captured_at: 2026-12-11T14:57:37Z
 assessment:
   status: unverified
   credibility: 6

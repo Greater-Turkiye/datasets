@@ -18,6 +18,10 @@ sources:
     title: Russian forces launch three ballistic missiles at Zaporizhstal overnight
     published_at: 2026-12-09T11:30Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218062445/https://www.ukrinform.net/rubric-ato/4193318-russian-forces-launch-three-ballistic-missiles-at-zaporizhstal-overnight.html
+        captured_at: 2026-12-18T06:24:45Z
 assessment:
   status: unverified
   credibility: 6

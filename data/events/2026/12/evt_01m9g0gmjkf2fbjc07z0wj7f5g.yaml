@@ -18,6 +18,10 @@ sources:
     title: "Operation Whale: How paratroopers opened up Velykonovosilky sector by liberating one village"
     published_at: 2026-12-09T10:59Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218062446/https://www.ukrinform.net/rubric-ato/4193314-operation-whale-how-paratroopers-opened-up-velykonovosilky-sector-by-liberating-one-village.html
+        captured_at: 2026-12-18T06:24:46Z
 assessment:
   status: unverified
   credibility: 6

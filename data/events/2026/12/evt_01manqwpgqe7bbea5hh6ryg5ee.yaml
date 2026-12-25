@@ -1,0 +1,27 @@
+id: evt_01manqwpgqe7bbea5hh6ryg5ee
+schema: event/1
+event_type: other
+title:
+  tr: "Dünya tarihinde bir ilk: Bir gemi kaptanı yaptırımları ihlal suçlamasıyla mahkemeye çıktı"
+  en: In A Global First, A Ship's Captain Faces Court On Sanctions Busting Charge
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-24T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-24T15:25Z
+regions: [black-sea]
+sources:
+  - url: https://www.rferl.org/a/video-russia-shadow-fleet-trial/33925018.html
+    title: In A Global First, A Ship's Captain Faces Court On Sanctions Busting Charge
+    published_at: 2026-12-24T15:25Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-rferl-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-rferl-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

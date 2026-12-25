@@ -24,6 +24,10 @@ sources:
     title: Russian forces unsuccessfully attempt to infiltrate island zone in Kherson region – marines
     published_at: 2026-12-09T16:23Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261211031332/https://www.ukrinform.net/rubric-ato/4193485-russian-forces-unsuccessfully-attempt-to-infiltrate-island-zone-in-kherson-region-marines.html
+        captured_at: 2026-12-11T03:13:32Z
 assessment:
   status: unverified
   credibility: 6
