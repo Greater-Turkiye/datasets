@@ -18,6 +18,10 @@ sources:
     title: Khartiia commander reveals details of underground Operation Veles on Kupiansk axis
     published_at: 2026-12-11T01:40Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261212152116/https://www.ukrinform.net/rubric-ato/4193753-khartiia-commander-reveals-details-of-underground-operation-veles-on-kupiansk-axis.html
+        captured_at: 2026-12-12T15:21:16Z
 assessment:
   status: unverified
   credibility: 6

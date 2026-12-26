@@ -18,6 +18,10 @@ sources:
     title: "War update: 110 clashes on front lines over past day"
     published_at: 2026-12-11T08:02Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261217031544/https://www.ukrinform.net/rubric-ato/4194068-war-update-110-clashes-on-front-lines-over-past-day.html
+        captured_at: 2026-12-17T03:15:44Z
 assessment:
   status: unverified
   credibility: 6

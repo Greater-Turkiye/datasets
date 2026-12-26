@@ -18,6 +18,10 @@ sources:
     title: "Iran’s repression carries chilling echoes of the response to the Women, Life, Freedom movement: UK Statement at the UN Third Committee"
     published_at: 2026-12-10T21:25Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261210220522/https://www.gov.uk/government/speeches/irans-repression-carries-chilling-echoes-of-the-response-to-the-women-life-freedom-movement-uk-statement-at-the-un-third-committee
+        captured_at: 2026-12-10T22:05:22Z
 assessment:
   status: unverified
   credibility: 6

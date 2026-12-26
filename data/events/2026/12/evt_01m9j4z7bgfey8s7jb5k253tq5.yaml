@@ -18,6 +18,10 @@ sources:
     title: Iraqi police uncover explosives in Al-Awja ahead of families’ return
     published_at: 2026-12-10T14:28Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261226213349/https://shafaq.com/en/Security/Iraqi-police-uncover-explosives-in-Al-Awja-ahead-of-families-return
+        captured_at: 2026-12-26T21:33:49Z
 assessment:
   status: unverified
   credibility: 6
