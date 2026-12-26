@@ -24,6 +24,10 @@ sources:
     title: "Russia's attacks on Ukrainian civilians and threats to diplomatic missions: UK statement to the OSCE"
     published_at: 2026-12-10T14:40Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261212112948/https://www.gov.uk/government/speeches/russias-attacks-on-ukrainian-civilians-and-threats-to-diplomatic-missions-uk-statement-to-the-osce
+        captured_at: 2026-12-12T11:29:48Z
 assessment:
   status: unverified
   credibility: 6

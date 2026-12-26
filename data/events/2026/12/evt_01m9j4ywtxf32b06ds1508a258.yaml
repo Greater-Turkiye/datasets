@@ -24,6 +24,10 @@ sources:
     title: Russian army attacks infrastructure facility in Kryvyi Rih
     published_at: 2026-12-10T12:39Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261212042858/https://www.ukrinform.net/rubric-ato/4193779-russian-army-attacks-infrastructure-facility-in-kryvyi-rih.html
+        captured_at: 2026-12-12T04:28:58Z
 assessment:
   status: unverified
   credibility: 6

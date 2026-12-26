@@ -18,6 +18,10 @@ sources:
     title: Urgent Action Needed to Stop Femicides, North Macedonia Authorities Told
     published_at: 2026-12-10T10:36Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261217181141/https://balkaninsight.com/2026/12/10/urgent-action-needed-to-stop-femicides-north-macedonia-authorities-told/bi/
+        captured_at: 2026-12-17T18:11:41Z
 assessment:
   status: unverified
   credibility: 6

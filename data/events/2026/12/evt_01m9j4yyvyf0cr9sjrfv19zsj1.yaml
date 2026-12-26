@@ -24,6 +24,10 @@ sources:
     title: Russian forces strike central Romny in Sumy region, damaging shops and homes, injuring four
     published_at: 2026-12-10T13:44Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261219005336/https://www.ukrinform.net/rubric-ato/4193812-russian-forces-strike-central-romny-in-sumy-region-damaging-shops-and-homes-injuring-four.html
+        captured_at: 2026-12-19T00:53:36Z
 assessment:
   status: unverified
   credibility: 6

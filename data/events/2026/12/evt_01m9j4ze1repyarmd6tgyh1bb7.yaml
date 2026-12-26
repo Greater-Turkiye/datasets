@@ -18,6 +18,10 @@ sources:
     title: Russia reports missile attack, electronics plant damaged in Oryol region
     published_at: 2026-12-10T15:35Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261213023030/https://www.ukrinform.net/rubric-ato/4193857-russia-reports-missile-attack-electronics-plant-damaged-in-oryol-region.html
+        captured_at: 2026-12-13T02:30:30Z
 assessment:
   status: unverified
   credibility: 6

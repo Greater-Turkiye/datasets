@@ -24,6 +24,10 @@ sources:
     title: Ukraine's General Staff confirms strike on Taganrog plant producing Molniya drones
     published_at: 2026-12-10T12:19Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261219082804/https://www.ukrinform.net/rubric-ato/4193772-ukraines-general-staff-confirms-strike-on-taganrog-plant-producing-molniya-drones.html
+        captured_at: 2026-12-19T08:28:04Z
 assessment:
   status: unverified
   credibility: 6

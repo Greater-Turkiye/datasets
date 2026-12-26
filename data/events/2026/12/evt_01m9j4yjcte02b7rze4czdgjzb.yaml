@@ -24,6 +24,10 @@ sources:
     title: Infrastructure, business hit in overnight Russian attack on Ternopil region, fires reported
     published_at: 2026-12-10T10:40Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261226043758/https://www.ukrinform.net/rubric-ato/4193716-infrastructure-business-hit-in-overnight-russian-attack-on-ternopil-region-fires-reported.html
+        captured_at: 2026-12-26T04:37:58Z
 assessment:
   status: unverified
   credibility: 6

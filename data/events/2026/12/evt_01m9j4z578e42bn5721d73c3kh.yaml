@@ -24,6 +24,10 @@ sources:
     title: "'Victories On Paper': The Gap Between Putin's Battlefield Briefings And Reality On The Ground"
     published_at: 2026-12-10T14:09Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261211210635/https://www.rferl.org/a/russia-ukraine-war-battlefield-front-line-gains/33917015.html
+        captured_at: 2026-12-11T21:06:35Z
 assessment:
   status: unverified
   credibility: 6
