@@ -24,6 +24,10 @@ sources:
     title: Russian strike damages several apartment buildings in Odesa, three injured
     published_at: 2026-12-10T20:19Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261211105837/https://www.ukrinform.net/rubric-ato/4193990-russian-strike-damages-several-apartment-buildings-in-odesa-three-injured.html
+        captured_at: 2026-12-11T10:58:37Z
 assessment:
   status: unverified
   credibility: 6

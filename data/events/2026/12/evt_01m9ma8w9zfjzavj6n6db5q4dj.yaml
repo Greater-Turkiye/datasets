@@ -18,6 +18,10 @@ sources:
     title: Partners must feel responsible for shortage of ballistic missile interceptors – Zelensky
     published_at: 2026-12-10T21:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261214181020/https://www.ukrinform.net/rubric-ato/4193994-partners-must-feel-responsible-for-shortage-of-ballistic-missile-interceptors-zelensky.html
+        captured_at: 2026-12-14T18:10:20Z
 assessment:
   status: unverified
   credibility: 6

@@ -18,6 +18,10 @@ sources:
     title: Military officer explains how effective drone interceptions force Russians to change tactics
     published_at: 2026-12-10T17:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261212195924/https://www.ukrinform.net/rubric-ato/4193903-military-officer-explains-how-effective-drone-interceptions-force-russians-to-change-tactics.html
+        captured_at: 2026-12-12T19:59:24Z
 assessment:
   status: unverified
   credibility: 6

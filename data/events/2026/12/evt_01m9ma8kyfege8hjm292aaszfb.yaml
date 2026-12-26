@@ -24,6 +24,10 @@ sources:
     title: Zelensky says Russia planning to deploy over 40,000 troops in Kaliningrad region
     published_at: 2026-12-10T16:18Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261212091659/https://www.ukrinform.net/rubric-ato/4193889-zelensky-says-russia-planning-to-deploy-over-40000-troops-in-kaliningrad-region.html
+        captured_at: 2026-12-12T09:16:59Z
 assessment:
   status: unverified
   credibility: 6

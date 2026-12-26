@@ -24,6 +24,10 @@ sources:
     title: Russian forces strike Zaporizhzhia, damage homes, shopping mall
     published_at: 2026-12-10T17:21Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261212190220/https://www.ukrinform.net/rubric-ato/4193913-russian-forces-strike-zaporizhzhia-damage-homes-shopping-mall.html
+        captured_at: 2026-12-12T19:02:20Z
 assessment:
   status: unverified
   credibility: 6

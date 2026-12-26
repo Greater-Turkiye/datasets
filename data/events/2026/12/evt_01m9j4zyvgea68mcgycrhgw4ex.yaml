@@ -24,6 +24,10 @@ sources:
     title: Russian strikes hits Kyiv's Southern Bridge
     published_at: 2026-12-10T20:18Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261211193416/https://www.ukrinform.net/rubric-ato/4194000-russian-strikes-hits-kyivs-southern-bridge.html
+        captured_at: 2026-12-11T19:34:16Z
 assessment:
   status: unverified
   credibility: 6
