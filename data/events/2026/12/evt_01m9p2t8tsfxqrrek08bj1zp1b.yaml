@@ -24,6 +24,10 @@ sources:
     title: Russian missile strike on farm in Kherson region kills three
     published_at: 2026-12-11T12:45Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261212130009/https://www.ukrinform.net/rubric-ato/4194246-russian-missile-strike-on-farm-in-kherson-region-kills-three.html
+        captured_at: 2026-12-12T13:00:09Z
 assessment:
   status: unverified
   credibility: 6

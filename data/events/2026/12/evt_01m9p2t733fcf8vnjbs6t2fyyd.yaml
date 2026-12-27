@@ -18,6 +18,10 @@ sources:
     title: Ukraine’s Defense Forces strike Russian plant producing components for Iskander missiles
     published_at: 2026-12-11T12:30Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261212143355/https://www.ukrinform.net/rubric-ato/4194244-ukraines-defense-forces-strike-russian-plant-producing-components-for-iskander-missiles.html
+        captured_at: 2026-12-12T14:33:55Z
 assessment:
   status: unverified
   credibility: 6

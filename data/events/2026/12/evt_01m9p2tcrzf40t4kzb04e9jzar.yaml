@@ -24,6 +24,10 @@ sources:
     title: Critical infrastructure damaged in Russian attack on Cherkasy region, teenager injured
     published_at: 2026-12-11T13:43Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261212211815/https://www.ukrinform.net/rubric-ato/4194287-critical-infrastructure-damaged-in-russian-attack-on-cherkasy-region-teenager-injured.html
+        captured_at: 2026-12-12T21:18:15Z
 assessment:
   status: unverified
   credibility: 6

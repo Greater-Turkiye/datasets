@@ -18,6 +18,10 @@ sources:
     title: Russian forces launch nearly 90 attacks at Zaporizhstal since full-scale invasion, killing 13 employees
     published_at: 2026-12-11T13:02Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261214025608/https://www.ukrinform.net/rubric-ato/4194257-russian-forces-launch-nearly-90-attacks-at-zaporizhstal-since-fullscale-invasion-killing-13-employees.html
+        captured_at: 2026-12-14T02:56:08Z
 assessment:
   status: unverified
   credibility: 6

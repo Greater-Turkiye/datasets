@@ -18,6 +18,10 @@ sources:
     title: Ukrainian forces strike Novatek-Ust-Luga refinery in Russia's Leningrad region
     published_at: 2026-12-11T15:43Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261213105717/https://www.ukrinform.net/rubric-ato/4194334-ukrainian-forces-strike-novatekustluga-refinery-in-russias-leningrad-region.html
+        captured_at: 2026-12-13T10:57:17Z
 assessment:
   status: unverified
   credibility: 6
