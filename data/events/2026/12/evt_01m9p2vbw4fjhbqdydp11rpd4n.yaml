@@ -24,6 +24,10 @@ sources:
     title: Russian forces claim advances in Kharkiv region in areas where they have never been – military
     published_at: 2026-12-12T00:27Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261213192245/https://www.ukrinform.net/rubric-ato/4194168-russian-forces-claim-advances-in-kharkiv-region-in-areas-where-they-have-never-been-military.html
+        captured_at: 2026-12-13T19:22:45Z
 assessment:
   status: unverified
   credibility: 6

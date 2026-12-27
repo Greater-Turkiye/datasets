@@ -18,6 +18,10 @@ sources:
     title: Russians launch over 60 attacks on Ukrainian regions in one day – Interior Ministry
     published_at: 2026-12-11T20:55Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261212192010/https://www.ukrinform.net/rubric-ato/4194430-russians-launch-over-60-attacks-on-ukrainian-regions-in-one-day-interior-ministry.html
+        captured_at: 2026-12-12T19:20:10Z
 assessment:
   status: unverified
   credibility: 6

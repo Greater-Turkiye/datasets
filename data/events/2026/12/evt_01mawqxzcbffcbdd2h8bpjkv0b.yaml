@@ -1,0 +1,27 @@
+id: evt_01mawqxzcbffcbdd2h8bpjkv0b
+schema: event/1
+event_type: kinetic.drone-strike
+title:
+  tr: Zelenski'ye göre Rusya bir hafta içinde Ukrayna'ya 87 füze, 1.750'den fazla İHA ve yaklaşık 1.000 güdümlü bomba attı
+  en: Russia launches 87 Missiles, more than 1,750 drones and nearly 1,000 guided bombs at Ukraine in a week – Zelensky
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-27T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-27T11:44Z
+regions: [black-sea]
+sources:
+  - url: https://www.ukrinform.net/rubric-ato/4199316-russia-launches-87-missiles-more-than-1750-drones-and-nearly-1000-guided-bombs-at-ukraine-in-a-week-zelensky.html
+    title: Russia launches 87 Missiles, more than 1,750 drones and nearly 1,000 guided bombs at Ukraine in a week – Zelensky
+    published_at: 2026-12-27T11:44Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-ukr-ukrinform-war-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-ukr-ukrinform-war-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

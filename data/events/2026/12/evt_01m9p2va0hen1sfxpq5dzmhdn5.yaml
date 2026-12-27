@@ -18,6 +18,10 @@ sources:
     title: Sudan’s War Strains Chad as Armed Groups Step Up Attacks in Lake Chad Basin, Security Council Hears
     published_at: 2026-12-11T22:54Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261211231356/https://press.un.org/en/2026/sc16537.doc.htm
+        captured_at: 2026-12-11T23:13:56Z
 assessment:
   status: unverified
   credibility: 6

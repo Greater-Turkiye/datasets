@@ -18,6 +18,10 @@ sources:
     title: Estonia Warns Russia's Shadow War Is No Longer Just An Eastern Flank Problem
     published_at: 2026-12-12T07:18Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218162151/https://www.rferl.org/a/estonia-minister-taro-russia-sabotage-europe/33918143.html
+        captured_at: 2026-12-18T16:21:51Z
 assessment:
   status: unverified
   credibility: 6

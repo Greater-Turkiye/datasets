@@ -24,6 +24,10 @@ sources:
     title: Commentary by Aide to the President of Russia Yury Ushakov following a telephone conversation between Vladimir Putin and US President Donald Trump
     published_at: 2026-12-11T16:30Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261213090003/http://en.kremlin.ru/events/president/news/81523
+        captured_at: 2026-12-13T09:00:03Z
 assessment:
   status: unverified
   credibility: 6

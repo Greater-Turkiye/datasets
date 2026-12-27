@@ -18,6 +18,10 @@ sources:
     title: Enemy loses interest in a target if its drones are effectively shot down – Ukrainian Air Assault Forces officer
     published_at: 2026-12-11T19:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261213203450/https://www.ukrinform.net/rubric-ato/4194398-enemy-loses-interest-in-a-target-if-its-drones-are-effectively-shot-down-ukrainian-air-assault-forces-officer.html
+        captured_at: 2026-12-13T20:34:50Z
 assessment:
   status: unverified
   credibility: 6

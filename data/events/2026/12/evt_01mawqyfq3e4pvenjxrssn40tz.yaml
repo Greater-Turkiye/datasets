@@ -1,0 +1,27 @@
+id: evt_01mawqyfq3e4pvenjxrssn40tz
+schema: event/1
+event_type: kinetic.missile-strike
+title:
+  tr: Ukrayna'nın kendi balistik füzeleri ilk kez Rus askeri tesisini vurdu - Zelenski
+  en: Ukraine’s own ballistic missiles strike Russian military facility for first time – Zelensky
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-27T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-27T13:45Z
+regions: [black-sea]
+sources:
+  - url: https://www.ukrinform.net/rubric-ato/4199355-ukraines-own-ballistic-missiles-strike-russian-military-facility-for-first-time-zelensky.html
+    title: Ukraine’s own ballistic missiles strike Russian military facility for first time – Zelensky
+    published_at: 2026-12-27T13:45Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-ukr-ukrinform-war-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-ukr-ukrinform-war-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

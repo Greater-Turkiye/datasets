@@ -24,6 +24,10 @@ sources:
     title: Trump Discusses Holiday Truce With Putin, Zelenskyy As Russian Strikes Kill Dozens In Ukraine
     published_at: 2026-12-11T18:32Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261214020152/https://www.rferl.org/a/ukrainian-general-killed-kyiv-car-explosion-trump-putin-holiday-ceasefire/33918073.html
+        captured_at: 2026-12-14T02:01:52Z
 assessment:
   status: unverified
   credibility: 6

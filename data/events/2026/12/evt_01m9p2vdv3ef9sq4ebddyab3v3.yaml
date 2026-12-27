@@ -24,6 +24,10 @@ sources:
     title: Pletenchuk casts doubt on Putin’s timeline for restoring Kerch Bridge
     published_at: 2026-12-12T01:33Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261217111638/https://www.ukrinform.net/rubric-ato/4194201-pletenchuk-casts-doubt-on-putins-timeline-for-restoring-kerch-bridge.html
+        captured_at: 2026-12-17T11:16:38Z
 assessment:
   status: unverified
   credibility: 6
