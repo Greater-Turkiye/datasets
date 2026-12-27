@@ -18,6 +18,10 @@ sources:
     title: Security Council, 10294th Meeting (PM) Syria
     published_at: 2026-12-10T23:08Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261211205420/https://press.un.org/en/blog/sc16538
+        captured_at: 2026-12-11T20:54:20Z
 assessment:
   status: unverified
   credibility: 6

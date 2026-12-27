@@ -18,6 +18,10 @@ sources:
     title: Air defenses down 34 missiles, 130 drones in Russian overnight attack on Ukraine
     published_at: 2026-12-11T11:19Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261212134405/https://www.ukrinform.net/rubric-ato/4194191-air-defenses-down-34-missiles-130-drones-in-russian-overnight-attack-on-ukraine.html
+        captured_at: 2026-12-12T13:44:05Z
 assessment:
   status: unverified
   credibility: 6

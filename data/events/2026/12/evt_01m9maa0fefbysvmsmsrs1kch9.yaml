@@ -24,6 +24,10 @@ sources:
     title: Russian invaders drop seven guided aerial bombs on Kherson CHP plant
     published_at: 2026-12-11T08:48Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261212044026/https://www.ukrinform.net/rubric-ato/4194087-russian-invaders-drop-seven-guided-aerial-bombs-on-kherson-chp-plant.html
+        captured_at: 2026-12-12T04:40:26Z
 assessment:
   status: unverified
   credibility: 6

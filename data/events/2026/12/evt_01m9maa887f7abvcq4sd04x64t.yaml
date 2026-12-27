@@ -24,6 +24,10 @@ sources:
     title: Russian forces attack industrial facilities in Chernihiv region, killing woman
     published_at: 2026-12-11T09:40Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261212141619/https://www.ukrinform.net/rubric-ato/4194129-russian-forces-attack-industrial-facilities-in-chernihiv-region-killing-woman.html
+        captured_at: 2026-12-12T14:16:19Z
 assessment:
   status: unverified
   credibility: 6

@@ -18,6 +18,10 @@ sources:
     title: "UK condemns Russian disinformation and reaffirms support for Ukraine: UK statement to the OSCE"
     published_at: 2026-12-11T08:42Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261219001436/https://www.gov.uk/government/speeches/uk-condemns-russian-disinformation-and-reaffirms-support-for-ukraine-uk-statement-to-the-osce
+        captured_at: 2026-12-19T00:14:36Z
 assessment:
   status: unverified
   credibility: 6

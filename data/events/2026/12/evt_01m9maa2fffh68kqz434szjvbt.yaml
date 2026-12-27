@@ -18,6 +18,10 @@ sources:
     title: Russian overnight attack damages shopping mall, cultural venue, apartment building in Kryvyi Rih
     published_at: 2026-12-11T09:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261212154005/https://www.ukrinform.net/rubric-ato/4194084-russian-overnight-attack-damages-shopping-mall-cultural-venue-apartment-building-in-kryvyi-rih.html
+        captured_at: 2026-12-12T15:40:05Z
 assessment:
   status: unverified
   credibility: 6

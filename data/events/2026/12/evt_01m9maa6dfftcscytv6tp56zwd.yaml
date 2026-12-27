@@ -24,6 +24,10 @@ sources:
     title: Russian forces take operational pause in Kharkiv region amid heavy losses – military
     published_at: 2026-12-11T09:20Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261214042332/https://www.ukrinform.net/rubric-ato/4194125-russian-forces-take-operational-pause-in-kharkiv-region-amid-heavy-losses-military.html
+        captured_at: 2026-12-14T04:23:32Z
 assessment:
   status: unverified
   credibility: 6

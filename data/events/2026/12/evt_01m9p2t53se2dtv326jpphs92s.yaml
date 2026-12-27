@@ -24,10 +24,18 @@ sources:
     title: Russian forces strike minibus in Zaporizhzhia, killing five, injuring seven
     published_at: 2026-12-11T12:12Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261212130245/https://www.ukrinform.net/rubric-ato/4194232-russian-forces-strike-minibus-in-zaporizhzhia-killing-five-injuring-seven.html
+        captured_at: 2026-12-12T13:02:45Z
   - url: https://www.ukrinform.net/rubric-ato/4194317-russian-forces-strike-bus-in-zaporizhzhia-killing-20-injuring-11.html
     title: Russian forces strike bus in Zaporizhzhia, killing 20, injuring 11
     published_at: 2026-12-11T14:59Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261217132735/https://www.ukrinform.net/rubric-ato/4194317-russian-forces-strike-bus-in-zaporizhzhia-killing-20-injuring-11.html
+        captured_at: 2026-12-17T13:27:35Z
   - url: https://www.ukrinform.net/rubric-ato/4194399-russian-forces-attack-zaporizhzhia-injuring-seven-including-child.html
     title: Russian forces attack Zaporizhzhia, injuring seven, including child
     published_at: 2026-12-11T18:33Z

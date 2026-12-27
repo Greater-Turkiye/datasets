@@ -24,6 +24,10 @@ sources:
     title: Civilian harm in Ukraine at highest level since early 2022, new report finds
     published_at: 2026-12-09T12:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261226212516/https://news.un.org/feed/view/en/story/2026/12/1168969
+        captured_at: 2026-12-26T21:25:16Z
 assessment:
   status: unverified
   credibility: 6

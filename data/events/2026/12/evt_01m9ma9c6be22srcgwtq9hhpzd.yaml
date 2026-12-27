@@ -24,6 +24,10 @@ sources:
     title: Three killed, nine injured in Russian attacks on Dnipro and region
     published_at: 2026-12-11T07:25Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261226214106/https://www.ukrinform.net/rubric-ato/4194061-three-killed-nine-injured-in-russian-attacks-on-dnipro-and-region.html
+        captured_at: 2026-12-26T21:41:06Z
 assessment:
   status: unverified
   credibility: 6
