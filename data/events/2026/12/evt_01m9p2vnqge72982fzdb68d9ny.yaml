@@ -18,6 +18,10 @@ sources:
     title: Ukraine reports 131 frontline clashes in 24 hours, with Pokrovsk sector remaining hottest spot
     published_at: 2026-12-12T07:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261219190811/https://www.ukrinform.net/rubric-ato/4194482-ukraine-reports-131-frontline-clashes-in-24-hours-with-pokrovsk-sector-remaining-hottest-spot.html
+        captured_at: 2026-12-19T19:08:11Z
 assessment:
   status: unverified
   credibility: 6

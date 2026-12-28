@@ -24,6 +24,10 @@ sources:
     title: Russian drone strike on parking lot in Dnipro injures three
     published_at: 2026-12-12T09:35Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261214090434/https://www.ukrinform.net/rubric-ato/4194508-russian-drone-strike-on-parking-lot-in-dnipro-injures-three.html
+        captured_at: 2026-12-14T09:04:34Z
 assessment:
   status: unverified
   credibility: 6

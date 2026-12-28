@@ -24,6 +24,10 @@ sources:
     title: Russian forces strike Zaporizhzhia again, causing casualties
     published_at: 2026-12-12T13:30Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261213054923/https://www.ukrinform.net/rubric-ato/4194572-russian-forces-strike-zaporizhzhia-again-causing-casualties.html
+        captured_at: 2026-12-13T05:49:23Z
 assessment:
   status: unverified
   credibility: 6

@@ -18,6 +18,10 @@ sources:
     title: Russian attack damages 36 private homes in Kropyvnytskyi
     published_at: 2026-12-12T13:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261213133818/https://www.ukrinform.net/rubric-ato/4194574-russian-attack-damages-36-private-homes-in-kropyvnytskyi.html
+        captured_at: 2026-12-13T13:38:18Z
 assessment:
   status: unverified
   credibility: 6

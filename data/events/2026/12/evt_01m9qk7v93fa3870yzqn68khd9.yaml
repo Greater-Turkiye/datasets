@@ -18,6 +18,10 @@ sources:
     title: Putin misjudged Ukraine’s resilience and limits of Russia’s power – Turkish expert
     published_at: 2026-12-12T10:20Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261214075859/https://www.ukrinform.net/rubric-ato/4194520-putin-misjudged-ukraines-resilience-and-limits-of-russias-power-turkish-expert.html
+        captured_at: 2026-12-14T07:58:59Z
 assessment:
   status: unverified
   credibility: 6

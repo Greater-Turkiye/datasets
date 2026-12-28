@@ -18,6 +18,10 @@ sources:
     title: More than 1,500 new weapon types introduced into armed forces this year, Zaits says
     published_at: 2026-12-12T14:28Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261214084708/https://www.ukrinform.net/rubric-ato/4194575-more-than-1500-new-weapon-types-introduced-into-armed-forces-this-year-zaits-says.html
+        captured_at: 2026-12-14T08:47:08Z
 assessment:
   status: unverified
   credibility: 6

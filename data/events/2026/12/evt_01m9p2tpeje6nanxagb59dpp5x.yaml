@@ -24,6 +24,10 @@ sources:
     title: Ukrainian Military Officers Among The Dead After Explosion In Kyiv
     published_at: 2026-12-11T17:21Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261214004941/https://www.rferl.org/a/ukraine-explosion-kyiv-military-officers/33918069.html
+        captured_at: 2026-12-14T00:49:41Z
 assessment:
   status: unverified
   credibility: 6

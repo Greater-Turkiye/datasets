@@ -24,6 +24,10 @@ sources:
     title: Death toll in Russian strikes on public transport in Zaporizhzhia rises to 27
     published_at: 2026-12-12T09:17Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261214103334/https://www.ukrinform.net/rubric-ato/4194503-death-toll-in-russian-strikes-on-public-transport-in-zaporizhzhia-rises-to-27.html
+        captured_at: 2026-12-14T10:33:34Z
 assessment:
   status: unverified
   credibility: 6

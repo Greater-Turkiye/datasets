@@ -1,0 +1,27 @@
+id: evt_01maxfgh22e2wax3pp1c7p5w6w
+schema: event/1
+event_type: kinetic.attack
+title:
+  tr: Belarus'taki Rus askerlerinin sayısı, küçük bir taarruz gücü oluşturmak için bile çok az - Sınır Muhafızları sözcüsü
+  en: Too few Russian troops in Belarus to form even a small strike force – Border Guard spokesperson
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-28T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-28T01:33Z
+regions: [black-sea]
+sources:
+  - url: https://www.ukrinform.net/rubric-ato/4199325-too-few-russian-troops-in-belarus-to-form-even-a-small-strike-force-border-guard-spokesperson.html
+    title: Too few Russian troops in Belarus to form even a small strike force – Border Guard spokesperson
+    published_at: 2026-12-28T01:33Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-ukr-ukrinform-war-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-ukr-ukrinform-war-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

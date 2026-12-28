@@ -24,6 +24,10 @@ sources:
     title: Ukraine strikes Russian plant supplying electronics for Iskander and Kinzhal missiles
     published_at: 2026-12-12T12:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261217145806/https://www.ukrinform.net/rubric-ato/4194559-ukraine-strikes-russian-plant-supplying-electronics-for-iskander-and-kinzhal-missiles.html
+        captured_at: 2026-12-17T14:58:06Z
 assessment:
   status: unverified
   credibility: 6
