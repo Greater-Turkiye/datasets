@@ -18,6 +18,10 @@ sources:
     title: US Aegis Ashore Missile Defense System Romania holds change of command
     published_at: 2026-12-11T17:30Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261228044645/https://www.c6f.navy.mil/Press-Room/News/Article/4673962/us-aegis-ashore-missile-defense-system-romania-holds-change-of-command/
+        captured_at: 2026-12-28T04:46:45Z
 assessment:
   status: unverified
   credibility: 6

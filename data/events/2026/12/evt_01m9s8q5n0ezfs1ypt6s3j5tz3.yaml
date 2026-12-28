@@ -24,6 +24,10 @@ sources:
     title: Russian attacks damage petrol stations and private homes in Kharkiv region
     published_at: 2026-12-13T10:27Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261214235247/https://www.ukrinform.net/rubric-ato/4194741-russian-attacks-damage-petrol-stations-and-private-homes-in-kharkiv-region.html
+        captured_at: 2026-12-14T23:52:47Z
 assessment:
   status: unverified
   credibility: 6

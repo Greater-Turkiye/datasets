@@ -24,6 +24,10 @@ sources:
     title: Russian strike on Kherson CHP plant leaves around 26,000 residents without heating
     published_at: 2026-12-13T15:25Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261215202746/https://www.ukrinform.net/rubric-ato/4194832-russian-strike-on-kherson-chp-plant-leaves-around-26000-residents-without-heating.html
+        captured_at: 2026-12-15T20:27:46Z
 assessment:
   status: unverified
   credibility: 6

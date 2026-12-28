@@ -24,6 +24,10 @@ sources:
     title: Russian drone strikes energy facility in Ternopil region
     published_at: 2026-12-13T09:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261224125845/https://www.ukrinform.net/rubric-ato/4194736-russian-drone-strikes-energy-facility-in-ternopil-region.html
+        captured_at: 2026-12-24T12:58:45Z
 assessment:
   status: unverified
   credibility: 6

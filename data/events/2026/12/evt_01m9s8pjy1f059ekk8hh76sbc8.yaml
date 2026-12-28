@@ -18,6 +18,10 @@ sources:
     title: Ukraine is monitoring Russian troop levels for 2027, Zaits says
     published_at: 2026-12-13T02:30Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261214071854/https://www.ukrinform.net/rubric-ato/4194601-ukraine-is-monitoring-russian-troop-levels-for-2027-zaits-says.html
+        captured_at: 2026-12-14T07:18:54Z
 assessment:
   status: unverified
   credibility: 6

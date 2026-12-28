@@ -24,6 +24,10 @@ sources:
     title: Drone attacks damage heating facility in Mykolaiv region, two civilians injured
     published_at: 2026-12-13T07:01Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261214160916/https://www.ukrinform.net/rubric-ato/4194680-drone-attacks-damage-heating-facility-in-mykolaiv-region-two-civilians-injured.html
+        captured_at: 2026-12-14T16:09:16Z
 assessment:
   status: unverified
   credibility: 6

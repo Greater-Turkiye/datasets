@@ -1,0 +1,27 @@
+id: evt_01maymmstzfzevcek8y18jjxg1
+schema: event/1
+event_type: kinetic.drone-strike
+title:
+  tr: Romanya'nın Enerji Sorunu Varlıklardan Değil, Riskten Kaynaklanıyor
+  en: Romania’s Energy Problem Isn’t About Assets, But Exposure
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-28T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-28T06:47Z
+regions: [balkans]
+sources:
+  - url: https://balkaninsight.com/2026/12/28/romanias-energy-problem-isnt-about-assets-but-exposure/bi/
+    title: Romania’s Energy Problem Isn’t About Assets, But Exposure
+    published_at: 2026-12-28T06:47Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-bih-balkaninsight. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-bih-balkaninsight. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

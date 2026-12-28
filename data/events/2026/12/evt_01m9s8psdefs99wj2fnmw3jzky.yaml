@@ -18,6 +18,10 @@ sources:
     title: Air defenses down 80 drones as Russia attacks Ukraine overnight
     published_at: 2026-12-13T06:23Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261213173459/https://www.ukrinform.net/rubric-ato/4194676-air-defenses-down-80-drones-as-russia-attacks-ukraine-overnight.html
+        captured_at: 2026-12-13T17:34:59Z
 assessment:
   status: unverified
   credibility: 6
