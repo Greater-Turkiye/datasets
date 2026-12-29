@@ -24,6 +24,10 @@ sources:
     title: Russian drone strikes shopping centre car park in Sumy, injuring two people
     published_at: 2026-12-13T18:59Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261224145649/https://www.ukrinform.net/rubric-ato/4194868-russian-drone-strikes-shopping-centre-car-park-in-sumy-injuring-two-people.html
+        captured_at: 2026-12-24T14:56:49Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: Russian attacks injure two people and damage power facility in Dnipropetrovsk region
     published_at: 2026-12-13T17:54Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261222050140/https://www.ukrinform.net/rubric-ato/4194860-russian-attacks-injure-two-people-and-damage-power-facility-in-dnipropetrovsk-region.html
+        captured_at: 2026-12-22T05:01:40Z
 assessment:
   status: unverified
   credibility: 6

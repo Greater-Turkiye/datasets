@@ -18,6 +18,10 @@ sources:
     title: Cyberattack hits Ukrainian defence company's factory in Germany during first week of operation
     published_at: 2026-12-13T18:33Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218162315/https://www.ukrinform.net/rubric-ato/4194863-cyberattack-hits-ukrainian-defence-companys-factory-in-germany-during-first-week-of-operation.html
+        captured_at: 2026-12-18T16:23:15Z
 assessment:
   status: unverified
   credibility: 6

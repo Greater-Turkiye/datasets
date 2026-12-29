@@ -24,6 +24,10 @@ sources:
     title: Russian forces strike logistics company office near Dnipro, sparking fire
     published_at: 2026-12-13T20:34Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218161434/https://www.ukrinform.net/rubric-ato/4194876-russian-forces-strike-logistics-company-office-near-dnipro-sparking-fire.html
+        captured_at: 2026-12-18T16:14:34Z
 assessment:
   status: unverified
   credibility: 6

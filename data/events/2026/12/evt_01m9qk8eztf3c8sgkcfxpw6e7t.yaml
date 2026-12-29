@@ -24,6 +24,10 @@ sources:
     title: Iraqi police report 95+ arrests across three provinces
     published_at: 2026-12-12T19:53Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261229013259/https://shafaq.com/en/Security/Iraqi-police-report-95-arrests-across-three-provinces
+        captured_at: 2026-12-29T01:32:59Z
 assessment:
   status: unverified
   credibility: 6

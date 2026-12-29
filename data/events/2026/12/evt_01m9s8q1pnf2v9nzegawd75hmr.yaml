@@ -24,6 +24,10 @@ sources:
     title: Russian forces seeking to expand ‘gray zone’ in Kharkiv region – military
     published_at: 2026-12-13T09:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261228154449/https://www.ukrinform.net/rubric-ato/4194719-russian-forces-seeking-to-expand-gray-zone-in-kharkiv-region-military.html
+        captured_at: 2026-12-28T15:44:49Z
 assessment:
   status: unverified
   credibility: 6

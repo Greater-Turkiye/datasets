@@ -18,6 +18,10 @@ sources:
     title: FM Sybiha urges world to step up efforts to counter Russia’s recruitment of foreigners for war
     published_at: 2026-12-13T20:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261214060125/https://www.ukrinform.net/rubric-ato/4194878-fm-sybiha-urges-world-to-step-up-efforts-to-counter-russias-recruitment-of-foreigners-for-war.html
+        captured_at: 2026-12-14T06:01:25Z
 assessment:
   status: unverified
   credibility: 6

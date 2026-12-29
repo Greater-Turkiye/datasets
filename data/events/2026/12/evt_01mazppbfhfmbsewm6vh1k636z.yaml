@@ -1,0 +1,27 @@
+id: evt_01mazppbfhfmbsewm6vh1k636z
+schema: event/1
+event_type: diplomatic.statement
+title:
+  tr: ABD, Küba'ya karşı yeni bir cephe açtı ve Rusya, Çin ve İran ile ilişkilerin riskleri artırması nedeniyle daha fazla eylem uyarısında bulundu
+  en: US Opens New Front Against Cuba, Warning Of More Action As Russia, China, Iran Ties Raise Stakes
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-28T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-28T21:41Z
+regions: [iran]
+sources:
+  - url: https://www.rferl.org/a/us-cuba-strikes-trump-russia-china-iran/33929518.html
+    title: US Opens New Front Against Cuba, Warning Of More Action As Russia, China, Iran Ties Raise Stakes
+    published_at: 2026-12-28T21:41Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-rferl-iran-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-rferl-iran-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

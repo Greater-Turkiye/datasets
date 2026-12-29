@@ -24,6 +24,10 @@ sources:
     title: Russian attacks on Dnipropetrovsk region leave one person killed, four injured
     published_at: 2026-12-12T18:34Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261229013211/https://www.ukrinform.net/rubric-ato/4194634-russian-attacks-on-dnipropetrovsk-region-leave-one-person-killed-four-injured.html
+        captured_at: 2026-12-29T01:32:11Z
 assessment:
   status: unverified
   credibility: 6

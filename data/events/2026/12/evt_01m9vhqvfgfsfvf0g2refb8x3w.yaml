@@ -24,6 +24,10 @@ sources:
     title: Chemical plant catches fire in Russia's Voronezh after drone attack – media
     published_at: 2026-12-14T05:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261220070211/https://www.ukrinform.net/rubric-ato/4194893-chemical-plant-catches-fire-in-russias-voronezh-after-drone-attack-media.html
+        captured_at: 2026-12-20T07:02:11Z
 assessment:
   status: unverified
   credibility: 6
