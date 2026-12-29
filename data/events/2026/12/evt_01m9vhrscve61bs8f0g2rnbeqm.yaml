@@ -18,6 +18,10 @@ sources:
     title: Iraqi intelligence intercepts balloon carrying 20K+ Captagon pills
     published_at: 2026-12-14T09:38Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261229144335/https://shafaq.com/en/Security/Iraqi-intelligence-intercepts-balloon-carrying-20K-Captagon-pills
+        captured_at: 2026-12-29T14:43:35Z
 assessment:
   status: unverified
   credibility: 6

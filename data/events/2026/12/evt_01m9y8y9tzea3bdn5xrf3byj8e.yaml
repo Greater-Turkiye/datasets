@@ -18,6 +18,10 @@ sources:
     title: Land Forces deploying helicopters to counter Russian Shahed drones
     published_at: 2026-12-14T12:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261216090415/https://www.ukrinform.net/rubric-ato/4195031-land-forces-deploying-helicopters-to-counter-russian-shahed-drones.html
+        captured_at: 2026-12-16T09:04:15Z
 assessment:
   status: unverified
   credibility: 6

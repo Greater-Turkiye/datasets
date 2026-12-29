@@ -18,6 +18,10 @@ sources:
     title: Ukrainian Land Forces operating underground training facilities with autonomous power supply
     published_at: 2026-12-14T11:21Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218161531/https://www.ukrinform.net/rubric-ato/4195021-ukrainian-land-forces-operating-underground-training-facilities-with-autonomous-power-supply.html
+        captured_at: 2026-12-18T16:15:31Z
 assessment:
   status: unverified
   credibility: 6

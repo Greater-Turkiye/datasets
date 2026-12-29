@@ -24,6 +24,10 @@ sources:
     title: Latest EU Sanctions Package On Moscow Targets Russian Sports Teams
     published_at: 2026-12-14T12:17Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218161307/https://www.rferl.org/a/eu-sanctions-package-russia-sports-teams/33919446.html
+        captured_at: 2026-12-18T16:13:07Z
 assessment:
   status: unverified
   credibility: 6

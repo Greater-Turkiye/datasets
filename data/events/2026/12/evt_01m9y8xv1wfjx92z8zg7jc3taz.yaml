@@ -18,6 +18,10 @@ sources:
     title: Ukrainian Defense Forces strike Russian Iskander missile system
     published_at: 2026-12-14T11:40Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261217150452/https://www.ukrinform.net/rubric-ato/4195025-ukrainian-defense-forces-strike-russian-iskander-missile-system.html
+        captured_at: 2026-12-17T15:04:52Z
 assessment:
   status: unverified
   credibility: 6

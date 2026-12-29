@@ -18,6 +18,10 @@ sources:
     title: Armenia’s Pashinyan arrives in US on working visit
     published_at: 2026-12-14T04:11Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261229143456/https://news.am/en/news/1081126
+        captured_at: 2026-12-29T14:34:56Z
 assessment:
   status: unverified
   credibility: 6

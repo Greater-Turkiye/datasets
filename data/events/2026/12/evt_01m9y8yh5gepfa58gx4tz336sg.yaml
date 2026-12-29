@@ -18,6 +18,10 @@ sources:
     title: Zelensky says U.S. delaying delivery of interceptors for NASAMS as well as Patriot systems
     published_at: 2026-12-14T12:59Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261217081244/https://www.ukrinform.net/rubric-ato/4195052-zelensky-says-us-delaying-delivery-of-interceptors-for-nasams-as-well-as-patriot-systems.html
+        captured_at: 2026-12-17T08:12:44Z
 assessment:
   status: unverified
   credibility: 6

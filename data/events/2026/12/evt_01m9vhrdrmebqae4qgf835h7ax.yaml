@@ -18,6 +18,10 @@ sources:
     title: CENTCOM dismisses Iran's claim of explosions on 5 tankers in Hormuz strait
     published_at: 2026-12-14T08:07Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261229143818/https://news.am/en/news/1081154
+        captured_at: 2026-12-29T14:38:18Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: Russian forces keep trying to advance toward Zaporizhzhia via three settlements – military
     published_at: 2026-12-14T10:41Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218171806/https://www.ukrinform.net/rubric-ato/4195004-russian-forces-keep-trying-to-advance-toward-zaporizhzhia-via-three-settlements-military.html
+        captured_at: 2026-12-18T17:18:06Z
 assessment:
   status: unverified
   credibility: 6
