@@ -24,6 +24,10 @@ sources:
     title: Russian attack damages over ten houses, power line in Uman, two people injured
     published_at: 2026-12-14T06:28Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261220171800/https://www.ukrinform.net/rubric-ato/4194905-russian-attack-damages-over-ten-houses-power-line-in-uman-two-people-injured.html
+        captured_at: 2026-12-20T17:18:00Z
 assessment:
   status: unverified
   credibility: 6

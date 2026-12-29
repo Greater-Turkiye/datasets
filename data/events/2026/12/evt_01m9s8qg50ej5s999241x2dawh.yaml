@@ -24,6 +24,10 @@ sources:
     title: Russian strike on medical facility in Zaporizhzhia injures five
     published_at: 2026-12-13T16:12Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261214183924/https://www.ukrinform.net/rubric-ato/4194844-russian-strike-on-medical-facility-in-zaporizhzhia-injures-five.html
+        captured_at: 2026-12-14T18:39:24Z
 assessment:
   status: unverified
   credibility: 6

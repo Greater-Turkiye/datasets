@@ -24,6 +24,10 @@ sources:
     title: Iran says it launched missile strike on Kuwait air base
     published_at: 2026-12-14T07:21Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261229143736/https://news.am/en/news/1081145
+        captured_at: 2026-12-29T14:37:36Z
 assessment:
   status: unverified
   credibility: 6

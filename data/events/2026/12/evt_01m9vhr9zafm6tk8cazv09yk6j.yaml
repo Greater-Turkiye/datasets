@@ -18,6 +18,10 @@ sources:
     title: Air defences shoot down 93 Russian drones targeting Ukraine since evening
     published_at: 2026-12-14T07:35Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261220231447/https://www.ukrinform.net/rubric-ato/4194919-air-defences-shoot-down-93-russian-drones-targeting-ukraine-since-evening.html
+        captured_at: 2026-12-20T23:14:47Z
 assessment:
   status: unverified
   credibility: 6

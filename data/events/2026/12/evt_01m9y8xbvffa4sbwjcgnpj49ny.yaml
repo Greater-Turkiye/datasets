@@ -24,6 +24,10 @@ sources:
     title: Security Council, 10295th Meeting (AM) Ukraine
     published_at: 2026-12-11T23:34Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261214152654/https://press.un.org/en/blog/sc16539
+        captured_at: 2026-12-14T15:26:54Z
 assessment:
   status: unverified
   credibility: 6

@@ -18,6 +18,10 @@ sources:
     title: Nighttime drone attack damages homes in Vinnytsia region
     published_at: 2026-12-14T09:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261215054103/https://www.ukrinform.net/rubric-ato/4194938-nighttime-drone-attack-damages-homes-in-vinnytsia-region.html
+        captured_at: 2026-12-15T05:41:03Z
 assessment:
   status: unverified
   credibility: 6

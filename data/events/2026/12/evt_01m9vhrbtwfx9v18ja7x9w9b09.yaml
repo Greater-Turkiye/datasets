@@ -24,6 +24,10 @@ sources:
     title: Drone debris damages food processing plant in Chernivtsi
     published_at: 2026-12-14T07:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261215105602/https://www.ukrinform.net/rubric-ato/4194922-drone-debris-damages-food-processing-plant-in-chernivtsi.html
+        captured_at: 2026-12-15T10:56:02Z
 assessment:
   status: unverified
   credibility: 6
