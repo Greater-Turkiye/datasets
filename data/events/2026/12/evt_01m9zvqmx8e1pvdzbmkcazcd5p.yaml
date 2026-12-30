@@ -24,6 +24,10 @@ sources:
     title: Fire breaks out in Krasnoperekopsk after series of strikes in Crimea, gunfire heard near Kerch – social media
     published_at: 2026-12-15T09:20Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261222010705/https://www.ukrinform.net/rubric-ato/4195339-fire-breaks-out-in-krasnoperekopsk-after-series-of-strikes-in-crimea-gunfire-heard-near-kerch-social-media.html
+        captured_at: 2026-12-22T01:07:05Z
 assessment:
   status: unverified
   credibility: 6

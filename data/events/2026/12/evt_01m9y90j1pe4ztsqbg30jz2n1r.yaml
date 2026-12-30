@@ -18,6 +18,10 @@ sources:
     title: Air defences shoot down 113 Russian drones launched against Ukraine since evening
     published_at: 2026-12-15T06:57Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261219104255/https://www.ukrinform.net/rubric-ato/4195272-air-defences-shoot-down-113-russian-drones-launched-against-ukraine-since-evening.html
+        captured_at: 2026-12-19T10:42:55Z
 assessment:
   status: unverified
   credibility: 6

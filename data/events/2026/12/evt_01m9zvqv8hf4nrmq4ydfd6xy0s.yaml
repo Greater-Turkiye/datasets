@@ -24,6 +24,10 @@ sources:
     title: Russian forces strike Sumy community with guided aerial bombs
     published_at: 2026-12-15T10:45Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218160035/https://www.ukrinform.net/rubric-ato/4195388-russian-forces-strike-sumy-community-with-guided-aerial-bombs.html
+        captured_at: 2026-12-18T16:00:35Z
 assessment:
   status: unverified
   credibility: 6

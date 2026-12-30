@@ -18,6 +18,10 @@ sources:
     title: "War update: 152 clashes on front lines over past day, Pokrovsk sector hottest"
     published_at: 2026-12-15T07:25Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261217230950/https://www.ukrinform.net/rubric-ato/4195295-war-update-152-clashes-on-front-lines-over-past-day-pokrovsk-sector-hottest.html
+        captured_at: 2026-12-17T23:09:50Z
 assessment:
   status: unverified
   credibility: 6

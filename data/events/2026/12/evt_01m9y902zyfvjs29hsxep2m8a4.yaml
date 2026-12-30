@@ -18,6 +18,10 @@ sources:
     title: "Trump to Armenia’s Pashinyan: He’s a champion, a winner (VIDEO)"
     published_at: 2026-12-15T03:25Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261230135252/https://news.am/en/news/1081331
+        captured_at: 2026-12-30T13:52:52Z
 assessment:
   status: unverified
   credibility: 6

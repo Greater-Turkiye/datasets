@@ -24,6 +24,10 @@ sources:
     title: Putin seeks to deepen rift between Zelensky and Trump with his demands – ISW
     published_at: 2026-12-15T08:07Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261217180715/https://www.ukrinform.net/rubric-ato/4195312-putin-seeks-to-deepen-rift-between-zelensky-and-trump-with-his-demands-isw.html
+        captured_at: 2026-12-17T18:07:15Z
 assessment:
   status: unverified
   credibility: 6

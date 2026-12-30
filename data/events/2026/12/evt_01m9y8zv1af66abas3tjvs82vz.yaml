@@ -18,6 +18,10 @@ sources:
     title: Armenia and Azerbaijan have become friends, Trump says
     published_at: 2026-12-14T21:20Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261230233113/https://news.am/en/news/1081326
+        captured_at: 2026-12-30T23:31:13Z
 assessment:
   status: unverified
   credibility: 6

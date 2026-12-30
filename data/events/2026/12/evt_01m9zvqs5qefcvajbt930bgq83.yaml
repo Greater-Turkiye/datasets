@@ -18,6 +18,10 @@ sources:
     title: Albania Probe Into ‘Foreign Interference’ Raises Media Freedom Concerns
     published_at: 2026-12-15T10:04Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261217095715/https://balkaninsight.com/2026/12/15/albania-probe-into-foreign-interference-raises-media-freedom-concerns/bi/
+        captured_at: 2026-12-17T09:57:15Z
 assessment:
   status: unverified
   credibility: 6

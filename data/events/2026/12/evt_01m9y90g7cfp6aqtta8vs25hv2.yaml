@@ -18,6 +18,10 @@ sources:
     title: Hrair Balian Publishes Analytical Report on Governance Models for Armenia’s New Constitution
     published_at: 2026-12-15T06:36Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261230233706/https://news.am/en/news/1081393
+        captured_at: 2026-12-30T23:37:06Z
 assessment:
   status: unverified
   credibility: 6

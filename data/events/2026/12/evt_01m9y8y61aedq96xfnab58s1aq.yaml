@@ -18,6 +18,10 @@ sources:
     title: Escalating violence in Sudan’s Blue Nile displaces thousands
     published_at: 2026-12-14T12:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261230232042/https://news.un.org/feed/view/en/story/2026/12/1168997
+        captured_at: 2026-12-30T23:20:42Z
 assessment:
   status: unverified
   credibility: 6

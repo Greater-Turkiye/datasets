@@ -18,6 +18,10 @@ sources:
     title: Armenia’s Pashinyan arrives at G20 summit (VIDEO)
     published_at: 2026-12-14T15:09Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261230232233/https://news.am/en/news/1081281
+        captured_at: 2026-12-30T23:22:33Z
 assessment:
   status: unverified
   credibility: 6
