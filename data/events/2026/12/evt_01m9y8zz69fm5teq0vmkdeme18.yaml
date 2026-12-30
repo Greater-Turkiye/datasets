@@ -24,6 +24,10 @@ sources:
     title: G20 Exposes Competing Approaches To Ending Russia's War In Ukraine
     published_at: 2026-12-14T23:55Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218042808/https://www.rferl.org/a/g20-russia-putin-europe-trump-summit/33919794.html
+        captured_at: 2026-12-18T04:28:08Z
 assessment:
   status: unverified
   credibility: 6

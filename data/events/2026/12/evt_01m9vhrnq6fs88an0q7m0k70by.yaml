@@ -24,6 +24,10 @@ sources:
     title: "Suddeutsche Zeitung: Germany chancellor asks China president to pressure Russia on Ukraine"
     published_at: 2026-12-14T09:23Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261230134406/https://news.am/en/news/1081178
+        captured_at: 2026-12-30T13:44:06Z
 assessment:
   status: unverified
   credibility: 6

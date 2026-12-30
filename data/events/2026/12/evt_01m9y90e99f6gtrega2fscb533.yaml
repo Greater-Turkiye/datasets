@@ -18,6 +18,10 @@ sources:
     title: Russia loses 1,355 more soldiers and 28 artillery systems in war against Ukraine
     published_at: 2026-12-15T06:30Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261222063329/https://www.ukrinform.net/rubric-ato/4195270-russia-loses-1355-more-soldiers-and-28-artillery-systems-in-war-against-ukraine.html
+        captured_at: 2026-12-22T06:33:29Z
 assessment:
   status: unverified
   credibility: 6

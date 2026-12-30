@@ -24,6 +24,10 @@ sources:
     title: At least seven people, including child, injured in latest attack on Zaporizhzhia
     published_at: 2026-12-15T04:33Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218160557/https://www.ukrinform.net/rubric-ato/4195246-at-least-seven-people-including-child-injured-in-latest-attack-on-zaporizhzhia.html
+        captured_at: 2026-12-18T16:05:57Z
 assessment:
   status: unverified
   credibility: 6

@@ -18,6 +18,10 @@ sources:
     title: Russia MoD announces ceasefire during New Year, Christmas holidays
     published_at: 2026-12-14T14:16Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261230050959/https://news.am/en/news/1081276
+        captured_at: 2026-12-30T05:09:59Z
   - url: https://www.ukrinform.net/rubric-ato/4195117-russia-announces-plan-to-halt-fire-over-both-christmas-holidays-and-new-year.html
     title: Russia announces plan to halt fire over both Christmas holidays and New Year
     published_at: 2026-12-14T14:43Z

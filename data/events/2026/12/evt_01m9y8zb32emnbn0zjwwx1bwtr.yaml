@@ -18,6 +18,10 @@ sources:
     title: "We urge Russia to demonstrate genuine commitment to peace by accepting a full ceasefire and engaging meaningfully in negotiations: UK statement at the UN Security Council"
     published_at: 2026-12-14T16:33Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261228035900/https://www.gov.uk/government/speeches/we-urge-russia-to-demonstrate-genuine-commitment-to-peace-by-accepting-a-full-ceasefire-and-engaging-meaningfully-in-negotiations-uk-statement-at-the-
+        captured_at: 2026-12-28T03:59:00Z
 assessment:
   status: unverified
   credibility: 6

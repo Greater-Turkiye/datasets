@@ -18,6 +18,10 @@ sources:
     title: "President: Kazakhstan ready to participate in construction, operation of TRIPP project"
     published_at: 2026-12-14T18:41Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261230134914/https://news.am/en/news/1081312
+        captured_at: 2026-12-30T13:49:14Z
 assessment:
   status: unverified
   credibility: 6

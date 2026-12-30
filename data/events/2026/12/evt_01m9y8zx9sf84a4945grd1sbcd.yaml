@@ -18,6 +18,10 @@ sources:
     title: As Ukrainian Children Study Underground and Cities Face Winter Power Cuts, Security Council Hears Urgent Appeals for Peace
     published_at: 2026-12-14T22:45Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261214230330/https://press.un.org/en/2026/sc16539.doc.htm
+        captured_at: 2026-12-14T23:03:30Z
 assessment:
   status: unverified
   credibility: 6
