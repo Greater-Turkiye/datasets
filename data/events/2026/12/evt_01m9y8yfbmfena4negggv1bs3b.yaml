@@ -18,6 +18,10 @@ sources:
     title: Drones attack Turkish cargo ships in Black Sea, 3 Azerbaijan nationals injured
     published_at: 2026-12-14T12:43Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261229231551/https://news.am/en/news/1081242
+        captured_at: 2026-12-29T23:15:51Z
 assessment:
   status: unverified
   credibility: 6

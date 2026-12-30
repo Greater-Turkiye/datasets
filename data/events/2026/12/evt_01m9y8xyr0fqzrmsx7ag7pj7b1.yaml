@@ -18,6 +18,10 @@ sources:
     title: PM Pashinyan trusted by 23% of respondents in Armenia, as per IRI survey
     published_at: 2026-12-14T11:54Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261230045839/https://news.am/en/news/1081234
+        captured_at: 2026-12-30T04:58:39Z
 assessment:
   status: unverified
   credibility: 6

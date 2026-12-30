@@ -18,6 +18,10 @@ sources:
     title: 4 oil tankers hit sea mines in Strait of Hormuz in one day, Iran says
     published_at: 2026-12-14T12:28Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261230050510/https://news.am/en/news/1081226
+        captured_at: 2026-12-30T05:05:10Z
 assessment:
   status: unverified
   credibility: 6

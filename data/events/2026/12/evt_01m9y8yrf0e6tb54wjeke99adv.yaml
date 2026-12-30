@@ -24,6 +24,10 @@ sources:
     title: Brother of Iraq's deputy army chief jailed for bribery
     published_at: 2026-12-14T13:47Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261230050809/https://shafaq.com/en/Security/Brother-of-Iraq-s-deputy-army-chief-jailed-for-bribery
+        captured_at: 2026-12-30T05:08:09Z
 assessment:
   status: unverified
   credibility: 6

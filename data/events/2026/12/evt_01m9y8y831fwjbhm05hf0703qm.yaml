@@ -18,6 +18,10 @@ sources:
     title: "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship"
     published_at: 2026-12-14T12:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261230050248/https://news.un.org/feed/view/en/story/2026/12/1169001
+        captured_at: 2026-12-30T05:02:48Z
 assessment:
   status: unverified
   credibility: 6

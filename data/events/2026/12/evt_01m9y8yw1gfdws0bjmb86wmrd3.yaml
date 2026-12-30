@@ -22,6 +22,10 @@ sources:
     title: Russia announces plan to halt fire over both Christmas holidays and New Year
     published_at: 2026-12-14T14:43Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261217064752/https://www.ukrinform.net/rubric-ato/4195117-russia-announces-plan-to-halt-fire-over-both-christmas-holidays-and-new-year.html
+        captured_at: 2026-12-17T06:47:52Z
 assessment:
   status: unverified
   credibility: 6

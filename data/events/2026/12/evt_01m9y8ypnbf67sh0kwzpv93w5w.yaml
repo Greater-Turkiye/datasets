@@ -24,6 +24,10 @@ sources:
     title: Ukraine's General Staff confirms strike on synthetic rubber plant in Voronezh
     published_at: 2026-12-14T13:45Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218161422/https://www.ukrinform.net/rubric-ato/4195092-ukraines-general-staff-confirms-strike-on-synthetic-rubber-plant-in-voronezh.html
+        captured_at: 2026-12-18T16:14:22Z
 assessment:
   status: unverified
   credibility: 6

@@ -18,6 +18,10 @@ sources:
     title: EU accuses prominent Russia presidential administration officials of interfering in Armenia’s affairs, imposes sanctions
     published_at: 2026-12-14T11:51Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261229230937/https://news.am/en/news/1081229
+        captured_at: 2026-12-29T23:09:37Z
 assessment:
   status: unverified
   credibility: 6
