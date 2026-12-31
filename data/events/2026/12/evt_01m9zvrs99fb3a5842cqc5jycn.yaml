@@ -24,6 +24,10 @@ sources:
     title: Russia, Ukraine holding largest exchange of POWs
     published_at: 2026-12-15T14:27Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261231051215/https://news.am/en/news/1081529
+        captured_at: 2026-12-31T05:12:15Z
 assessment:
   status: unverified
   credibility: 6

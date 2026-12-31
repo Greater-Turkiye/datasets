@@ -24,6 +24,10 @@ sources:
     title: "EXCLUSIVE: Heineken Preparing to Enter the Armenian Beer Market; Talks Underway with Gyumri Beer"
     published_at: 2026-12-15T15:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261231051408/https://news.am/en/news/1081535
+        captured_at: 2026-12-31T05:14:08Z
 assessment:
   status: unverified
   credibility: 6

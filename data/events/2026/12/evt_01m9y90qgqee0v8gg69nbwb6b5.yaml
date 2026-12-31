@@ -18,6 +18,10 @@ sources:
     title: Security force member killed in Iraq’s Maysan
     published_at: 2026-12-15T07:57Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261231050534/https://shafaq.com/en/Security/Security-force-member-killed-in-Iraq-s-Maysan
+        captured_at: 2026-12-31T05:05:34Z
 assessment:
   status: unverified
   credibility: 6

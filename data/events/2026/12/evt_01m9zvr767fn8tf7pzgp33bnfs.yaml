@@ -18,6 +18,10 @@ sources:
     title: "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds"
     published_at: 2026-12-15T12:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261220093955/https://news.un.org/feed/view/en/story/2026/12/1169007
+        captured_at: 2026-12-20T09:39:55Z
 assessment:
   status: unverified
   credibility: 6

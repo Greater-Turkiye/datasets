@@ -24,6 +24,10 @@ sources:
     title: Ukrainian Defense Forces strike oil pumping station in Russia’s Tambov region and radar in Crimea
     published_at: 2026-12-15T12:10Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218161208/https://www.ukrinform.net/rubric-ato/4195432-ukrainian-defense-forces-strike-oil-pumping-station-in-russias-tambov-region-and-radar-in-crimea.html
+        captured_at: 2026-12-18T16:12:08Z
 assessment:
   status: unverified
   credibility: 6

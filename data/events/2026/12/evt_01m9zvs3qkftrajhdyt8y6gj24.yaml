@@ -24,6 +24,10 @@ sources:
     title: Russian strike on Zaporizhzhia apartment block kills one and injures eight
     published_at: 2026-12-15T15:38Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261220135315/https://www.ukrinform.net/rubric-ato/4195544-russian-strike-on-zaporizhzhia-apartment-block-kills-one-and-injures-eight.html
+        captured_at: 2026-12-20T13:53:15Z
   - url: https://www.ukrinform.net/rubric-ato/4195652-russian-attack-on-zaporizhzhia-kills-one-injures-14.html
     title: Russian attack on Zaporizhzhia kills one, injures 14
     published_at: 2026-12-15T20:57Z

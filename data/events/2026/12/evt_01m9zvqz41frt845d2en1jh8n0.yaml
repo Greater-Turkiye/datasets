@@ -24,6 +24,10 @@ sources:
     title: DIU strikes Russian special forces near Zaporizhzhia, killing 11 and capturing four
     published_at: 2026-12-15T11:30Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261219150635/https://www.ukrinform.net/rubric-ato/4195409-diu-strikes-russian-special-forces-near-zaporizhzhia-killing-11-and-capturing-four.html
+        captured_at: 2026-12-19T15:06:35Z
 assessment:
   status: unverified
   credibility: 6

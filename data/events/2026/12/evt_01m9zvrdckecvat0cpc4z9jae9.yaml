@@ -18,6 +18,10 @@ sources:
     title: "Wider Europe Briefing: More EU Sanctions On Russia, And Brussels Looks To Target Organized Crime"
     published_at: 2026-12-15T13:09Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218161105/https://www.rferl.org/a/wider-europe-briefing-jozwiak-russia-sanctions-crime/33919732.html
+        captured_at: 2026-12-18T16:11:05Z
 assessment:
   status: unverified
   credibility: 6

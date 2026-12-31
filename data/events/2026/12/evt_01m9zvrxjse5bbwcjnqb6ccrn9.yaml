@@ -18,6 +18,10 @@ sources:
     title: Russia Revives Dormant Soviet Military Base In Gulf Of Finland
     published_at: 2026-12-15T14:37Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261222071024/https://www.rferl.org/a/russia-moshchny-island-military-base-soviet-rebuild/33920219.html
+        captured_at: 2026-12-22T07:10:24Z
 assessment:
   status: unverified
   credibility: 6

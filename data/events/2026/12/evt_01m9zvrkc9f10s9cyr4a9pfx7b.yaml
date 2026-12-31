@@ -24,6 +24,10 @@ sources:
     title: Russian strike targets house in Sumy region, injuring one person
     published_at: 2026-12-15T13:32Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261217100717/https://www.ukrinform.net/rubric-ato/4195474-russian-strike-targets-house-in-sumy-region-injuring-one-person.html
+        captured_at: 2026-12-17T10:07:17Z
 assessment:
   status: unverified
   credibility: 6
