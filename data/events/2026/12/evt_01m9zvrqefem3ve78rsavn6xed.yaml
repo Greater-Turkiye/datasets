@@ -18,6 +18,10 @@ sources:
     title: "Security Council secretary: Iran will strike any country whose territory is used to launch attacks against it"
     published_at: 2026-12-15T14:19Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261231140715/https://news.am/en/news/1081515
+        captured_at: 2026-12-31T14:07:15Z
 assessment:
   status: unverified
   credibility: 6

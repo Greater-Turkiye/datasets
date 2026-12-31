@@ -18,6 +18,10 @@ sources:
     title: Industrial facility damaged in Russian attack on Kropyvnytskyi
     published_at: 2026-12-16T05:21Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218140351/https://www.ukrinform.net/rubric-ato/4195705-industrial-facility-damaged-in-russian-attack-on-kropyvnytskyi.html
+        captured_at: 2026-12-18T14:03:51Z
 assessment:
   status: unverified
   credibility: 6

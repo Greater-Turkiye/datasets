@@ -24,6 +24,10 @@ sources:
     title: Russia attacks Kyiv with ballistic missiles, debris falls on roadway, four dead
     published_at: 2026-12-15T20:15Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218155649/https://www.ukrinform.net/rubric-ato/4195658-russia-attacks-kyiv-with-ballistic-missile-debris-falls-on-roadway-casualties-reported.html
+        captured_at: 2026-12-18T15:56:49Z
 assessment:
   status: unverified
   credibility: 6

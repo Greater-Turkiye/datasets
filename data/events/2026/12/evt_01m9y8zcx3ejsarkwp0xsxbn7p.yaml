@@ -18,6 +18,10 @@ sources:
     title: Armenia PM takes part in G20 “family photo” with world leaders
     published_at: 2026-12-14T16:46Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261231135723/https://news.am/en/news/1081297
+        captured_at: 2026-12-31T13:57:23Z
 assessment:
   status: unverified
   credibility: 6

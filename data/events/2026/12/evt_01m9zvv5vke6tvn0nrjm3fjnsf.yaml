@@ -24,6 +24,10 @@ sources:
     title: Missile attack reported in Perm, gunpowder plant hit – media
     published_at: 2026-12-16T08:44Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218223737/https://www.ukrinform.net/rubric-ato/4195769-missile-attack-reported-in-perm-gunpowder-plant-hit-media.html
+        captured_at: 2026-12-18T22:37:37Z
 assessment:
   status: unverified
   credibility: 6

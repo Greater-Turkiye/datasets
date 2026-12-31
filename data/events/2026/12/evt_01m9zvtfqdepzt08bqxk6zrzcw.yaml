@@ -24,6 +24,10 @@ sources:
     title: SSU charges six Russian military officers over 2024 ballistic missile strike on Sumy
     published_at: 2026-12-16T00:35Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261216030055/https://www.ukrinform.net/rubric-ato/4195426-ssu-charges-six-russian-military-officers-over-2024-ballistic-missile-strike-on-sumy.html
+        captured_at: 2026-12-16T03:00:55Z
 assessment:
   status: unverified
   credibility: 6

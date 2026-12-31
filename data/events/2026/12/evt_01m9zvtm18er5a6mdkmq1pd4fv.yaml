@@ -24,6 +24,10 @@ sources:
     title: Seven killed, 20 injured in Russian missile attack on Kyiv on Dec 15
     published_at: 2026-12-16T04:20Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261220204838/https://www.ukrinform.net/rubric-ato/4195702-seven-killed-at-least-10-injured-in-russian-missile-attack-on-kyiv-on-dec-15.html
+        captured_at: 2026-12-20T20:48:38Z
 assessment:
   status: unverified
   credibility: 6

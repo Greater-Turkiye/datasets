@@ -18,6 +18,10 @@ sources:
     title: Russian strike hits residential building in Kropyvnytskyi overnight, killing two
     published_at: 2026-12-16T06:45Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218163101/https://www.ukrinform.net/rubric-ato/4195715-russian-strike-hits-residential-building-in-kropyvnytskyi-overnight-killing-two.html
+        captured_at: 2026-12-18T16:31:01Z
 assessment:
   status: unverified
   credibility: 6
