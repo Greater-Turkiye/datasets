@@ -24,10 +24,18 @@ sources:
     title: Russian forces strike Kharkiv with drone, injuring two
     published_at: 2026-12-15T16:39Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261219011547/https://www.ukrinform.net/rubric-ato/4195566-russian-forces-strike-kharkiv-with-drone-injuring-two.html
+        captured_at: 2026-12-19T01:15:47Z
   - url: https://www.ukrinform.net/rubric-ato/4195603-russian-forces-attack-minibus-with-fpv-drone-in-zaporizhzhia-injuring-two.html
     title: Russian forces attack minibus with FPV drone in Zaporizhzhia, injuring two
     published_at: 2026-12-15T18:03Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261221004802/https://www.ukrinform.net/rubric-ato/4195603-russian-forces-attack-minibus-with-fpv-drone-in-zaporizhzhia-injuring-two.html
+        captured_at: 2026-12-21T00:48:02Z
 assessment:
   status: unverified
   credibility: 6

@@ -18,6 +18,10 @@ sources:
     title: "The Libyan people seek a democratic choice, stability and economic opportunity: UK statement at the UN Security Council"
     published_at: 2026-12-15T16:32Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261215165354/https://www.gov.uk/government/speeches/the-libyan-people-seek-a-democratic-choice-stability-and-economic-opportunity-uk-statement-at-the-un-security-council
+        captured_at: 2026-12-15T16:53:54Z
 assessment:
   status: unverified
   credibility: 6

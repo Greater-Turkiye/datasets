@@ -1,0 +1,27 @@
+id: evt_01mb662rh6f039cnjf3xnfy1qz
+schema: event/1
+event_type: policy.defense
+title:
+  tr: "Drapatyi'nin Yeni Yıl mesajı: Rusya kaybedecek. Tek soru, bunun ne kadar sürede gerçekleşeceği."
+  en: "Drapatyi in New Year’s address: Russia will lose. The only question is how soon"
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2026-12-31T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2026-12-31T09:23Z
+regions: [black-sea]
+sources:
+  - url: https://www.ukrinform.net/rubric-ato/4200602-drapatyi-in-new-years-address-russia-will-lose-the-only-question-is-how-soon.html
+    title: "Drapatyi in New Year’s address: Russia will lose. The only question is how soon"
+    published_at: 2026-12-31T09:23Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-ukr-ukrinform-war-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-ukr-ukrinform-war-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

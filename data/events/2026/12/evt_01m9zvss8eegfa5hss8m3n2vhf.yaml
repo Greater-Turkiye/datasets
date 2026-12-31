@@ -18,6 +18,10 @@ sources:
     title: Attack On American In Russian Jail Highlights Plight Of Those Hoping US Will Bring Them Home
     published_at: 2026-12-15T17:19Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261221223847/https://www.rferl.org/a/us-russia-prisoners-unjustly-detained/33920443.html
+        captured_at: 2026-12-21T22:38:47Z
 assessment:
   status: unverified
   credibility: 6

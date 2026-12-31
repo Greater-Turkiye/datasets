@@ -18,6 +18,10 @@ sources:
     title: Efforts to Eliminate Chemical Weapons in Syria Reinvigorated under New Government, Security Council Hears
     published_at: 2026-12-15T16:46Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261215165332/https://press.un.org/en/2026/sc16540.doc.htm
+        captured_at: 2026-12-15T16:53:32Z
 assessment:
   status: unverified
   credibility: 6

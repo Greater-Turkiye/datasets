@@ -32,6 +32,10 @@ sources:
     title: Russian attack on Zaporizhzhia kills one, injures 14
     published_at: 2026-12-15T20:57Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261216214320/https://www.ukrinform.net/rubric-ato/4195652-russian-attack-on-zaporizhzhia-kills-one-injures-14.html
+        captured_at: 2026-12-16T21:43:20Z
 assessment:
   status: unverified
   credibility: 6

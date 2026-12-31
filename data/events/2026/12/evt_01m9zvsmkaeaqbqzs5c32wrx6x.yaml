@@ -24,6 +24,10 @@ sources:
     title: Russian strike damages 23 buildings in central Zaporizhzhia
     published_at: 2026-12-15T17:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261223093909/https://www.ukrinform.net/rubric-ato/4195573-russian-strike-damages-23-buildings-in-central-zaporizhzhia.html
+        captured_at: 2026-12-23T09:39:09Z
 assessment:
   status: unverified
   credibility: 6

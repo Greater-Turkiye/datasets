@@ -18,6 +18,10 @@ sources:
     title: Libya Cannot Afford Continued Political Division as Economic Conditions Worsen, Special Representative Tells Security Council
     published_at: 2026-12-15T18:01Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261215222242/https://press.un.org/en/2026/sc16542.doc.htm
+        captured_at: 2026-12-15T22:22:42Z
 assessment:
   status: unverified
   credibility: 6
