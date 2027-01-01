@@ -18,6 +18,10 @@ sources:
     title: Zelensky says Russia has failed to achieve single successful offensive operation in 2026
     published_at: 2026-12-16T12:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261220225436/https://www.ukrinform.net/rubric-ato/4195848-zelensky-says-russia-has-failed-to-achieve-single-successful-offensive-operation-in-2026.html
+        captured_at: 2026-12-20T22:54:36Z
 assessment:
   status: unverified
   credibility: 6

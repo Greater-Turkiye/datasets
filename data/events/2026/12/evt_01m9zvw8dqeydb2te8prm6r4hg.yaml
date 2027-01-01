@@ -24,6 +24,10 @@ sources:
     title: CTS seize six jet-powered drones in Al-Muthanna
     published_at: 2026-12-16T15:09Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20270101054158/https://shafaq.com/en/Security/CTS-seize-six-jet-powered-drones-in-Al-Muthanna
+        captured_at: 2027-01-01T05:41:58Z
 assessment:
   status: unverified
   credibility: 6

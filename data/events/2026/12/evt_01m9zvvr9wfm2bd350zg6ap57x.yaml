@@ -18,6 +18,10 @@ sources:
     title: Zelensky says anti-ballistic missile deliveries have been delayed since September
     published_at: 2026-12-16T11:46Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261224020844/https://www.ukrinform.net/rubric-ato/4195853-zelensky-says-antiballistic-missile-deliveries-have-been-delayed-since-september.html
+        captured_at: 2026-12-24T02:08:44Z
 assessment:
   status: unverified
   credibility: 6

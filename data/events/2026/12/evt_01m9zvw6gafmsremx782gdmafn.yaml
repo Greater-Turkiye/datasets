@@ -24,6 +24,10 @@ sources:
     title: AFU General Staff confirms strikes on Russian gunpowder plant in Perm
     published_at: 2026-12-16T13:42Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218155627/https://www.ukrinform.net/rubric-ato/4195910-afu-general-staff-confirms-strikes-on-russian-gunpowder-plant-in-perm.html
+        captured_at: 2026-12-18T15:56:27Z
 assessment:
   status: unverified
   credibility: 6

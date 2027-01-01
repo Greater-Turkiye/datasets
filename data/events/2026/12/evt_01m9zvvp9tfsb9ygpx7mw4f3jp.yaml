@@ -18,6 +18,10 @@ sources:
     title: Balloon carrying 18 kg of Captagon seized in Al-Anbar
     published_at: 2026-12-16T11:36Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20270101053801/https://shafaq.com/en/Security/Balloon-carrying-18-kg-of-Captagon-seized-in-Al-Anbar
+        captured_at: 2027-01-01T05:38:01Z
 assessment:
   status: unverified
   credibility: 6

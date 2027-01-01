@@ -24,6 +24,10 @@ sources:
     title: Al-Shammari threatens anti-terrorism action for confronting state
     published_at: 2026-12-15T22:42Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261231232534/https://shafaq.com/en/Security/Interior-Minister-threatens-anti-terrorism-charges-for-confronting-state
+        captured_at: 2026-12-31T23:25:34Z
 assessment:
   status: unverified
   credibility: 6

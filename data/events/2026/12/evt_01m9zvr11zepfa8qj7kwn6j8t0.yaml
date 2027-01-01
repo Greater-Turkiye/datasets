@@ -18,6 +18,10 @@ sources:
     title: "Kremlin spox: Russia, Turkey discussing future of S-400 missile systems delivered to Ankara"
     published_at: 2026-12-15T11:35Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261231231513/https://news.am/en/news/1081468
+        captured_at: 2026-12-31T23:15:13Z
 assessment:
   status: unverified
   credibility: 6

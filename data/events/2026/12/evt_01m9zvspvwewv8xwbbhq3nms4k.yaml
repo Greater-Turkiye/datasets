@@ -18,6 +18,10 @@ sources:
     title: "PM Pashinyan on TRIPP: Armenia has become founding member of international project of this scale for the first time"
     published_at: 2026-12-15T17:09Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20270101053017/https://news.am/en/news/1081570
+        captured_at: 2027-01-01T05:30:17Z
 assessment:
   status: unverified
   credibility: 6

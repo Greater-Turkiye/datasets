@@ -24,6 +24,10 @@ sources:
     title: Two foreign tankers attacked by drones off Iraq's Basra
     published_at: 2026-12-16T12:49Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218155819/https://shafaq.com/en/Security/Two-foreign-tankers-attacked-by-drones-off-Iraq-s-Basra
+        captured_at: 2026-12-18T15:58:19Z
 assessment:
   status: unverified
   credibility: 6

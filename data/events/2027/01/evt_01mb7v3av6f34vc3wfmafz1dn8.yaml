@@ -1,0 +1,27 @@
+id: evt_01mb7v3av6f34vc3wfmafz1dn8
+schema: event/1
+event_type: diplomatic.talks
+title:
+  tr: "Budanov: Ukrayna savaşı sona erdirecek bir yol haritası üzerinde çalışıyor, toprak meselesi hâlâ en büyük sorun"
+  en: "Budanov: Ukraine working on roadmap to end war, territory remains main sticking point"
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2027-01-01T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2027-01-01T03:25Z
+regions: [black-sea]
+sources:
+  - url: https://www.ukrinform.net/rubric-ato/4200809-budanov-ukraine-working-on-roadmap-to-end-war-territory-remains-main-sticking-point.html
+    title: "Budanov: Ukraine working on roadmap to end war, territory remains main sticking point"
+    published_at: 2027-01-01T03:25Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-ukr-ukrinform-war-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-ukr-ukrinform-war-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

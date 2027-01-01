@@ -18,6 +18,10 @@ sources:
     title: U.S., Morocco Partner for Casualty Evacuation Test
     published_at: 2026-12-15T17:20Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261216030136/https://www.war.gov/News/News-Stories/Article/Article/4678176/us-morocco-partner-for-casualty-evacuation-test/
+        captured_at: 2026-12-16T03:01:36Z
 assessment:
   status: unverified
   credibility: 6
