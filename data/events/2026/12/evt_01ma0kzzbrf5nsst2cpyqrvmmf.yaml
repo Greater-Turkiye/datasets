@@ -24,6 +24,10 @@ sources:
     title: Russian attack on two Zaporizhzhia districts injures two, woman trapped under rubble
     published_at: 2026-12-16T21:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261219111202/https://www.ukrinform.net/rubric-ato/4196102-russian-attack-on-two-zaporizhzhia-districts-injures-two-woman-trapped-under-rubble.html
+        captured_at: 2026-12-19T11:12:02Z
 assessment:
   status: unverified
   credibility: 6

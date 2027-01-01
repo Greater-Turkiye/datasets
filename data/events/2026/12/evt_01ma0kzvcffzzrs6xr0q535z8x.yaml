@@ -18,6 +18,10 @@ sources:
     title: CTS reveals seized drones and weapons in Samawah desert
     published_at: 2026-12-16T21:34Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261219054652/https://shafaq.com/en/Security/CTS-reveals-seized-drones-and-weapons-in-Samawah-desert
+        captured_at: 2026-12-19T05:46:52Z
 assessment:
   status: unverified
   credibility: 6

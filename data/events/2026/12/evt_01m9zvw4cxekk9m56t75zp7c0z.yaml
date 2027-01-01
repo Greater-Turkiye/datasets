@@ -18,6 +18,10 @@ sources:
     title: "UNN: Trump Invites Armenia’s Pashinyan to G20 summit, but not Ukraine’s Zelenskyy"
     published_at: 2026-12-16T13:36Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20270101232641/https://news.am/en/news/1081755
+        captured_at: 2027-01-01T23:26:41Z
 assessment:
   status: unverified
   credibility: 6

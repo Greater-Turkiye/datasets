@@ -22,6 +22,10 @@ sources:
     title: Iraqi armored division moves toward Jurf al-Sakhr
     published_at: 2026-12-16T22:36Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218143246/https://shafaq.com/en/Security/Iraqi-armored-division-moves-toward-Jurf-al-Sakhr
+        captured_at: 2026-12-18T14:32:46Z
 assessment:
   status: unverified
   credibility: 6

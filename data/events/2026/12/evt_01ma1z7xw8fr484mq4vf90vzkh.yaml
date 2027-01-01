@@ -24,6 +24,10 @@ sources:
     title: Soldier from Chernivtsi region reported missing in action in 2024 returns home
     published_at: 2026-12-16T23:27Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261224124815/https://www.ukrinform.net/rubric-ato/4195800-soldier-from-chernivtsi-region-reported-missing-in-action-in-2024-returns-home.html
+        captured_at: 2026-12-24T12:48:15Z
 assessment:
   status: unverified
   credibility: 6

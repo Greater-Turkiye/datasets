@@ -18,6 +18,10 @@ sources:
     title: Press Conference by Secretary-General António Guterres at United Nations Headquarters
     published_at: 2026-12-16T21:49Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261216222302/https://press.un.org/en/2026/sgsm23415.doc.htm
+        captured_at: 2026-12-16T22:23:02Z
 assessment:
   status: unverified
   credibility: 6

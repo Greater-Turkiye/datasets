@@ -18,6 +18,10 @@ sources:
     title: International media continue covering Armenia PM’s social media activeness during G20 summit
     published_at: 2026-12-16T10:13Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20270101150021/https://news.am/en/news/1081707
+        captured_at: 2027-01-01T15:00:21Z
 assessment:
   status: unverified
   credibility: 6

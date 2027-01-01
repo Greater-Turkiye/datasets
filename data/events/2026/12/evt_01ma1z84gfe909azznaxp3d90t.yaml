@@ -24,6 +24,10 @@ sources:
     title: Injury toll in Russian attack on Zaporizhzhia rises to 23, including children
     published_at: 2026-12-17T05:18Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261222045405/https://www.ukrinform.net/rubric-ato/4196133-injury-toll-in-russian-attack-on-zaporizhzhia-rises-to-23-including-children.html
+        captured_at: 2026-12-22T04:54:05Z
 assessment:
   status: unverified
   credibility: 6

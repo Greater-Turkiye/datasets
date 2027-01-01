@@ -18,6 +18,10 @@ sources:
     title: Georgia FM speaks about US’ role in normalization of Armenia-Azerbaijan relations
     published_at: 2026-12-16T20:12Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20270101233007/https://news.am/en/news/1081835
+        captured_at: 2027-01-01T23:30:07Z
 assessment:
   status: unverified
   credibility: 6

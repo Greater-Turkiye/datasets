@@ -24,6 +24,10 @@ sources:
     title: Russian attack sparks two fires in Kharkiv, killing one and injuring four
     published_at: 2026-12-16T20:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261224111507/https://www.ukrinform.net/rubric-ato/4196090-russian-attack-sparks-two-fires-in-kharkiv-killing-one-and-injuring-four.html
+        captured_at: 2026-12-24T11:15:07Z
 assessment:
   status: unverified
   credibility: 6
