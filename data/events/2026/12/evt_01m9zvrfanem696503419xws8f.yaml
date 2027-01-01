@@ -18,6 +18,10 @@ sources:
     title: "Iran FM: No country can determine fate of independent nations"
     published_at: 2026-12-15T13:25Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20270101052428/https://news.am/en/news/1081506
+        captured_at: 2027-01-01T05:24:28Z
 assessment:
   status: unverified
   credibility: 6

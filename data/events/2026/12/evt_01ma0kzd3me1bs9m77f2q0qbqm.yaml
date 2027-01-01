@@ -24,6 +24,10 @@ sources:
     title: Russian attacks on Odesa region spark fires, leave two people injured
     published_at: 2026-12-16T17:24Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261220230647/https://www.ukrinform.net/rubric-ato/4196029-russian-attacks-on-odesa-region-spark-fires-leave-two-people-injured.html
+        captured_at: 2026-12-20T23:06:47Z
 assessment:
   status: unverified
   credibility: 6

@@ -18,6 +18,10 @@ sources:
     title: Kremlin spox says they haven’t seen Zelenskyy’s statement on resigning if hostilities cease
     published_at: 2026-12-16T10:50Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20270101150306/https://news.am/en/news/1081715
+        captured_at: 2027-01-01T15:03:06Z
 assessment:
   status: unverified
   credibility: 6

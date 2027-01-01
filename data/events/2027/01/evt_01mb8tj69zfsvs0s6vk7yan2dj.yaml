@@ -1,0 +1,27 @@
+id: evt_01mb8tj69zfsvs0s6vk7yan2dj
+schema: event/1
+event_type: kinetic.shelling
+title:
+  tr: Rus ordusu ateşkesi ihlal etti, son 24 saat içinde sınır muhafızlarının mevzilerini yaklaşık 140 kez bombaladı – Demchenko
+  en: Russian army violated ceasefire, shelled border guard positions about 140 times over past day – Demchenko
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2027-01-01T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2027-01-01T09:46Z
+regions: [black-sea]
+sources:
+  - url: https://www.ukrinform.net/rubric-ato/4200904-russian-army-violated-ceasefire-shelled-border-guard-positions-about-140-times-over-past-day-demchenko.html
+    title: Russian army violated ceasefire, shelled border guard positions about 140 times over past day – Demchenko
+    published_at: 2027-01-01T09:46Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-ukr-ukrinform-war-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-ukr-ukrinform-war-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

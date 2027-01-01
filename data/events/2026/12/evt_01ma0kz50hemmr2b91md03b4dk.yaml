@@ -24,6 +24,10 @@ sources:
     title: Death toll from Russian strikes on Kharkiv rises to three, 25 injured
     published_at: 2026-12-16T15:38Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218210612/https://www.ukrinform.net/rubric-ato/4195991-death-toll-from-russian-strikes-on-kharkiv-rises-to-three-25-injured.html
+        captured_at: 2026-12-18T21:06:12Z
 assessment:
   status: unverified
   credibility: 6

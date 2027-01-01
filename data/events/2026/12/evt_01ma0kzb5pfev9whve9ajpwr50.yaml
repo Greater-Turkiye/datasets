@@ -24,6 +24,10 @@ sources:
     title: Ukrposhta vehicle comes under Russian fire in Zaporizhzhia region, two employees injured
     published_at: 2026-12-16T17:00Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261220201713/https://www.ukrinform.net/rubric-ato/4196026-ukrposhta-vehicle-comes-under-russian-fire-in-zaporizhzhia-region-two-employees-injured.html
+        captured_at: 2026-12-20T20:17:13Z
 assessment:
   status: unverified
   credibility: 6

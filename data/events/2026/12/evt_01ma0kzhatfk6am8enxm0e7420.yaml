@@ -18,6 +18,10 @@ sources:
     title: Russia Spending $7.5 Billion A Year On Propaganda And Disinformation, New Report Says
     published_at: 2026-12-16T17:46Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261221021439/https://www.rferl.org/a/russia-spending-propaganda-disinformation-nato-eu/33922102.html
+        captured_at: 2026-12-21T02:14:39Z
 assessment:
   status: unverified
   credibility: 6

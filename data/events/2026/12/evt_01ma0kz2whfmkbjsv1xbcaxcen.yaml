@@ -18,6 +18,10 @@ sources:
     title: Meeting with President of South Ossetia Marat Kambolov
     published_at: 2026-12-16T14:10Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261220113810/http://en.kremlin.ru/events/president/news/81560
+        captured_at: 2026-12-20T11:38:10Z
 assessment:
   status: unverified
   credibility: 6

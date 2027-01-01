@@ -18,6 +18,10 @@ sources:
     title: Armenia’s Pashinyan, France’s Macron meet in Miami
     published_at: 2026-12-15T20:49Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20270101053120/https://news.am/en/news/1081609
+        captured_at: 2027-01-01T05:31:20Z
 assessment:
   status: unverified
   credibility: 6
