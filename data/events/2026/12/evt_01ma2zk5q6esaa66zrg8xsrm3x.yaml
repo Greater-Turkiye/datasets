@@ -24,6 +24,10 @@ sources:
     title: Russian Strikes Kill 7 In Ukraine As Zelenskyy Seeks More EU Air Defense Support In Brussels
     published_at: 2026-12-17T11:51Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261220032905/https://www.rferl.org/a/russian-strikes-ukraine-zelenskyy-brussels-talks-eu-sanctions/33922722.html
+        captured_at: 2026-12-20T03:29:05Z
 assessment:
   status: unverified
   credibility: 6

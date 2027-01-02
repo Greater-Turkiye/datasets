@@ -18,6 +18,10 @@ sources:
     title: Private Jets, A Russian Oligarch, And A Kremlin-Backed Sanctions Evasion Scheme
     published_at: 2026-12-17T11:26Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261222024723/https://www.rferl.org/a/russia-georgia-abramovich-ivanishvili-jets-sanctions/33922605.html
+        captured_at: 2026-12-22T02:47:23Z
 assessment:
   status: unverified
   credibility: 6

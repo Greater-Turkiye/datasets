@@ -18,6 +18,10 @@ sources:
     title: PM Al-Zaidi orders armored division toward Jurf Al-Sakhr
     published_at: 2026-12-16T20:35Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20270101232817/https://shafaq.com/en/Security/PM-Al-Zaidi-orders-armored-division-toward-Jurf-Al-Sakhr
+        captured_at: 2027-01-01T23:28:17Z
   - url: https://shafaq.com/en/Security/Iraqi-armored-division-moves-toward-Jurf-al-Sakhr
     title: Iraqi armored division moves toward Jurf al-Sakhr
     published_at: 2026-12-16T22:36Z

@@ -18,6 +18,10 @@ sources:
     title: Security Council, 10302nd Meeting (AM) Middle East, Palestine
     published_at: 2026-12-17T04:45Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261217151227/https://press.un.org/en/blog/sc16546
+        captured_at: 2026-12-17T15:12:27Z
 assessment:
   status: unverified
   credibility: 6

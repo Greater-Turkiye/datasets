@@ -18,6 +18,10 @@ sources:
     title: Russian forces attack energy infrastructure in Vinnytsia region overnight
     published_at: 2026-12-17T08:40Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218165850/https://www.ukrinform.net/rubric-ato/4196185-russian-forces-attack-energy-infrastructure-in-vinnytsia-region-overnight.html
+        captured_at: 2026-12-18T16:58:50Z
 assessment:
   status: unverified
   credibility: 6

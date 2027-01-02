@@ -24,6 +24,10 @@ sources:
     title: Four killed, 36 injured in Russian attacks on Kharkiv region over past day
     published_at: 2026-12-17T07:59Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261220042507/https://www.ukrinform.net/rubric-ato/4196161-four-killed-36-injured-in-russian-attacks-on-kharkiv-region-over-past-day.html
+        captured_at: 2026-12-20T04:25:07Z
 assessment:
   status: unverified
   credibility: 6

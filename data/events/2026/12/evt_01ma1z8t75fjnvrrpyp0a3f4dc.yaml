@@ -24,6 +24,10 @@ sources:
     title: PMF brigade opens registration centers for Kataib Hezbollah fighters
     published_at: 2026-12-17T08:58Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261217185644/https://shafaq.com/en/Security/PMF-brigade-opens-registration-centers-for-Kataib-Hezbollah-fighters
+        captured_at: 2026-12-17T18:56:44Z
 assessment:
   status: unverified
   credibility: 6

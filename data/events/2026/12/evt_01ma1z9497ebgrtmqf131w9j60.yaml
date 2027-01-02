@@ -24,6 +24,10 @@ sources:
     title: Death toll from Kharkiv enterprise strike rises to three as rescuers recover another body from rubble
     published_at: 2026-12-17T10:42Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218163647/https://www.ukrinform.net/rubric-ato/4196253-death-toll-from-kharkiv-enterprise-strike-rises-to-three-as-rescuers-recover-another-body-from-rubble.html
+        captured_at: 2026-12-18T16:36:47Z
 assessment:
   status: unverified
   credibility: 6

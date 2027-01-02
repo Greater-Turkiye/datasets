@@ -1,0 +1,27 @@
+id: evt_01mbabs7y1f1ws9j7090tapqqr
+schema: event/1
+event_type: kinetic.drone-strike
+title:
+  tr: "Eski CENTCOM (ABD Merkez Kuvvetler Komutanlığı) yardımcısı: İran'ın füze ve İHA kapasitesi savaşın sona ermesi için kilit öneme sahip"
+  en: "Former CENTCOM Deputy: Iran's Missile, Drone Capabilities Are Key To Ending War"
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2027-01-02T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2027-01-02T02:58Z
+regions: [iran]
+sources:
+  - url: https://www.rferl.org/a/centcom-iran-strikes-israel-intelligence-harward/33932019.html
+    title: "Former CENTCOM Deputy: Iran's Missile, Drone Capabilities Are Key To Ending War"
+    published_at: 2027-01-02T02:58Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-rferl-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-rferl-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

@@ -24,6 +24,10 @@ sources:
     title: "'Will I Make It?' For Zaporizhzhya Residents, Public Transport Now Carries Risk Of Russian Strikes"
     published_at: 2026-12-17T10:54Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261220032906/https://www.rferl.org/a/ukraine-war-zaporizhzhya-transport-bus-russian-strikes/33922581.html
+        captured_at: 2026-12-20T03:29:06Z
 assessment:
   status: unverified
   credibility: 6

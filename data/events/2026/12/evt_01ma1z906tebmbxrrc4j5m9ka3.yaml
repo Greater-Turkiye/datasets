@@ -18,6 +18,10 @@ sources:
     title: "Russia continues to kill Ukrainian civilians and distort the reality of its aggression: UK statement to the OSCE"
     published_at: 2026-12-17T10:05Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261217114152/https://www.gov.uk/government/speeches/russia-continues-to-kill-ukrainian-civilians-and-distort-the-reality-of-its-aggression-uk-statement-to-the-osce
+        captured_at: 2026-12-17T11:41:52Z
 assessment:
   status: unverified
   credibility: 6

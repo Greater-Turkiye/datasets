@@ -24,6 +24,10 @@ sources:
     title: Ukrainian forces strike Ryazan oil refinery
     published_at: 2026-12-17T11:44Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261219001358/https://www.ukrinform.net/rubric-ato/4196293-ukrainian-forces-strike-ryazan-oil-refinery.html
+        captured_at: 2026-12-19T00:13:58Z
 assessment:
   status: unverified
   credibility: 6
