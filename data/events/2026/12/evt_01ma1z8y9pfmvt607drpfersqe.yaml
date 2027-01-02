@@ -18,6 +18,10 @@ sources:
     title: "Premier: Armenia held preliminary talks with Kazakhstan on investing in Armenian segment of TRIPP project"
     published_at: 2026-12-17T10:03Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20270102050935/https://news.am/en/news/1081957
+        captured_at: 2027-01-02T05:09:35Z
 assessment:
   status: unverified
   credibility: 6

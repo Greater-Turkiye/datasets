@@ -18,6 +18,10 @@ sources:
     title: Federal Police enter Jurf Al-Sakhr district center
     published_at: 2026-12-17T16:25Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261219091511/https://www.shafaq.com/en/Security/Federal-Police-enter-Jurf-Al-Sakhr-district-center
+        captured_at: 2026-12-19T09:15:11Z
 assessment:
   status: unverified
   credibility: 6

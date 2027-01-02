@@ -24,6 +24,10 @@ sources:
     title: Expanded meeting of the Defence Ministry Board
     published_at: 2026-12-17T13:20Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261220085102/http://en.kremlin.ru/events/president/news/81568
+        captured_at: 2026-12-20T08:51:02Z
 assessment:
   status: unverified
   credibility: 6

@@ -18,6 +18,10 @@ sources:
     title: "'Gerasimov, throw away your maps': Ukrainian forces refute Russian claim of capturing Tersianka"
     published_at: 2026-12-17T12:39Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261220202344/https://www.ukrinform.net/rubric-ato/4196322-gerasimov-throw-away-your-maps-ukrainian-forces-refute-russian-claim-of-capturing-tersianka.html
+        captured_at: 2026-12-20T20:23:44Z
 assessment:
   status: unverified
   credibility: 6

@@ -24,6 +24,10 @@ sources:
     title: Telephone conversation with President of Belarus Alexander Lukashenko
     published_at: 2026-12-17T14:20Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218122614/http://en.kremlin.ru/events/president/news/81569
+        captured_at: 2026-12-18T12:26:14Z
 assessment:
   status: unverified
   credibility: 6

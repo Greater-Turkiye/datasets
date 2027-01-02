@@ -18,6 +18,10 @@ sources:
     title: Russian plant producing warheads for Iskander missiles completely halts operations – General Staff
     published_at: 2026-12-17T15:59Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261218155323/https://www.ukrinform.net/rubric-ato/4196419-russian-plant-producing-warheads-for-iskander-missiles-completely-halts-operations-general-staff.html
+        captured_at: 2026-12-18T15:53:23Z
 assessment:
   status: unverified
   credibility: 6

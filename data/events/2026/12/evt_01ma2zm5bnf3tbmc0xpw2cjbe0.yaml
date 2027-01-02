@@ -18,6 +18,10 @@ sources:
     title: "Military training, exchange of experience: Ukraine, Germany to deepen army cooperation"
     published_at: 2026-12-17T17:42Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261220053717/https://www.ukrinform.net/rubric-ato/4196459-military-training-exchange-of-experience-ukraine-germany-to-deepen-army-cooperation.html
+        captured_at: 2026-12-20T05:37:17Z
 assessment:
   status: unverified
   credibility: 6

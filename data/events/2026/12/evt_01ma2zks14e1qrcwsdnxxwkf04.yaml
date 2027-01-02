@@ -18,10 +18,18 @@ sources:
     title: Kremlin says holiday ceasefire does not cover Black Sea
     published_at: 2026-12-17T13:42Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261220184414/https://www.ukrinform.net/rubric-ato/4196351-kremlin-says-holiday-ceasefire-does-not-cover-black-sea.html
+        captured_at: 2026-12-20T18:44:14Z
   - url: https://www.ukrinform.net/rubric-ato/4196426-kremlin-says-holiday-ceasefire-will-cover-black-sea-only-if-ukraine-refrains-from-strikes.html
     title: Kremlin says holiday ceasefire will cover Black Sea only if Ukraine refrains from strikes
     published_at: 2026-12-17T16:20Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261222110523/https://www.ukrinform.net/rubric-ato/4196426-kremlin-says-holiday-ceasefire-will-cover-black-sea-only-if-ukraine-refrains-from-strikes.html
+        captured_at: 2026-12-22T11:05:23Z
 assessment:
   status: unverified
   credibility: 6

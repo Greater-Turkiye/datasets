@@ -1,0 +1,27 @@
+id: evt_01mbb7vwjben499z8g92gtqtyk
+schema: event/1
+event_type: kinetic.attack
+title:
+  tr: Irak, askeri tesislere yönelik benzeri görülmemiş saldırı dalgasını bildirdi
+  en: Iraq reports unprecedented wave of attacks on military sites
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2027-01-02T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2027-01-02T04:37Z
+regions: [iraq]
+sources:
+  - url: https://news.am/en/news/1084862
+    title: Iraq reports unprecedented wave of attacks on military sites
+    published_at: 2027-01-02T04:37Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-arm-newsam-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-arm-newsam-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

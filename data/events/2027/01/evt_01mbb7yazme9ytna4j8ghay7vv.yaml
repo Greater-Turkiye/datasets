@@ -1,0 +1,33 @@
+id: evt_01mbb7yazme9ytna4j8ghay7vv
+schema: event/1
+event_type: kinetic.attack
+title:
+  tr: Irak, ABD Büyükelçiliği'ne ve Erbil Havalimanı'na düzenlenen saldırıları doğruladı
+  en: Iraq confirms attacks on US Embassy, Erbil airport
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2027-01-02T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2027-01-02T08:18Z
+location:
+  geometry: {type: Point, coordinates: [44.007, 36.181]}
+  precision: locality
+  uncertainty_m: 20000
+  method: inferred
+  place_name: {tr: Erbil, en: Irbil}
+regions: [iraq]
+sources:
+  - url: https://shafaq.com/en/Security/Iraq-confirms-attacks-on-US-Embassy-Erbil-airport
+    title: Iraq confirms attacks on US Embassy, Erbil airport
+    published_at: 2027-01-02T08:18Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-irq-shafaq-security-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Konum, alıntıdaki yer adından çıkarıldı (Natural Earth; ±20 km). Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-irq-shafaq-security-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. The location was inferred from the place named in the excerpt (Natural Earth; ±20 km). Not verified."
+tags: [otomatik]

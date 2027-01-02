@@ -24,6 +24,10 @@ sources:
     title: Buildings damaged, six people injured as Russian forces strike central Zaporizhzhia
     published_at: 2026-12-17T13:20Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261221111527/https://www.ukrinform.net/rubric-ato/4196348-buildings-damaged-six-people-injured-as-russian-forces-strike-central-zaporizhzhia.html
+        captured_at: 2026-12-21T11:15:27Z
 assessment:
   status: unverified
   credibility: 6

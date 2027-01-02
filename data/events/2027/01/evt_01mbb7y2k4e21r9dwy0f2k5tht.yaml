@@ -1,0 +1,27 @@
+id: evt_01mbb7y2k4e21r9dwy0f2k5tht
+schema: event/1
+event_type: kinetic.attack
+title:
+  tr: "Pouya Hosseini: İran son dokuz saat içinde 10 ülkede 24 noktaya misilleme saldırıları düzenledi"
+  en: "Pouya Hosseini: Iran carried out retaliatory strikes on 24 sites in 10 countries over the past nine hours"
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2027-01-02T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2027-01-02T08:01Z
+regions: [iran]
+sources:
+  - url: https://news.am/en/news/1084897
+    title: "Pouya Hosseini: Iran carried out retaliatory strikes on 24 sites in 10 countries over the past nine hours"
+    published_at: 2027-01-02T08:01Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-arm-newsam-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-arm-newsam-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]

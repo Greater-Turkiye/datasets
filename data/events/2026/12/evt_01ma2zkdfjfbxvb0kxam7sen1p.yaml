@@ -24,6 +24,10 @@ sources:
     title: "From Blackouts To Bomb Shelters: A Day In The Life Of A Kyiv Family"
     published_at: 2026-12-17T12:35Z
     lang: en
+    archives:
+      - service: wayback
+        url: https://web.archive.org/web/20261224062431/https://www.rferl.org/a/a-day-in-the-life-of-a-kyiv-family/33922762.html
+        captured_at: 2026-12-24T06:24:31Z
 assessment:
   status: unverified
   credibility: 6

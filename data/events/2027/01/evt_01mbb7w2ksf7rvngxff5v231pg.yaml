@@ -1,0 +1,31 @@
+id: evt_01mbb7w2ksf7rvngxff5v231pg
+schema: event/1
+event_type: kinetic.attack
+title:
+  tr: "ABD ve İsrail'in İran'a yönelik saldırıları: İki yaşındaki bir çocuk öldü, sekiz çocuk yaralandı"
+  en: "US and Israeli strikes on Iran: Two-year-old boy killed, eight children injured"
+i18n:
+  source: en
+  machine: [tr]
+time:
+  start: 2027-01-02T00:00Z
+  precision: day
+  basis: reported
+reported_at: 2027-01-02T04:50Z
+regions: [iran]
+sources:
+  - url: https://news.am/en/news/1084866
+    title: "US and Israeli strikes on Iran: Two-year-old boy killed, eight children injured"
+    published_at: 2027-01-02T04:50Z
+    lang: en
+  - url: https://news.am/en/news/1084936
+    title: Iran’s Health Ministry reports 97 killed and 389 injured in US and Israeli strikes
+    published_at: 2027-01-02T11:40Z
+    lang: en
+assessment:
+  status: unverified
+  credibility: 6
+  note:
+    tr: "Otomatik kayıt: toplayıcının ilgi süzgecinden geçen bir aday, kimse okumadan yayımlandı (ADR 0023). Akış: rss-arm-newsam-en. Başlık kaynağın başlığıdır, çevirisi makinecedir (MyMemory); tür ve bölge anahtar kelimeyle bulundu, olay tarihi yayın tarihidir. Doğrulanmamıştır."
+    en: "Automatic record: a candidate that passed the collector's relevance filter, published without anyone reading it (ADR 0023). Feed: rss-arm-newsam-en. The title is the source's headline, machine-translated (MyMemory); type and region were found by keyword and the event date is the publication date. Not verified."
+tags: [otomatik]
